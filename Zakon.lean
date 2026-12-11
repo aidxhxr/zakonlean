@@ -11,4 +11,5 @@ import Zakon.Replay
 import Zakon.Procedure
 import Zakon.Charter
 import Zakon.Lang.Lint
+import Zakon.Tests.Mutation
 import Zakon.Model.Subjects
