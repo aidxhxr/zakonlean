@@ -1,0 +1,1230 @@
+{
+ "retrieved": 20261210,
+ "notes": "Duma vote figures are from the plenary stenograms (transcript.duma.gov.ru); 'voted' + 'did_not_vote' always sums to 450, the constitutional size of the Duma, so 'did_not_vote' includes any vacant seats. For the six 2013-2014 readings the per-deputy records of vote.duma.gov.ru show one fewer 'for' vote than the announced result; both are recorded. Federation Council figures are from council.gov.ru results pages. 'total_members' is the constitutional composition the 3/4 threshold of art. 108 part 2 is counted from (two per subject until 2014; from 22.07.2014 up to 17 presidential representatives could be added, none were appointed before 2020). SOZD bill pages are geo-blocked from here; they were read from Wayback Machine copies (2022). Dates are yyyymmdd.",
+ "laws": [
+  {
+   "id": "2008-6fkz",
+   "number": "6-ФКЗ",
+   "title": "Об изменении срока полномочий Президента Российской Федерации и Государственной Думы",
+   "bill": {
+    "number": "124578-5",
+    "url": "https://sozd.duma.gov.ru/bill/124578-5",
+    "introduced": 20081111,
+    "initiator": {
+     "kind": "president",
+     "who": "Президент Российской Федерации (Д. А. Медведев)"
+    },
+    "sources": [
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/124578-5",
+      "file": "sources/procedure/sozd_124578-5.html",
+      "sha256": "f2c7ca001b96116620c37c2b4ee6b0134db3018ea78cf55c63f8dea2a4f37c76",
+      "retrieved": 20261210,
+      "quote": "Субъект права законодательной инициативы Президент Российской Федерации ... 11.11.2008 18:31 зарегистрирован и направлен Председателю Государственной Думы"
+     }
+    ]
+   },
+   "duma": {
+    "readings": [
+     {
+      "reading": 1,
+      "date": 20081114,
+      "resolution": null,
+      "vote": {
+       "for": 388,
+       "against": 58,
+       "abstained": 0,
+       "voted": 446,
+       "did_not_vote": 4,
+       "of": 450
+      },
+      "sources": [
+       {
+        "url": "http://transcript.duma.gov.ru/node/450/",
+        "file": "sources/procedure/transcript_20081114.html",
+        "sha256": "5468daeb072977c36eb116559dfe6d7fd3015a7448c7e561b696999dac6b2e33",
+        "retrieved": 20261210,
+        "quote": "Ставится на голосование в первом чтении проект закона ... \"Об изменении срока полномочий Президента Российской Федерации и Государственной Думы\" ... Проголосовало за 388 чел. 86,2% Проголосовало против 58 чел. 12,9% Воздержалось 0 чел. 0,0% Голосовало 446 чел. Не голосовало 4 чел."
+       }
+      ]
+     },
+     {
+      "reading": 2,
+      "date": 20081119,
+      "resolution": "1275-5 ГД",
+      "vote": {
+       "for": 351,
+       "against": 57,
+       "abstained": 0,
+       "voted": 408,
+       "did_not_vote": 42,
+       "of": 450
+      },
+      "sources": [
+       {
+        "url": "http://transcript.duma.gov.ru/node/447/",
+        "file": "sources/procedure/transcript_20081119.html",
+        "sha256": "de82db47b24001c8ab70b1444f8caaa2cf75033f53653b7ea9d81d8aaf5c7c99",
+        "retrieved": 20261210,
+        "quote": "Проголосовало за 351 чел. 78,0% Проголосовало против 57 чел. 12,7% Воздержалось 0 чел. 0,0% Голосовало 408 чел. Не голосовало 42 чел."
+       }
+      ]
+     },
+     {
+      "reading": 3,
+      "date": 20081121,
+      "resolution": "1291-5 ГД",
+      "vote": {
+       "for": 392,
+       "against": 57,
+       "abstained": 0,
+       "voted": 449,
+       "did_not_vote": 1,
+       "of": 450
+      },
+      "sources": [
+       {
+        "url": "http://transcript.duma.gov.ru/node/444/",
+        "file": "sources/procedure/transcript_20081121.html",
+        "sha256": "a07e6d0ebd4294ad1c28103022ebbdb6b8a38d0512ca36a0103d8d6a1f42e307",
+        "retrieved": 20261210,
+        "quote": "Ставится на голосование в третьем чтении проект закона ... \"Об изменении срока полномочий Президента Российской Федерации и Государственной Думы\" ... Проголосовало за 392 чел. 87,1% Проголосовало против 57 чел. 12,7% Воздержалось 0 чел. 0,0% Голосовало 449 чел. Не голосовало 1 чел. 0,2%"
+       }
+      ]
+     }
+    ],
+    "final": {
+     "date": 20081121,
+     "vote": {
+      "for": 392,
+      "against": 57,
+      "abstained": 0,
+      "voted": 449,
+      "did_not_vote": 1,
+      "of": 450
+     }
+    },
+    "total_deputies": 450,
+    "threshold_two_thirds": 300
+   },
+   "federation_council": {
+    "date": 20081126,
+    "resolution": "413-СФ",
+    "vote": {
+     "for": 145,
+     "against": 1,
+     "abstained": 0
+    },
+    "total_members": 166,
+    "total_members_basis": "two per subject, 83 subjects (art. 95 part 2 of the 1993 text); not a head count of seated members",
+    "threshold_three_quarters": 125,
+    "disagreement": "Lenta.ru (26.11.2008) and ru.wikipedia report 144 for, 1 against; the Federation Council's own results page gives 145 for.",
+    "sources": [
+     {
+      "url": "http://council.gov.ru/activity/meetings/7249/results/",
+      "file": "sources/procedure/council_20081126_results.html",
+      "sha256": "5f6fbec85769bbb8aa054819bee0969a3bd2301025c7913341cd0f1158de6fff",
+      "retrieved": 20261210,
+      "quote": "О проекте закона Российской Федерации о поправке к Конституции Российской Федерации «Об изменении срока полномочий Президента Российской Федерации и Государственной Думы» ... принят закон 145 1 0"
+     },
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/124578-5",
+      "file": "sources/procedure/sozd_124578-5.html",
+      "sha256": "f2c7ca001b96116620c37c2b4ee6b0134db3018ea78cf55c63f8dea2a4f37c76",
+      "retrieved": 20261210,
+      "quote": "Рассмотрение закона на заседании Совета Федерации 413-СФ 26.11.2008 закон одобрен"
+     }
+    ]
+   },
+   "regions": {
+    "approved": 83,
+    "subjects": 83,
+    "threshold_two_thirds": 56,
+    "all_approved_by": 20081218,
+    "all_approved_by_status": "secondary: Lenta.ru 18.12.2008 via ru.wikipedia; two-thirds reportedly passed 16.12.2008 (Echo Moskvy, dead link) - unverified",
+    "established": {
+     "date": 20081222,
+     "resolution": "473-СФ",
+     "resolution_number_status": "number from ru.wikipedia only; unverified",
+     "vote": {
+      "for": 142,
+      "against": 0,
+      "abstained": 0
+     }
+    },
+    "sources": [
+     {
+      "url": "https://rg.ru/2008/12/31/sf-sroki-dok.html",
+      "file": "sources/procedure/rg_20081231_sf473.html",
+      "sha256": "8cbeb9f57a52266e189003c28ac4fe8d597b201d460f651232736ba768c8a86b",
+      "retrieved": 20261210,
+      "quote": "рассмотрен и одобрен законодательными (представительными) органами государственной власти 83 субъектов Российской Федерации ... Дата подписания: 22.12.2008"
+     },
+     {
+      "url": "http://council.gov.ru/activity/meetings/7334/results/",
+      "file": "sources/procedure/council_20081222_results.html",
+      "sha256": "3fbe426449ef80fe80f6b1a89d6b55d3230976abec2a33e440ca5dd3fd0d2095",
+      "retrieved": 20261210,
+      "quote": "Об установлении результатов рассмотрения ... «Об изменении срока полномочий Президента Российской Федерации и Государственной Думы» ... принято постановление 142 0 0"
+     },
+     {
+      "url": "https://www.interfax.ru/russia/53062",
+      "file": "sources/procedure/interfax_53062_20081222.html",
+      "sha256": "4b4d5213021aee3cc4a8d50ffe0a2283c7834d711d42e22114329e16b5fa5d82",
+      "retrieved": 20261210,
+      "quote": "все 83 законодательных органа регионального уровня одобрили планируемые изменения"
+     }
+    ]
+   },
+   "signed": 20081230,
+   "published": [
+    {
+     "where": "Российская газета",
+     "date": 20081231
+    },
+    {
+     "where": "Парламентская газета",
+     "date": 20081231
+    },
+    {
+     "where": "Собрание законодательства РФ 2009 № 1 ст. 1",
+     "date": 20090105
+    }
+   ],
+   "inforce": 20081231,
+   "inforce_basis": "art. 2: «вступает в силу со дня его официального опубликования после его одобрения органами законодательной власти не менее чем двух третей субъектов»; applies to President and Duma elected after entry into force",
+   "sources_signing": [
+    {
+     "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/124578-5",
+     "file": "sources/procedure/sozd_124578-5.html",
+     "sha256": "f2c7ca001b96116620c37c2b4ee6b0134db3018ea78cf55c63f8dea2a4f37c76",
+     "retrieved": 20261210,
+     "quote": "6-ФКЗ 30.12.2008 закон подписан ... 31.12.2008 закон опубликован Российская газета 31.12.2008 Парламентская газета 31.12.2008 Собрание законодательства Российской Федерации 2009 № 1 ст. 1"
+    }
+   ]
+  },
+  {
+   "id": "2008-7fkz",
+   "number": "7-ФКЗ",
+   "title": "О контрольных полномочиях Государственной Думы в отношении Правительства Российской Федерации",
+   "bill": {
+    "number": "124588-5",
+    "url": "https://sozd.duma.gov.ru/bill/124588-5",
+    "introduced": 20081111,
+    "initiator": {
+     "kind": "president",
+     "who": "Президент Российской Федерации (Д. А. Медведев)"
+    },
+    "sources": [
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/124588-5",
+      "file": "sources/procedure/sozd_124588-5.html",
+      "sha256": "ffa961f74730ab5c3ceaf3541968f0f387835e4b3f63dd85ddd6f03a2c3b0d36",
+      "retrieved": 20261210,
+      "quote": "Субъект права законодательной инициативы Президент Российской Федерации ... 11.11.2008 18:37 зарегистрирован и направлен Председателю Государственной Думы"
+     }
+    ]
+   },
+   "duma": {
+    "readings": [
+     {
+      "reading": 1,
+      "date": 20081114,
+      "resolution": null,
+      "vote": {
+       "for": 449,
+       "against": 0,
+       "abstained": 0,
+       "voted": 449,
+       "did_not_vote": 1,
+       "of": 450
+      },
+      "sources": [
+       {
+        "url": "http://transcript.duma.gov.ru/node/450/",
+        "file": "sources/procedure/transcript_20081114.html",
+        "sha256": "5468daeb072977c36eb116559dfe6d7fd3015a7448c7e561b696999dac6b2e33",
+        "retrieved": 20261210,
+        "quote": "Ставится на голосование в первом чтении проект закона ... \"О контрольных полномочиях Государственной Думы в отношении Правительства Российской Федерации\" ... Проголосовало за 449 чел. 99,8% ... Голосовало 449 чел. Не голосовало 1 чел."
+       }
+      ]
+     },
+     {
+      "reading": 2,
+      "date": 20081119,
+      "resolution": "1276-5 ГД",
+      "vote": {
+       "for": 408,
+       "against": 0,
+       "abstained": 0,
+       "voted": 408,
+       "did_not_vote": 42,
+       "of": 450
+      },
+      "sources": [
+       {
+        "url": "http://transcript.duma.gov.ru/node/447/",
+        "file": "sources/procedure/transcript_20081119.html",
+        "sha256": "de82db47b24001c8ab70b1444f8caaa2cf75033f53653b7ea9d81d8aaf5c7c99",
+        "retrieved": 20261210,
+        "quote": "Проголосовало за 408 чел. 90,7% Проголосовало против 0 чел. 0,0% Воздержалось 0 чел. 0,0% Голосовало 408 чел. Не голосовало 42 чел."
+       }
+      ]
+     },
+     {
+      "reading": 3,
+      "date": 20081121,
+      "resolution": "1292-5 ГД",
+      "vote": {
+       "for": 449,
+       "against": 0,
+       "abstained": 0,
+       "voted": 449,
+       "did_not_vote": 1,
+       "of": 450
+      },
+      "sources": [
+       {
+        "url": "http://transcript.duma.gov.ru/node/444/",
+        "file": "sources/procedure/transcript_20081121.html",
+        "sha256": "a07e6d0ebd4294ad1c28103022ebbdb6b8a38d0512ca36a0103d8d6a1f42e307",
+        "retrieved": 20261210,
+        "quote": "Ставится на голосование в третьем чтении проект закона ... \"О контрольных полномочиях Государственной Думы в отношении Правительства Российской Федерации\" ... Проголосовало за 449 чел. 99,8% Проголосовало против 0 чел. ... Голосовало 449 чел. Не голосовало 1 чел."
+       }
+      ]
+     }
+    ],
+    "final": {
+     "date": 20081121,
+     "vote": {
+      "for": 449,
+      "against": 0,
+      "abstained": 0,
+      "voted": 449,
+      "did_not_vote": 1,
+      "of": 450
+     }
+    },
+    "total_deputies": 450,
+    "threshold_two_thirds": 300
+   },
+   "federation_council": {
+    "date": 20081126,
+    "resolution": "414-СФ",
+    "vote": {
+     "for": 143,
+     "against": 1,
+     "abstained": 0
+    },
+    "total_members": 166,
+    "total_members_basis": "two per subject, 83 subjects",
+    "threshold_three_quarters": 125,
+    "sources": [
+     {
+      "url": "http://council.gov.ru/activity/meetings/7249/results/",
+      "file": "sources/procedure/council_20081126_results.html",
+      "sha256": "5f6fbec85769bbb8aa054819bee0969a3bd2301025c7913341cd0f1158de6fff",
+      "retrieved": 20261210,
+      "quote": "«О контрольных полномочиях Государственной Думы в отношении Правительства Российской Федерации» ... принят закон 143 1 0"
+     },
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/124588-5",
+      "file": "sources/procedure/sozd_124588-5.html",
+      "sha256": "ffa961f74730ab5c3ceaf3541968f0f387835e4b3f63dd85ddd6f03a2c3b0d36",
+      "retrieved": 20261210,
+      "quote": "Рассмотрение закона на заседании Совета Федерации 414-СФ 26.11.2008 закон одобрен"
+     }
+    ]
+   },
+   "regions": {
+    "approved": 83,
+    "subjects": 83,
+    "threshold_two_thirds": 56,
+    "approved_status": "the Federation Council's resolution text for this law was not retrieved; 83 rests on Interfax (all 83 legislatures approved the amendments) and the parallel resolution for 6-ФКЗ",
+    "established": {
+     "date": 20081222,
+     "resolution": null,
+     "vote": {
+      "for": 143,
+      "against": 0,
+      "abstained": 0
+     }
+    },
+    "sources": [
+     {
+      "url": "http://council.gov.ru/activity/meetings/7334/results/",
+      "file": "sources/procedure/council_20081222_results.html",
+      "sha256": "3fbe426449ef80fe80f6b1a89d6b55d3230976abec2a33e440ca5dd3fd0d2095",
+      "retrieved": 20261210,
+      "quote": "Об установлении результатов рассмотрения ... «О контрольных полномочиях Государственной Думы в отношении Правительства Российской Федерации» ... принято постановление 143 0 0"
+     },
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/124588-5",
+      "file": "sources/procedure/sozd_124588-5.html",
+      "sha256": "ffa961f74730ab5c3ceaf3541968f0f387835e4b3f63dd85ddd6f03a2c3b0d36",
+      "retrieved": 20261210,
+      "quote": "Установление результатов рассмотрения принятого закона о поправках к Конституции субъектами Российской Федерации 22.12.2008 закон одобрен"
+     },
+     {
+      "url": "https://www.interfax.ru/russia/53062",
+      "file": "sources/procedure/interfax_53062_20081222.html",
+      "sha256": "4b4d5213021aee3cc4a8d50ffe0a2283c7834d711d42e22114329e16b5fa5d82",
+      "retrieved": 20261210,
+      "quote": "все 83 законодательных органа регионального уровня одобрили планируемые изменения"
+     }
+    ]
+   },
+   "signed": 20081230,
+   "published": [
+    {
+     "where": "Российская газета",
+     "date": 20081231
+    },
+    {
+     "where": "Парламентская газета",
+     "date": 20081231
+    },
+    {
+     "where": "Собрание законодательства РФ 2009 № 1 ст. 2",
+     "date": 20090105
+    }
+   ],
+   "inforce": 20081231,
+   "inforce_basis": "art. 2: «вступает в силу со дня его официального опубликования после его одобрения органами законодательной власти не менее чем двух третей субъектов»",
+   "sources_signing": [
+    {
+     "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/124588-5",
+     "file": "sources/procedure/sozd_124588-5.html",
+     "sha256": "ffa961f74730ab5c3ceaf3541968f0f387835e4b3f63dd85ddd6f03a2c3b0d36",
+     "retrieved": 20261210,
+     "quote": "7-ФКЗ 30.12.2008 закон подписан ... 31.12.2008 закон опубликован ... Собрание законодательства Российской Федерации 2009 № 1 ст. 2"
+    }
+   ]
+  },
+  {
+   "id": "2014-2fkz",
+   "number": "2-ФКЗ",
+   "title": "О Верховном Суде Российской Федерации и прокуратуре Российской Федерации",
+   "bill": {
+    "number": "352924-6",
+    "url": "https://sozd.duma.gov.ru/bill/352924-6",
+    "introduced": 20131007,
+    "initiator": {
+     "kind": "president",
+     "who": "Президент Российской Федерации (В. В. Путин)"
+    },
+    "sources": [
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/352924-6",
+      "file": "sources/procedure/sozd_352924-6.html",
+      "sha256": "5369c4c3f3d1acc67a9f23c130dc116349885d0a4e0cf3b10f84eb131b8f0f4a",
+      "retrieved": 20261210,
+      "quote": "Субъект права законодательной инициативы Президент Российской Федерации ... 07.10.2013 15:31 зарегистрирован и направлен Председателю Государственной Думы"
+     }
+    ]
+   },
+   "duma": {
+    "readings": [
+     {
+      "reading": 1,
+      "date": 20131112,
+      "resolution": "3146-6 ГД",
+      "vote": {
+       "for": 351,
+       "against": 95,
+       "abstained": 0,
+       "voted": 446,
+       "did_not_vote": 4,
+       "of": 450
+      },
+      "sources": [
+       {
+        "url": "http://transcript.duma.gov.ru/node/3951/",
+        "file": "sources/procedure/transcript_20131112.html",
+        "sha256": "12d0dfadaddfcde2886a8c157444d9bac488384bcf16d23014332509b9b621a8",
+        "retrieved": 20261210,
+        "quote": "Проект закона Российской Федерации о поправке к Конституции Российской Федерации \"О Верховном Суде Российской Федерации и прокуратуре Российской Федерации\". ... Проголосовало за 351 чел. 78,0 % Проголосовало против 95 чел. 21,1 % Воздержалось 0 чел. 0,0 % Голосовало 446 чел. Не голосовало 4 чел."
+       }
+      ],
+      "disagreement": {
+       "source": "vote.duma.gov.ru per-deputy data",
+       "poll_id": 83336,
+       "vote": {
+        "for": 350,
+        "against": 95,
+        "abstained": 0,
+        "deputies_listed": 447
+       },
+       "note": "one fewer 'for' than the result announced in the chamber (stenogram) and shown on the SOZD page; the announced result is kept above",
+       "sources": [
+        {
+         "url": "https://github.com/data-dumaGovRu/vote/tree/b9f6118273703c24a4775523e334b632b81376b3/poll",
+         "file": "sources/attempts/misc/votes_amendment_bills.tsv",
+         "sha256": "17ce9457a134f6f88316fbe82777f289fee63cc41b8d42a413bb17c5d1206dfa",
+         "retrieved": 20261210,
+         "note": "extract of per-deputy vote records from vote.duma.gov.ru, made by the attempts task; also used in data/attempts.json"
+        }
+       ]
+      }
+     },
+     {
+      "reading": 2,
+      "date": 20131120,
+      "resolution": "3243-6 ГД",
+      "vote": {
+       "for": 349,
+       "against": 93,
+       "abstained": 1,
+       "voted": 443,
+       "did_not_vote": 7,
+       "of": 450
+      },
+      "sources": [
+       {
+        "url": "http://transcript.duma.gov.ru/node/3963/",
+        "file": "sources/procedure/transcript_20131120.html",
+        "sha256": "32cef78ab96f2ac2b43b34da15fb48f2e56cd3fc915d3d90d3a3bc63431390d4",
+        "retrieved": 20261210,
+        "quote": "\"О Верховном Суде Российской Федерации и прокуратуре Российской Федерации\", второе чтение. ... Проголосовало за 349 чел. 77,6 % Проголосовало против 93 чел. 20,7 % Воздержалось 1 чел. 0,2 % Голосовало 443 чел. Не голосовало 7 чел."
+       }
+      ],
+      "disagreement": {
+       "source": "vote.duma.gov.ru per-deputy data",
+       "poll_id": 83564,
+       "vote": {
+        "for": 348,
+        "against": 93,
+        "abstained": 1,
+        "deputies_listed": 449
+       },
+       "note": "one fewer 'for' than the result announced in the chamber (stenogram) and shown on the SOZD page; the announced result is kept above",
+       "sources": [
+        {
+         "url": "https://github.com/data-dumaGovRu/vote/tree/b9f6118273703c24a4775523e334b632b81376b3/poll",
+         "file": "sources/attempts/misc/votes_amendment_bills.tsv",
+         "sha256": "17ce9457a134f6f88316fbe82777f289fee63cc41b8d42a413bb17c5d1206dfa",
+         "retrieved": 20261210,
+         "note": "extract of per-deputy vote records from vote.duma.gov.ru, made by the attempts task; also used in data/attempts.json"
+        }
+       ]
+      }
+     },
+     {
+      "reading": 3,
+      "date": 20131122,
+      "resolution": "3279-6 ГД",
+      "vote": {
+       "for": 346,
+       "against": 95,
+       "abstained": 0,
+       "voted": 441,
+       "did_not_vote": 9,
+       "of": 450
+      },
+      "sources": [
+       {
+        "url": "http://transcript.duma.gov.ru/node/3967/",
+        "file": "sources/procedure/transcript_20131122.html",
+        "sha256": "915a3408a73190639439b91d1b1ddd8240377e71635cfa855304628246247ce1",
+        "retrieved": 20261210,
+        "quote": "Голосуется закон о поправке к Конституции. ... Проголосовало за 346 чел. 76,9 % Проголосовало против 95 чел. 21,1 % Воздержалось 0 чел. 0,0 % Голосовало 441 чел. Не голосовало 9 чел."
+       }
+      ],
+      "disagreement": {
+       "source": "vote.duma.gov.ru per-deputy data",
+       "poll_id": 83625,
+       "vote": {
+        "for": 345,
+        "against": 95,
+        "abstained": 0,
+        "deputies_listed": 449
+       },
+       "note": "one fewer 'for' than the result announced in the chamber (stenogram) and shown on the SOZD page; the announced result is kept above",
+       "sources": [
+        {
+         "url": "https://github.com/data-dumaGovRu/vote/tree/b9f6118273703c24a4775523e334b632b81376b3/poll",
+         "file": "sources/attempts/misc/votes_amendment_bills.tsv",
+         "sha256": "17ce9457a134f6f88316fbe82777f289fee63cc41b8d42a413bb17c5d1206dfa",
+         "retrieved": 20261210,
+         "note": "extract of per-deputy vote records from vote.duma.gov.ru, made by the attempts task; also used in data/attempts.json"
+        }
+       ]
+      }
+     }
+    ],
+    "final": {
+     "date": 20131122,
+     "vote": {
+      "for": 346,
+      "against": 95,
+      "abstained": 0,
+      "voted": 441,
+      "did_not_vote": 9,
+      "of": 450
+     }
+    },
+    "total_deputies": 450,
+    "threshold_two_thirds": 300
+   },
+   "federation_council": {
+    "date": 20131127,
+    "resolution": "442-СФ",
+    "vote": {
+     "for": 148,
+     "against": 0,
+     "abstained": 0
+    },
+    "total_members": 166,
+    "total_members_basis": "two per subject, 83 subjects",
+    "threshold_three_quarters": 125,
+    "sources": [
+     {
+      "url": "http://council.gov.ru/activity/meetings/35150/results/",
+      "file": "sources/procedure/council_20131127_results.html",
+      "sha256": "ba27f824a6c1f7d0850c858cdebc24c81e0deda55062e31511aab300f241c402",
+      "retrieved": 20261210,
+      "quote": "«О Верховном Суде Российской Федерации и прокуратуре Российской Федерации» ... одобрен проект закона Российской Федерации 148 0 0"
+     },
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/352924-6",
+      "file": "sources/procedure/sozd_352924-6.html",
+      "sha256": "5369c4c3f3d1acc67a9f23c130dc116349885d0a4e0cf3b10f84eb131b8f0f4a",
+      "retrieved": 20261210,
+      "quote": "Рассмотрение закона на заседании Совета Федерации 442-СФ 27.11.2013 закон одобрен (Дата направления Президенту Российской Федерации 04.02.2014"
+     }
+    ]
+   },
+   "regions": {
+    "approved": 83,
+    "subjects": 83,
+    "threshold_two_thirds": 56,
+    "all_approved_by": null,
+    "all_approved_by_status": "date of the last regional decision not found; pravo.ru reported at least 57 approvals during December 2013 (unverified); the Federation Council established the result on 29.01.2014",
+    "established": {
+     "date": 20140129,
+     "resolution": "1-СФ",
+     "vote": {
+      "for": 137,
+      "against": 0,
+      "abstained": 0
+     }
+    },
+    "sources": [
+     {
+      "url": "https://legalacts.ru/doc/postanovlenie-sf-fs-rf-ot-29012014-n-1-sf-ob/",
+      "file": "sources/procedure/legalacts_sf_1-SF_20140129.html",
+      "sha256": "357b29445f79d99d5c2cf638b9651f24fecfd3ac4a0853596ce217f42db699b7",
+      "retrieved": 20261210,
+      "quote": "ПОСТАНОВЛЕНИЕ от 29 января 2014 г. N 1-СФ ... рассмотрен и одобрен законодательными (представительными) органами государственной власти 83 субъектов Российской Федерации"
+     },
+     {
+      "url": "http://council.gov.ru/activity/meetings/37899/results/",
+      "file": "sources/procedure/council_20140129_results.html",
+      "sha256": "8b1ce8f90af3df49cc695a82a14f0f0be3aec66e4ef46464c5aa982f7e2d8f5b",
+      "retrieved": 20261210,
+      "quote": "«Об установлении результатов рассмотрения ... „О Верховном Суде Российской Федерации и прокуратуре Российской Федерации“ ... принято постановление 137 0 0"
+     }
+    ]
+   },
+   "signed": 20140205,
+   "published": [
+    {
+     "where": "Официальный интернет-портал правовой информации, № 0001201402060001",
+     "date": 20140206
+    },
+    {
+     "where": "Российская газета",
+     "date": 20140207
+    },
+    {
+     "where": "Парламентская газета",
+     "date": 20140212
+    },
+    {
+     "where": "Собрание законодательства РФ 2014 № 6 ст. 548",
+     "date": null
+    }
+   ],
+   "inforce": 20140206,
+   "inforce_basis": "art. 2 part 1: in force on the day of official publication (first publication pravo.gov.ru 06.02.2014)",
+   "sources_signing": [
+    {
+     "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/352924-6",
+     "file": "sources/procedure/sozd_352924-6.html",
+     "sha256": "5369c4c3f3d1acc67a9f23c130dc116349885d0a4e0cf3b10f84eb131b8f0f4a",
+     "retrieved": 20261210,
+     "quote": "2-ФКЗ 05.02.2014 закон подписан ... Официальный Интернет-портал (www.pravo.gov.ru) 06.02.2014 № 0001201402060001 Российская газета 07.02.2014 Парламентская газета 12.02.2014 Собрание законодательства Российской Федерации 2014 № 6 ст. 548"
+    }
+   ]
+  },
+  {
+   "id": "2014-11fkz",
+   "number": "11-ФКЗ",
+   "title": "О Совете Федерации Федерального Собрания Российской Федерации",
+   "bill": {
+    "number": "468171-6",
+    "url": "https://sozd.duma.gov.ru/bill/468171-6",
+    "introduced": 20140307,
+    "initiator": {
+     "kind": "deputies",
+     "who": "91 депутат Государственной Думы (А. А. Ищенко, В. В. Жириновский, С. М. Миронов и др.); art. 134 requires at least one fifth of deputies, i.e. 90",
+     "note": "not a presidential bill: SOZD lists 91 deputies as the initiator; reported in the Duma by V. V. Zhirinovsky"
+    },
+    "sources": [
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/468171-6",
+      "file": "sources/procedure/sozd_468171-6.html",
+      "sha256": "6b747847d6cbdbc38ca184c1a85bc3f72106510572b9157ae58fa92a93cefdb7",
+      "retrieved": 20261210,
+      "quote": "Субъект права законодательной инициативы Депутаты Государственной Думы А.А.Ищенко, В.В.Жириновский, С.В.Маринин, И.В.Лебедев, Н.В.Арефьев, С.М.Миронов ... 07.03.2014 19:37 зарегистрирован и направлен Председателю Государственной Думы"
+     },
+     {
+      "url": "http://transcript.duma.gov.ru/node/4079/",
+      "file": "sources/procedure/transcript_chronicle_20140513.html",
+      "sha256": "665739699fab87a5be92a0cd2fe3c72b6016b50b834c850f0affbdb3151769f1",
+      "retrieved": 20261210,
+      "quote": "О проекте закона Российской Федерации о поправке к Конституции Российской Федерации № 468171-6 \"О Совете Федерации Федерального Собрания Российской Федерации\" (в части, касающейся состава Совета Федерации)"
+     }
+    ]
+   },
+   "duma": {
+    "readings": [
+     {
+      "reading": 1,
+      "date": 20140513,
+      "resolution": "4287-6 ГД",
+      "vote": {
+       "for": 349,
+       "against": 21,
+       "abstained": 8,
+       "voted": 378,
+       "did_not_vote": 72,
+       "of": 450
+      },
+      "sources": [
+       {
+        "url": "http://transcript.duma.gov.ru/node/4078/",
+        "file": "sources/procedure/transcript_20140513.html",
+        "sha256": "8fe593791e9611fa61ecee21fc00c63fe5db17bc7331969eed209dded8c7c164",
+        "retrieved": 20261210,
+        "quote": "4-й вопрос, проект закона Российской Федерации о поправке к Конституции Российской Федерации \"О Совете Федерации Федерального Собрания Российской Федерации\". ... Проголосовало за 349 чел. 77,6 % Проголосовало против 21 чел. 4,7 % Воздержалось 8 чел. 1,8 % Голосовало 378 чел. Не голосовало 72 чел."
+       }
+      ],
+      "disagreement": {
+       "source": "vote.duma.gov.ru per-deputy data",
+       "poll_id": 85757,
+       "vote": {
+        "for": 348,
+        "against": 21,
+        "abstained": 8,
+        "deputies_listed": 449
+       },
+       "note": "one fewer 'for' than the result announced in the chamber (stenogram) and shown on the SOZD page; the announced result is kept above",
+       "sources": [
+        {
+         "url": "https://github.com/data-dumaGovRu/vote/tree/b9f6118273703c24a4775523e334b632b81376b3/poll",
+         "file": "sources/attempts/misc/votes_amendment_bills.tsv",
+         "sha256": "17ce9457a134f6f88316fbe82777f289fee63cc41b8d42a413bb17c5d1206dfa",
+         "retrieved": 20261210,
+         "note": "extract of per-deputy vote records from vote.duma.gov.ru, made by the attempts task; also used in data/attempts.json"
+        }
+       ]
+      }
+     },
+     {
+      "reading": 2,
+      "date": 20140521,
+      "resolution": "4353-6 ГД",
+      "vote": {
+       "for": 360,
+       "against": 9,
+       "abstained": 3,
+       "voted": 372,
+       "did_not_vote": 78,
+       "of": 450
+      },
+      "sources": [
+       {
+        "url": "http://transcript.duma.gov.ru/node/4090/",
+        "file": "sources/procedure/transcript_20140521.html",
+        "sha256": "150248ba07b5e21c9a9fd37205b5b962d48fbc2222942527d860a79c12ee044c",
+        "retrieved": 20261210,
+        "quote": "\"О Совете Федерации Федерального Собрания Российской Федерации\", второе чтение. ... Проголосовало за 360 чел. 80,0 % Проголосовало против 9 чел. 2,0 % Воздержалось 3 чел. 0,7 % Голосовало 372 чел. Не голосовало 78 чел."
+       }
+      ],
+      "disagreement": {
+       "source": "vote.duma.gov.ru per-deputy data",
+       "poll_id": 86369,
+       "vote": {
+        "for": 359,
+        "against": 9,
+        "abstained": 3,
+        "deputies_listed": 449
+       },
+       "note": "one fewer 'for' than the result announced in the chamber (stenogram) and shown on the SOZD page; the announced result is kept above",
+       "sources": [
+        {
+         "url": "https://github.com/data-dumaGovRu/vote/tree/b9f6118273703c24a4775523e334b632b81376b3/poll",
+         "file": "sources/attempts/misc/votes_amendment_bills.tsv",
+         "sha256": "17ce9457a134f6f88316fbe82777f289fee63cc41b8d42a413bb17c5d1206dfa",
+         "retrieved": 20261210,
+         "note": "extract of per-deputy vote records from vote.duma.gov.ru, made by the attempts task; also used in data/attempts.json"
+        }
+       ]
+      }
+     },
+     {
+      "reading": 3,
+      "date": 20140523,
+      "resolution": "4385-6 ГД",
+      "vote": {
+       "for": 345,
+       "against": 25,
+       "abstained": 3,
+       "voted": 373,
+       "did_not_vote": 77,
+       "of": 450
+      },
+      "sources": [
+       {
+        "url": "http://transcript.duma.gov.ru/node/4093/",
+        "file": "sources/procedure/transcript_20140523.html",
+        "sha256": "2506d4d0b40de83182fa6c316ffce24acf97c7df626c4b096b5ada779212ed1e",
+        "retrieved": 20261210,
+        "quote": "Законопроекты третьего чтения. 4-й пункт порядка работы, проект закона ... \"О Совете Федерации Федерального Собрания Российской Федерации\". ... Проголосовало за 345 чел. 76,7 % Проголосовало против 25 чел. 5,6 % Воздержалось 3 чел. 0,7 % Голосовало 373 чел. Не голосовало 77 чел."
+       }
+      ],
+      "disagreement": {
+       "source": "vote.duma.gov.ru per-deputy data",
+       "poll_id": 86507,
+       "vote": {
+        "for": 344,
+        "against": 25,
+        "abstained": 3,
+        "deputies_listed": 449
+       },
+       "note": "one fewer 'for' than the result announced in the chamber (stenogram) and shown on the SOZD page; the announced result is kept above",
+       "sources": [
+        {
+         "url": "https://github.com/data-dumaGovRu/vote/tree/b9f6118273703c24a4775523e334b632b81376b3/poll",
+         "file": "sources/attempts/misc/votes_amendment_bills.tsv",
+         "sha256": "17ce9457a134f6f88316fbe82777f289fee63cc41b8d42a413bb17c5d1206dfa",
+         "retrieved": 20261210,
+         "note": "extract of per-deputy vote records from vote.duma.gov.ru, made by the attempts task; also used in data/attempts.json"
+        }
+       ]
+      }
+     }
+    ],
+    "final": {
+     "date": 20140523,
+     "vote": {
+      "for": 345,
+      "against": 25,
+      "abstained": 3,
+      "voted": 373,
+      "did_not_vote": 77,
+      "of": 450
+     }
+    },
+    "total_deputies": 450,
+    "threshold_two_thirds": 300
+   },
+   "federation_council": {
+    "date": 20140528,
+    "resolution": "200-СФ",
+    "vote": {
+     "for": 137,
+     "against": 0,
+     "abstained": 6
+    },
+    "total_members": 170,
+    "total_members_basis": "two per subject, 85 subjects after the admission of Республика Крым and Севастополь in March 2014; seated members not checked",
+    "threshold_three_quarters": 128,
+    "sources": [
+     {
+      "url": "http://council.gov.ru/activity/meetings/43185/results/",
+      "file": "sources/procedure/council_20140528_results.html",
+      "sha256": "c1f20511fc880b7620bc7f944c36d53113066f14a2b5c3b5c9c0bbb56c42eeec",
+      "retrieved": 20261210,
+      "quote": "«О Совете Федерации Федерального Собрания Российской Федерации» ... одобрен проект закона РФ 137 0 6"
+     },
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/468171-6",
+      "file": "sources/procedure/sozd_468171-6.html",
+      "sha256": "6b747847d6cbdbc38ca184c1a85bc3f72106510572b9157ae58fa92a93cefdb7",
+      "retrieved": 20261210,
+      "quote": "Рассмотрение закона на заседании Совета Федерации 200-СФ 28.05.2014 закон одобрен (Дата направления уведомления в Государственную Думу 15.07.2014; Дата направления Президенту Российской Федерации 15.07.2014)"
+     }
+    ]
+   },
+   "regions": {
+    "approved": 85,
+    "subjects": 85,
+    "threshold_two_thirds": 57,
+    "all_approved_by": null,
+    "all_approved_by_status": "date of the last regional decision not found; the Federation Council established the result on 09.07.2014",
+    "established": {
+     "date": 20140709,
+     "resolution": "302-СФ",
+     "vote": {
+      "for": 156,
+      "against": 0,
+      "abstained": 0
+     }
+    },
+    "sources": [
+     {
+      "url": "https://legalacts.ru/doc/postanovlenie-sf-fs-rf-ot-09072014-n/",
+      "file": "sources/procedure/legalacts_sf_302-SF_20140709.html",
+      "sha256": "c237aa038e6553f5e694831b884e01dc524f29728f9a5eb1bf75214f77ecc882",
+      "retrieved": 20261210,
+      "quote": "ПОСТАНОВЛЕНИЕ от 9 июля 2014 г. N 302-СФ ... рассмотрен и одобрен законодательными (представительными) органами государственной власти 85 субъектов Российской Федерации"
+     },
+     {
+      "url": "http://council.gov.ru/activity/meetings/44451/results/",
+      "file": "sources/procedure/council_20140709_results.html",
+      "sha256": "8747f0652175d320a0719be15f529bf95af72a4096eb4502557ffc6be42a3ac4",
+      "retrieved": 20261210,
+      "quote": "«Об установлении результатов рассмотрения ... „О Совете Федерации Федерального Собрания Российской Федерации“ ... принято постановление 156 0 0"
+     }
+    ]
+   },
+   "signed": 20140721,
+   "published": [
+    {
+     "where": "Официальный интернет-портал правовой информации, № 0001201407220002",
+     "date": 20140722
+    },
+    {
+     "where": "Российская газета",
+     "date": 20140723
+    },
+    {
+     "where": "Парламентская газета",
+     "date": 20140801
+    },
+    {
+     "where": "Собрание законодательства РФ 2014 № 30 (ч. 1) ст. 4202",
+     "date": null
+    }
+   ],
+   "inforce": 20140722,
+   "inforce_basis": "art. 2: in force on the day of official publication after approval by two thirds of the subjects (first publication pravo.gov.ru 22.07.2014)",
+   "sources_signing": [
+    {
+     "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/468171-6",
+     "file": "sources/procedure/sozd_468171-6.html",
+     "sha256": "6b747847d6cbdbc38ca184c1a85bc3f72106510572b9157ae58fa92a93cefdb7",
+     "retrieved": 20261210,
+     "quote": "11-ФКЗ 21.07.2014 закон подписан ... Официальный Интернет-портал (www.pravo.gov.ru) 22.07.2014 № 0001201407220002 Российская газета 23.07.2014 Парламентская газета 01.08.2014 Собрание законодательства Российской Федерации 2014 № 30 (ч. 1) ст. 4202"
+    }
+   ]
+  },
+  {
+   "id": "2020-1fkz",
+   "number": "1-ФКЗ",
+   "title": "О совершенствовании регулирования отдельных вопросов организации и функционирования публичной власти",
+   "title_note": "introduced as «... организации публичной власти»; renamed at the second reading (10.03.2020)",
+   "bill": {
+    "number": "885214-7",
+    "url": "https://sozd.duma.gov.ru/bill/885214-7",
+    "introduced": 20200120,
+    "initiator": {
+     "kind": "president",
+     "who": "Президент Российской Федерации (В. В. Путин)"
+    },
+    "sources": [
+     {
+      "url": "http://web.archive.org/web/20220805180519id_/https://sozd.duma.gov.ru/bill/885214-7",
+      "file": "sources/procedure/sozd_885214-7.html",
+      "sha256": "720144afbd8580cb32ff6477afead1c27edad99ae7756527fc908d8356fc1919",
+      "retrieved": 20261210,
+      "quote": "Субъект права законодательной инициативы Президент Российской Федерации ... 20.01.2020 16:24 зарегистрирован и направлен Председателю Государственной Думы"
+     }
+    ]
+   },
+   "duma": {
+    "readings": [
+     {
+      "reading": 1,
+      "date": 20200123,
+      "resolution": "7618-7 ГД",
+      "vote": {
+       "for": 432,
+       "against": 0,
+       "abstained": 0,
+       "voted": 432,
+       "did_not_vote": 18,
+       "of": 450
+      },
+      "detail": "two identical votes: 11:58 on the amendment (art. 1), 12:00 on the bill as a whole",
+      "sources": [
+       {
+        "url": "http://transcript.duma.gov.ru/node/5381/",
+        "file": "sources/procedure/transcript_20200123.html",
+        "sha256": "22b68dd0549e690f83942502967111a1f236ee944b04f18b6e144ce11ad227e8",
+        "retrieved": 20261210,
+        "quote": "ставится на голосование вначале поправка к Конституции ... Проголосовало за 432 чел. 96,0 % Проголосовало против 0 чел. 0,0 % Воздержалось 0 чел. 0,0 % Голосовало 432 чел. Не голосовало 18 чел."
+       }
+      ]
+     },
+     {
+      "reading": 2,
+      "date": 20200310,
+      "resolution": "7866-7 ГД",
+      "vote": {
+       "for": 382,
+       "against": 0,
+       "abstained": 44,
+       "voted": 426,
+       "did_not_vote": 24,
+       "of": 450
+      },
+      "sources": [
+       {
+        "url": "http://transcript.duma.gov.ru/node/5430/",
+        "file": "sources/procedure/transcript_20200310.html",
+        "sha256": "a094c33ddb304253d17873146a96945b133b621c6bfae9a57d4849b7c4fc4de6",
+        "retrieved": 20261210,
+        "quote": "\"О совершенствовании регулирования отдельных вопросов организации и функционирования публичной власти\", второе чтение ... Проголосовало за 382 чел. 84,9 % Проголосовало против 0 чел. 0,0 % Воздержалось 44 чел. 9,8 % Голосовало 426 чел. Не голосовало 24 чел."
+       }
+      ]
+     },
+     {
+      "reading": 3,
+      "date": 20200311,
+      "resolution": "7867-7 ГД",
+      "vote": {
+       "for": 383,
+       "against": 0,
+       "abstained": 43,
+       "voted": 426,
+       "did_not_vote": 24,
+       "of": 450
+      },
+      "detail": "two identical votes: 10:45 on art. 1, 10:47 on the law as a whole",
+      "sources": [
+       {
+        "url": "http://transcript.duma.gov.ru/node/5427/",
+        "file": "sources/procedure/transcript_20200311.html",
+        "sha256": "6cac84dd63e0c644360b45f8c1fc358c7e2ccd89b428f45efec90a705c60795d",
+        "retrieved": 20261210,
+        "quote": "\"О совершенствовании регулирования отдельных вопросов организации и функционирования публичной власти\" в целом, третье чтение. ... Проголосовало за 383 чел. 85,1 % Проголосовало против 0 чел. 0,0 % Воздержалось 43 чел. 9,6 % Голосовало 426 чел. Не голосовало 24 чел. 5,3 % Результат: принято ... Закон одобрен"
+       }
+      ]
+     }
+    ],
+    "final": {
+     "date": 20200311,
+     "vote": {
+      "for": 383,
+      "against": 0,
+      "abstained": 43,
+      "voted": 426,
+      "did_not_vote": 24,
+      "of": 450
+     }
+    },
+    "total_deputies": 450,
+    "threshold_two_thirds": 300
+   },
+   "federation_council": {
+    "date": 20200311,
+    "resolution": "75-СФ",
+    "vote": {
+     "for": 160,
+     "against": 1,
+     "abstained": 3
+    },
+    "detail": "two votes with the same result: on the amendment (art. 1) and on the law as a whole",
+    "total_members": 170,
+    "total_members_basis": "two per subject, 85 subjects; no presidential representatives (art. 95 part 2 as of 2014) had been appointed: the Chamber's voting system counted 170 on 14.03.2020 (163 voted, 7 did not)",
+    "threshold_three_quarters": 128,
+    "sources": [
+     {
+      "url": "http://council.gov.ru/activity/meetings/114339/results/",
+      "file": "sources/procedure/council_20200311_results.html",
+      "sha256": "320430932d0762fb1b0b2d61f07f4c9591ebd154b13cd9db41944965cdd06a68",
+      "retrieved": 20261210,
+      "quote": "«О совершенствовании регулирования отдельных вопросов организации и функционирования публичной власти» ... одобрена поправка к Конституции РФ одобрен проект закона РФ 160 160 1 1 3 3"
+     },
+     {
+      "url": "http://web.archive.org/web/20220805180519id_/https://sozd.duma.gov.ru/bill/885214-7",
+      "file": "sources/procedure/sozd_885214-7.html",
+      "sha256": "720144afbd8580cb32ff6477afead1c27edad99ae7756527fc908d8356fc1919",
+      "retrieved": 20261210,
+      "quote": "Рассмотрение закона на заседании Совета Федерации 75-СФ 11.03.2020 закон одобрен"
+     },
+     {
+      "url": "http://council.gov.ru/activity/meetings/114778/transcript/",
+      "file": "sources/procedure/council_20200314_transcript.html",
+      "sha256": "a04b97184f06444e0e5c0e001496fcbee229772ac5552d0c2295bd216a1146f3",
+      "retrieved": 20261210,
+      "quote": "Результаты голосования (10 час. 03 мин. 00 сек.) За 163 чел. 95,9% Против 0 чел. 0,0% Воздержалось 0 чел. 0,0% Голосовало 163 чел. Не голосовало 7 чел."
+     }
+    ]
+   },
+   "regions": {
+    "approved": 85,
+    "subjects": 85,
+    "threshold_two_thirds": 57,
+    "all_approved_by": 20200313,
+    "all_approved_by_status": "Klishas at the 14.03.2020 sitting: by Thursday (12.03) 80 resolutions had arrived and 81 subjects had voted; the last five arrived 'yesterday' (13.03)",
+    "established": {
+     "date": 20200314,
+     "resolution": "98-СФ",
+     "vote": {
+      "for": 164,
+      "against": 1,
+      "abstained": 0
+     },
+     "disagreement": "SOZD dates event 6.4 (98-СФ) 13.03.2020; the Federation Council's results page and stenogram put the 477th sitting on 14.03.2020 at 10:00"
+    },
+    "sources": [
+     {
+      "url": "http://council.gov.ru/activity/meetings/114778/transcript/",
+      "file": "sources/procedure/council_20200314_transcript.html",
+      "sha256": "a04b97184f06444e0e5c0e001496fcbee229772ac5552d0c2295bd216a1146f3",
+      "retrieved": 20261210,
+      "quote": "законодательные (представительные) органы государственной власти всех 85 субъектов Российской Федерации рассмотрели Закон ... и одобрили его. По состоянию на четверг ... у нас было 80 постановлений, в реальности голосовал 81 субъект. Вчера поступили пять оставшихся постановлений."
+     },
+     {
+      "url": "http://council.gov.ru/activity/meetings/114778/results/",
+      "file": "sources/procedure/council_20200314_results.html",
+      "sha256": "2a285694c74d7fbc332252b8fe6557b04fe9c6fe1ea6c1d6304ff3e13c3f1771",
+      "retrieved": 20261210,
+      "quote": "«Об установлении результатов рассмотрения ... „О совершенствовании регулирования отдельных вопросов организации и функционирования публичной власти“ ... принято постановление 164 1 0"
+     },
+     {
+      "url": "http://web.archive.org/web/20220805180519id_/https://sozd.duma.gov.ru/bill/885214-7",
+      "file": "sources/procedure/sozd_885214-7.html",
+      "sha256": "720144afbd8580cb32ff6477afead1c27edad99ae7756527fc908d8356fc1919",
+      "retrieved": 20261210,
+      "quote": "Установление результатов рассмотрения принятого закона о поправках к Конституции субъектами Российской Федерации 98-СФ 13.03.2020 закон одобрен (Дата направления закона Президенту Российской Федерации 14.03.2020)"
+     }
+    ]
+   },
+   "signed": 20200314,
+   "published": [
+    {
+     "where": "Официальный интернет-портал правовой информации, № 0001202003140001",
+     "date": 20200314
+    },
+    {
+     "where": "Российская газета",
+     "date": 20200316
+    },
+    {
+     "where": "Парламентская газета",
+     "date": 20200320
+    },
+    {
+     "where": "Собрание законодательства РФ 2020 № 11 ст. 1416",
+     "date": null
+    }
+   ],
+   "inforce": 20200704,
+   "inforce_basis": "art. 3: the law (art. 3 itself) took effect on publication 14.03.2020; art. 2 (the vote) took effect after the Constitutional Court's positive opinion; art. 1 (all text changes) took effect «со дня официального опубликования результатов общероссийского голосования», which Decree No 445 of 03.07.2020 fixed as 4 July 2020",
+   "sources_signing": [
+    {
+     "url": "http://web.archive.org/web/20220805180519id_/https://sozd.duma.gov.ru/bill/885214-7",
+     "file": "sources/procedure/sozd_885214-7.html",
+     "sha256": "720144afbd8580cb32ff6477afead1c27edad99ae7756527fc908d8356fc1919",
+     "retrieved": 20261210,
+     "quote": "1-ФКЗ 14.03.2020 закон подписан ... Официальный Интернет-портал (www.pravo.gov.ru) 14.03.2020 № 0001202003140001 Российская газета 16.03.2020 Парламентская газета 20.03.2020 Собрание законодательства Российской Федерации 2020 № 11 ст. 1416"
+    },
+    {
+     "url": "http://kremlin.ru/acts/news/63598",
+     "file": "sources/procedure/kremlin_news_63598_decree445.html",
+     "sha256": "1f1ce693685905a2ba2e6a4c4a60d9221351feaac7fd16107ae2b9cb233edba8",
+     "retrieved": 20261210,
+     "quote": "Поправки в Конституцию Российской Федерации, предусмотренные статьей 1 Закона ... вступают в силу 4 июля 2020 г."
+    }
+   ],
+   "constitutional_court": {
+    "date": 20200316,
+    "number": "1-З",
+    "title": "Заключение Конституционного Суда Российской Федерации о соответствии положениям глав 1, 2 и 9 Конституции Российской Федерации не вступивших в силу положений Закона Российской Федерации о поправке к Конституции Российской Федерации \"О совершенствовании регулирования отдельных вопросов организации и функционирования публичной власти\", а также о соответствии Конституции Российской Федерации порядка вступления в силу статьи 1 данного Закона в связи с запросом Президента Российской Федерации",
+    "conclusion": "both questions answered yes: the order of entry into force of art. 1 complies with the Constitution, and the provisions not yet in force comply with chapters 1, 2 and 9",
+    "published": {
+     "where": "Российская газета № 56 (8110)",
+     "date": 20200317
+    },
+    "sources": [
+     {
+      "url": "https://rg.ru/2020/03/17/ks-rf-popravki-dok.html",
+      "file": "sources/procedure/rg_20200317_ks_1-Z.html",
+      "sha256": "03c923f3676dabebc93cb08b116285f744e96b9d1c2e1c06fbe6a51bc46dce62",
+      "retrieved": 20261210,
+      "quote": "1) порядок вступления в силу статьи 1 Закона ... соответствует Конституции Российской Федерации; 2) не вступившие в силу положения Закона ... соответствуют положениям глав 1, 2 и 9 Конституции Российской Федерации."
+     }
+    ]
+   },
+   "all_russian_vote": {
+    "official_date": 20200701,
+    "voting_period": [
+     20200625,
+     20200701
+    ],
+    "voting_period_basis": "Decree No 354 of 01.06.2020 set 1 July 2020; CEC resolution No 250/1840-7 of 02.06.2020 allowed voting from 25 to 30 June 2020 as well (originally Decree No 188 of 17.03.2020 had set 22 April 2020; postponed)",
+    "question": "Вы одобряете изменения в Конституцию Российской Федерации?",
+    "electors": 109190337,
+    "ballots_issued": 74215555,
+    "participants": 74114217,
+    "turnout_percent": 67.97,
+    "turnout_basis": "ballots issued / electors, as published by the CEC; the CEC resolution counts as participants the 74 114 217 ballots found in boxes",
+    "yes": 57747288,
+    "yes_percent": 77.92,
+    "no": 15761978,
+    "no_percent": 21.27,
+    "invalid": 604951,
+    "figures_status": "participants and yes (with 77.92%) are quoted from CEC resolution No 256/1888-7; electors, ballots issued, no and invalid come from the CEC protocol table as reproduced by ru.wikipedia (the CEC site izbirkom.ru is geo-blocked and its archived copies show a captcha); 21.27% against is also in news reports",
+    "cec_resolution": {
+     "number": "256/1888-7",
+     "date": 20200703
+    },
+    "results_published": {
+     "date": 20200704,
+     "where": "Российская газета № 144 (8198), online 04.07.2020 00:01"
+    },
+    "sources": [
+     {
+      "url": "https://legalacts.ru/doc/postanovlenie-tsik-rossii-ot-03072020-n-2561888-7-o-rezultatakh/",
+      "file": "sources/procedure/legalacts_cik_256-1888-7.html",
+      "sha256": "ff83511bb885d8cdec1e2158684438b4451c1c54fced6aa026bdef0642cd6de3",
+      "retrieved": 20261210,
+      "quote": "в общероссийском голосовании ... состоявшемся 1 июля 2020 года, приняли участие 74 114 217 граждан Российской Федерации. ... ответили \"Да\" 57 747 288 граждан Российской Федерации, что составляет 77,92 процента"
+     },
+     {
+      "url": "https://rg.ru/2020/07/04/cik-post-rezultaty-site-dok.html",
+      "file": "sources/procedure/rg_20200704_cik_256-1888-7.html",
+      "sha256": "6ba00609a8668ef940fdeb7b702b2458925aa3dfceb6c8a273a3e0ad15c641a3",
+      "retrieved": 20261210,
+      "quote": "04.07.2020 00:01 ... Постановление Центральной избирательной комиссии Российской Федерации от 3 июля 2020 года № 256 / 1888-7 ... Российская газета - Федеральный выпуск: №144(8198)"
+     },
+     {
+      "url": "https://legalacts.ru/doc/ukaz-prezidenta-rf-ot-01062020-n-354-ob-opredelenii/",
+      "file": "sources/procedure/legalacts_ukaz354_20200601.html",
+      "sha256": "4a168775b0fa7b9a6a8a9a8256c5ff985643a3ea6d8e988ace2f4f2857af1cb3",
+      "retrieved": 20261210,
+      "quote": "Определить 1 июля 2020 г. в качестве даты проведения общероссийского голосования"
+     },
+     {
+      "url": "https://legalacts.ru/doc/postanovlenie-tsik-rossii-ot-02062020-n-2501840-7-o-vnesenii/",
+      "file": "sources/procedure/legalacts_cik_250-1840-7.html",
+      "sha256": "0a082137fae6beae26b8aadc91317ebe51f0d939bfd0516408f2aad83147b98d",
+      "retrieved": 20261210,
+      "quote": "в день голосования, а также в период с 25 по 30 июня 2020 года"
+     },
+     {
+      "url": "https://ru.wikipedia.org/wiki/Общероссийское_голосование_по_поправкам_к_Конституции_России",
+      "retrieved": 20261210,
+      "quote": "«Да» 57 747 288 77,92 ... «Нет» 15 761 978 21,27 ... Число недействительных бюллетеней 604 951 ... Явка 74 215 555 67,97 ... Число избирателей 109 190 337",
+      "note": "table cites the CEC page vybory.izbirkom.ru (vibid=100100163596969, type=232)"
+     }
+    ]
+   }
+  }
+ ]
+}
