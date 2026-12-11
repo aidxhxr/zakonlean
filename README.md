@@ -1,4 +1,29 @@
-# Zakonlean
+<p align="center"><a href="https://zakon.aidxhxr.com"><img src="site/card.png" alt="Every word of Russia's Constitution drawn as lines of text and coloured by the law that wrote it: off-white for the text of 1993, red for the 2020 amendment, and a few words each in blue, green, gold and violet for the amendments of 2008 and 2014" width="100%"></a></p>
+
+<h1 align="center">Zakonlean <sub>(Законлин)</sub></h1>
+
+<p align="center"><b>Russia's Constitution, and every change ever made to it, as code a computer can check.</b><br>
+<i>Zakon</i> is Russian for law. Written in Lean 4, with a language for writing an amendment and seeing what it would change.</p>
+
+<p align="center">
+<a href="https://zakon.aidxhxr.com"><img alt="Site" src="https://img.shields.io/badge/site-zakon.aidxhxr.com-e5533d?style=flat-square"></a>
+<img alt="Lean 4.36" src="https://img.shields.io/badge/Lean-4.36-4f8cf0?style=flat-square">
+<img alt="115 theorems, 0 sorry" src="https://img.shields.io/badge/theorems-115%2C%200%20sorry-1fa88a?style=flat-square">
+<a href="LICENSE"><img alt="Apache 2.0" src="https://img.shields.io/badge/licence-Apache%202.0-c98f14?style=flat-square"></a>
+<a href="https://github.com/aidxhxr/zakonlean/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/aidxhxr/zakonlean?style=flat-square&color=9b85f0"></a>
+</p>
+
+<p align="center">
+<a href="https://zakon.aidxhxr.com/#findings">Read the findings</a> ·
+<a href="https://zakon.aidxhxr.com/#write">Write an amendment</a> ·
+<a href="https://zakon.aidxhxr.com/#explore">Every article, on any day</a> ·
+<a href="https://zakon.aidxhxr.com/#proofs">The proofs</a> ·
+<a href="#build">Build it</a>
+</p>
+
+---
+
+*The picture is today's text, drawn as lines and coloured by the law that wrote each word. Click it to open [the site](https://zakon.aidxhxr.com), where you can hover any word to read it and play the history from 1993.*
 
 The Constitution of the Russian Federation, as adopted on 12 December 1993 and as changed since, written in Lean 4 and checked by its kernel.
 
@@ -6,7 +31,15 @@ Every change to the text is an edit that has to find the exact words it removes.
 
 The idea comes from [Leanvidhan](https://github.com/Kuberwastaken/leanvidhan), which does this for the Constitution of India. Russia's text needed different choices. It has been amended far less often, but a single law in 2020 rewrote a third of it. Its list of regions changes by decree and by laws admitting new regions, not by amendment. Its first, second and ninth chapters cannot be amended at all.
 
-![Today's text, one square per word, coloured by the law that wrote it](figures/wordmap.svg)
+## Contents
+
+- [What the check turned up](#what-the-check-turned-up)
+- [How it works](#how-it-works)
+- [Write an amendment](#write-an-amendment)
+- [Build](#build)
+- [Layout](#layout)
+- [Sources, licence and citation](#sources-licence-and-citation)
+- [Limits](#limits)
 
 ## What the check turned up
 
@@ -18,7 +51,7 @@ The text adopted in 1993 had 9,103 words. Today it has 13,093. Twenty instrument
 
 ![Words in the Constitution over time](figures/growth.svg)
 
-The colours are worked out by replaying the history: when a law restates a whole part, the words it repeats unchanged keep their earlier author.
+Each law keeps one colour in every figure. The counts come from replaying the history: when a law restates a whole part, the words it repeats unchanged keep their earlier author.
 
 ### Chapters 1, 2 and 9 have never changed
 
@@ -183,6 +216,8 @@ python3 tools/figures.py         # the figures in this README
 python3 tools/site.py            # the website, as one page in site/dist/index.html
 ```
 
+The site is one static page. `site/card.png`, the picture at the top of this README, is a screenshot of that page opened at `#card`.
+
 ## Layout
 
 | Path | What it holds |
@@ -196,11 +231,16 @@ python3 tools/site.py            # the website, as one page in site/dist/index.h
 | `data/witnesses`, `data/collation.json` | The copies of the text and how they were reconciled |
 | `data/procedure.json`, `data/attempts.json`, `data/facts.json` | Votes, bills and other facts, each with a source |
 | `tools` | The Python scripts above |
-| `site` | The website |
+| `figures` | The figures in this README, drawn by `tools/figures.py` |
+| `site` | The website, live at [zakon.aidxhxr.com](https://zakon.aidxhxr.com) |
 
-## Sources
+## Sources, licence and citation
 
 The official publication of 6 October 2022 on publication.pravo.gov.ru; kremlin.ru; ConsultantPlus; Garant; ru.wikisource; archived copies of gov.ru (2000) and constitution.ru (2001); the State Duma's stenograms and voting records; the Federation Council's records; the Central Election Commission; and the official scans of every Law on Amendment, decree and admission law. Each data file lists its sources with addresses, retrieval dates and checksums. Official texts of laws are not subject to copyright in Russia (Civil Code, article 1259 part 6).
+
+[Apache 2.0](LICENSE) for the code, proofs, data files and site. The text of the Constitution and of the laws is not ours to license.
+
+If you use this work, please cite it: [CITATION.cff](CITATION.cff). To correct something or add a law, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Limits
 
