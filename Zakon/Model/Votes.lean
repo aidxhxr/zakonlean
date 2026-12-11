@@ -71,7 +71,7 @@ cleared both. -/
 
 theorem no_vote_in_136 : a136.speaks 20200314 txt!"голосовани" = false := by decide +kernel
 
-theorem law_asks_a_vote : law2020_1fkz.words.contains
+theorem law_asks_a_vote : law2020_1fkz.words.has 128881
     (txt!"считаются одобренными, если за них проголосовало более половины граждан Российской Федерации, принявших участие в общероссийском голосовании").fold = true := by
   decide +kernel
 
