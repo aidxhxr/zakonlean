@@ -1,0 +1,429 @@
+{
+ "today": [
+  {
+   "from": "56",
+   "words": "статьями 20, 21, 23",
+   "art": "20",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "56",
+   "words": "статьями 20, 21, 23",
+   "art": "21",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "56",
+   "words": "статьями 20, 21, 23",
+   "art": "23",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "72",
+   "words": "настоящей статьи",
+   "art": "72",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "76",
+   "words": "настоящей статьи",
+   "art": "76",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "76",
+   "words": "настоящей статьи",
+   "art": "76",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "81",
+   "words": "части 3 статьи 81",
+   "art": "81",
+   "part": "3",
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "83",
+   "words": "пункте «д.1» настоящей статьи",
+   "art": "83",
+   "part": null,
+   "point": "д.1",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "92.1",
+   "words": "статьей 93",
+   "art": "93",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "95",
+   "words": "статье 65",
+   "art": "65",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "95",
+   "words": "пунктах «б» и «в» части 2 настоящей статьи",
+   "art": "95",
+   "part": "2",
+   "point": "б",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "95",
+   "words": "пунктах «б» и «в» части 2 настоящей статьи",
+   "art": "95",
+   "part": "2",
+   "point": "в",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "103",
+   "words": "пункте «д.1» статьи 83",
+   "art": "83",
+   "part": null,
+   "point": "д.1",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "109",
+   "words": "статьями 111, 112 и 117",
+   "art": "111",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "109",
+   "words": "статьями 111, 112 и 117",
+   "art": "112",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "109",
+   "words": "статьями 111, 112 и 117",
+   "art": "117",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "109",
+   "words": "статьей 117",
+   "art": "117",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "112",
+   "words": "пункте «д.1» статьи 83",
+   "art": "83",
+   "part": null,
+   "point": "д.1",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "112",
+   "words": "частью 2 настоящей статьи",
+   "art": "112",
+   "part": "2",
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "112",
+   "words": "частью 2 настоящей статьи",
+   "art": "112",
+   "part": "2",
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "112",
+   "words": "пункте «д.1» статьи 83",
+   "art": "83",
+   "part": null,
+   "point": "д.1",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "112",
+   "words": "частью 4 статьи 111",
+   "art": "111",
+   "part": "4",
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "112",
+   "words": "пункте «д.1» статьи 83",
+   "art": "83",
+   "part": null,
+   "point": "д.1",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "117",
+   "words": "частями 3 — 5 статьи 109",
+   "art": "109",
+   "part": "3",
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "117",
+   "words": "частями 3 — 5 статьи 109",
+   "art": "109",
+   "part": "4",
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "117",
+   "words": "частями 3 — 5 статьи 109",
+   "art": "109",
+   "part": "5",
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "117",
+   "words": "частью 4 статьи 111",
+   "art": "111",
+   "part": "4",
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "125",
+   "words": "пунктах «а» и «б» части 2 настоящей статьи",
+   "art": "125",
+   "part": "2",
+   "point": "а",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "125",
+   "words": "пунктах «а» и «б» части 2 настоящей статьи",
+   "art": "125",
+   "part": "2",
+   "point": "б",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "125",
+   "words": "пунктах «а» и «б» части 2 настоящей статьи",
+   "art": "125",
+   "part": "2",
+   "point": "а",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "125",
+   "words": "пунктах «а» и «б» части 2 настоящей статьи",
+   "art": "125",
+   "part": "2",
+   "point": "б",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "125",
+   "words": "частями 2 и 3 статьи 107",
+   "art": "107",
+   "part": "2",
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "125",
+   "words": "частями 2 и 3 статьи 107",
+   "art": "107",
+   "part": "3",
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "125",
+   "words": "частью 2 статьи 108",
+   "art": "108",
+   "part": "2",
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "137",
+   "words": "статью 65",
+   "art": "65",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "137",
+   "words": "статью 65",
+   "art": "65",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  }
+ ],
+ "1993": [
+  {
+   "from": "56",
+   "words": "статьями 20, 21, 23",
+   "art": "20",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "56",
+   "words": "статьями 20, 21, 23",
+   "art": "21",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "56",
+   "words": "статьями 20, 21, 23",
+   "art": "23",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "72",
+   "words": "настоящей статьи",
+   "art": "72",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "76",
+   "words": "настоящей статьи",
+   "art": "76",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "76",
+   "words": "настоящей статьи",
+   "art": "76",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "109",
+   "words": "статьями 111 и 117",
+   "art": "111",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "109",
+   "words": "статьями 111 и 117",
+   "art": "117",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "109",
+   "words": "статьей 117",
+   "art": "117",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "137",
+   "words": "статью 65",
+   "art": "65",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "137",
+   "words": "статью 65",
+   "art": "65",
+   "part": null,
+   "point": null,
+   "ok": true,
+   "why": ""
+  }
+ ]
+}
