@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leanzakon: Russia's Constitution as code a computer can check</title>
+<meta name="claude:search" content="An interactive explainer of the 1993 Russian Constitution and every change to its text, checked word for word in the Lean proof assistant. Readers scrub a word map through time, read findings with charts, browse any article on any date, draft an amendment and see which procedure it needs, and search the proofs. White pages with one blue accent, like a legal data explorer or annotated constitution.">
+<meta name="description" content="The 1993 Constitution of the Russian Federation and every change to its text, written in Lean and checked word for word.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='1' width='14' height='14' rx='3.5' fill='%232457f5'/%3E%3Crect x='4' y='5' width='8' height='1.6' fill='white'/%3E%3Crect x='4' y='8.2' width='5' height='1.6' fill='white'/%3E%3C/svg%3E">
+<style>/*CSS*/</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="mark" href="#top"><span class="logo" aria-hidden="true"></span>Leanzakon</a>
+    <nav class="nav">
+      <a href="#findings">Findings</a>
+      <a href="#explore">Explore</a>
+      <a href="#write">Write an amendment</a>
+      <a href="#proofs">Proofs</a>
+      <a id="src-link" href="#top">Source</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <h1>Russia's Constitution as code a computer can check.</h1>
+    <p class="sub">The 1993 text and every change since, written in Lean. Each change must find the exact words it removes, and together they must rebuild today's text word for word.</p>
+    <figure class="card hero-fig" id="hero">
+      <div class="hero-head">
+        <div>
+          <div class="hero-date" id="hero-date">25 December 1993</div>
+          <div class="hero-note" id="hero-note"></div>
+        </div>
+        <div class="hero-ctl">
+          <button class="btn play" id="hero-play" type="button" aria-label="Play the history"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-play" d="M5 3.5v9l7.5-4.5z"/><g class="i-pause"><rect x="4" y="3.5" width="3" height="9" rx="0.6"/><rect x="9" y="3.5" width="3" height="9" rx="0.6"/></g></svg><span id="hero-play-label">Play</span></button>
+        </div>
+      </div>
+      <div class="slider-row">
+        <input type="range" id="hero-range" min="0" max="100" value="100" aria-label="Date">
+        <svg class="ticks" id="hero-ticks" aria-hidden="true"></svg>
+      </div>
+      <div class="canvas-box" id="hero-box">
+        <canvas id="hero-canvas" role="img" aria-label="Every word of the Constitution on the chosen day, one mark per word, coloured by the instrument that wrote it."></canvas>
+        <div class="tip" id="hero-tip" hidden></div>
+      </div>
+      <figcaption class="keyrow" id="hero-key"></figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap"><div class="counts" id="counts"></div></section>
+
+  <section class="wrap block" id="findings">
+    <div class="eyebrow">Findings</div>
+    <h2 class="sec-title">What the check turned up</h2>
+    <div id="findings-list"></div>
+  </section>
+
+  <section class="wrap block" id="how">
+    <div class="eyebrow">How it works</div>
+    <h2 class="sec-title">Three ideas carry the whole check</h2>
+    <div class="steps" id="steps"></div>
+    <div class="snippet card" id="snippet"></div>
+  </section>
+
+  <section class="wrap block" id="explore">
+    <div class="eyebrow">Explore</div>
+    <h2 class="sec-title">Every article, on any day</h2>
+    <p class="lead">Pick an article and move the date. Words that a later instrument wrote are underlined in its colour. Below the text is every change the article has had.</p>
+    <div class="explore card">
+      <aside class="ex-list">
+        <input type="search" id="ex-find" placeholder="Find an article or a phrase" aria-label="Find an article or a phrase">
+        <div id="ex-units"></div>
+      </aside>
+      <div class="ex-main" id="ex-main"></div>
+    </div>
+  </section>
+
+  <section class="wrap block" id="write">
+    <div class="eyebrow">Write an amendment</div>
+    <h2 class="sec-title">Change an article and see what it takes</h2>
+    <p class="lead">Edit today's text of any article. The page works out which procedure the Constitution demands, which tests stop holding, and writes your change in the project's amendment language.</p>
+    <div class="write">
+      <div class="card w-edit">
+        <label class="lbl" for="w-unit">Article</label>
+        <select id="w-unit"></select>
+        <textarea id="w-text" spellcheck="false" aria-label="Article text"></textarea>
+        <div class="w-tools"><button class="btn ghost" id="w-reset" type="button">Reset to today's text</button><span class="muted small" id="w-stat"></span></div>
+      </div>
+      <div class="w-out">
+        <div class="card w-card" id="w-proc"></div>
+        <div class="card w-card" id="w-tests"></div>
+        <div class="card w-card code-card" id="w-lean"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap block" id="proofs">
+    <div class="eyebrow">Proofs</div>
+    <h2 class="sec-title">Every theorem, by file</h2>
+    <div class="proof-head"><input type="search" id="pf-find" placeholder="Search theorems" aria-label="Search theorems"><span class="muted small" id="pf-count"></span></div>
+    <div id="pf-list"></div>
+  </section>
+
+  <section class="wrap block" id="limits"></section>
+</main>
+
+<div class="wrap"><footer class="foot" id="foot"></footer></div>
+
+<script type="application/json" id="data">{/*DATA*/}</script>
+<script>/*JS*/</script>
+</body>
+</html>
