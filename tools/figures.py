@@ -4,9 +4,8 @@ from html import escape
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "figures"
-FONT = "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-INK, MUTED, LINE, BLUE, C1993, C65 = "#0b0f19", "#5b6475", "#e3e7ee", "#2457f5", "#cfd5df", "#8f9bb3"
-TINTS = ["#c3d0fc", "#a3b7fa", "#7d9af8", "#5b81f7"]
+FONT = "'Golos Text', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+BG, INK, MUTED, LINE, TRACK, MARK = "#0e0f12", "#e9e7e1", "#9c9ea6", "#2a2c33", "#1d1f25", "#dcdad3"
 WORD = re.compile(r"\w+")
 SHORT = {
     "2008-6fkz": "2008: longer terms for the President and Duma",
@@ -15,7 +14,6 @@ SHORT = {
     "2014-11fkz": "2014: Federation Council",
     "2020-1fkz": "2020: organisation of public power",
 }
-BLOCKS = ["Preamble", "Ch. 1", "Ch. 2", "Ch. 3", "Ch. 4", "Ch. 5", "Ch. 6", "Ch. 7", "Ch. 8", "Ch. 9", "Section Two"]
 CHAPTERS = ["Preamble", "1  Foundations of the constitutional system", "2  Rights and freedoms", "3  Federal structure",
             "4  The President", "5  The Federal Assembly", "6  The Government", "7  Courts and prosecutors",
             "8  Local self-government", "9  Amendment and revision", "Section Two: final and transitional"]
@@ -29,11 +27,9 @@ for f in glob.glob(str(ROOT / "data/laws/*.json")):
     laws[l["id"]] = l
 order = sorted(laws, key=lambda k: (laws[k]["inforce"], laws[k]["signed"], k))
 amend = [k for k in order if laws[k]["kind"] == "amendment"]
-color = {"1993": C1993, **{k: C65 for k in order}}
-for i, k in enumerate(amend):
-    color[k] = BLUE if i == len(amend) - 1 else TINTS[min(i, 3)]
+color = {"1993": MARK, "2008-6fkz": "#4f8cf0", "2008-7fkz": "#1fa88a", "2014-2fkz": "#c98f14", "2014-11fkz": "#9b85f0",
+         "2020-1fkz": "#e5533d", "a65": "#7b808a"}
 group = lambda a: a if a == "1993" or laws[a]["kind"] == "amendment" else "a65"
-color["a65"] = C65
 
 
 def spans(s):
@@ -139,7 +135,7 @@ allwords = [w for _, _, ws in units for w in ws]
 
 def svg(W, H, body):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">'
-            f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="10" fill="#fff" stroke="{LINE}"/>{body}</svg>\n')
+            f'<rect width="{W}" height="{H}" rx="10" fill="{BG}"/>{body}</svg>\n')
 
 
 def t(x, y, s, size=13, fill=INK, anchor="start", weight=400):
@@ -148,6 +144,11 @@ def t(x, y, s, size=13, fill=INK, anchor="start", weight=400):
 
 def rect(x, y, w, h, fill, rx=0):
     return f'<rect x="{x}" y="{y}" width="{max(w, 0)}" height="{h}" rx="{rx}" fill="{fill}"/>'
+
+
+def bar(x, y, w, h, fill, r=3):
+    r = min(r, w / 2)
+    return f'<path d="M{x:.1f},{y}h{w - r:.1f}a{r},{r} 0 0 1 {r},{r}v{h - 2 * r}a{r},{r} 0 0 1 {-r},{r}h{r - w:.1f}z" fill="{fill}"/>'
 
 
 def fmt(n):
@@ -162,10 +163,10 @@ def pct(n):
 def legend(x, y, items, W):
     out, cx = [], x
     for c, label in items:
-        w = 22 + len(label) * 6.6
+        w = 24 + len(label) * 6.6
         if cx + w > W - 24:
             cx, y = x, y + 22
-        out += [rect(cx, y - 10, 12, 12, c, 3), t(cx + 18, y, label, 12, MUTED)]
+        out += [rect(cx, y - 6, 14, 4, c, 2), t(cx + 20, y, label, 12, MUTED)]
         cx += w + 14
     return "".join(out), y
 
@@ -174,62 +175,41 @@ def keys():
     return [("1993", "Text of 1993")] + [(k, SHORT[k]) for k in amend] + [("a65", "Article 65 decrees and admission laws")]
 
 
-def wordmap():
-    P, C, X0, Y0 = 6, 150, 96, 48
-    W = X0 + C * P + 24
-    pats = "".join(f'<pattern id="p{i}" width="{P}" height="{P}" patternUnits="userSpaceOnUse"><rect width="{P - 1}" height="{P - 1}" fill="{c}"/></pattern>'
-                   for i, c in enumerate([C1993] + [color[k] for k in amend] + [C65]))
-    pid = {k: i for i, k in enumerate(["1993"] + amend + ["a65"])}
-    body, y = [f"<defs>{pats}</defs>", t(24, 30, f"Today's text, {fmt(len(allwords))} words, one square per word, coloured by the law that wrote it", 13, MUTED)], Y0
-    for b in range(11):
-        ws = [w for _, ch, words in units if ch == b for w in words]
-        body.append(t(24, y + 9, BLOCKS[b], 11, MUTED))
-        rows = (len(ws) + C - 1) // C
-        for r in range(rows):
-            row, c0 = ws[r * C:(r + 1) * C], 0
-            while c0 < len(row):
-                c1 = c0
-                while c1 < len(row) and row[c1] == row[c0]:
-                    c1 += 1
-                body.append(f'<rect x="{X0 + c0 * P}" y="{y + r * P}" width="{(c1 - c0) * P - 1}" height="{P - 1}" fill="url(#p{pid[row[c0]]})"/>')
-                c0 = c1
-        y += rows * P + 2 * P
-    lg, ly = legend(X0, y + 12, [(color[k], s) for k, s in keys()], W)
-    return svg(W, ly + 20, "".join(body) + lg)
-
-
 def share():
-    W, L, top = 860, 350, 46
+    W, L, top = 860, 380, 54
     rows = [(k, s, sum(1 for w in allwords if w == k)) for k, s in keys()]
     mx = max(n for *_, n in rows)
-    body = [t(24, 30, "Words in today's text, by the instrument that wrote them", 13, MUTED)]
+    body = [t(24, 34, "Words in today's text, by the instrument that wrote them", 13, MUTED)]
     for i, (k, s, n) in enumerate(rows):
         y = top + i * 30
-        bw = (W - L - 190) * n / mx
-        body += [t(24, y + 14, s, 13), rect(L, y + 3, max(bw, 2), 14, color[k], 3),
-                 t(L + max(bw, 2) + 8, y + 14, f"{fmt(n)}  ({pct(n)})", 12, MUTED)]
-    return svg(W, top + len(rows) * 30 + 14, "".join(body))
+        bw = max((W - L - 170) * n / mx, 2)
+        body += [rect(24, y + 8, 14, 4, color[k], 2), t(46, y + 14, s, 13), bar(L, y + 3, bw, 14, color[k]),
+                 t(L + bw + 8, y + 14, f"{fmt(n)}  ({pct(n)})", 12, MUTED)]
+    return svg(W, top + len(rows) * 30 + 12, "".join(body))
 
 
 def chapters():
-    W, L, top = 860, 300, 46
+    W, L, top = 860, 316, 54
     per = [[w for _, ch, words in units if ch == b for w in words] for b in range(11)]
     mx = max(len(ws) for ws in per)
-    body = [t(24, 30, "Words in each part of today's text, by author. Gray is the 1993 text.", 13, MUTED)]
+    body = [t(24, 34, "Words in each part of today's text, by author. Off-white is the 1993 text.", 13, MUTED)]
     for b, ws in enumerate(per):
         y = top + b * 30
         body.append(t(24, y + 14, CHAPTERS[b], 13))
         x = L
-        for k in ["1993"] + amend + ["a65"]:
-            n = sum(1 for w in ws if w == k)
-            if n:
-                bw = (W - L - 190) * n / mx
-                body.append(rect(x, y + 3, bw, 14, color[k]))
-                x += bw
+        segs = [(k, n) for k in ["1993"] + amend + ["a65"] if (n := sum(1 for w in ws if w == k))]
+        for k, n in segs[:-1]:
+            bw = max((W - L - 190) * n / mx - 2, 2)
+            body.append(rect(round(x, 1), y + 3, round(bw, 1), 14, color[k]))
+            x += bw + 2
+        k, n = segs[-1]
+        bw = max((W - L - 190) * n / mx, 2)
+        body.append(bar(x, y + 3, bw, 14, color[k]))
+        x += bw
         touched = any(w != "1993" for w in ws)
-        body.append(t(x + 8, y + 14, fmt(len(ws)) + ("" if touched else "   never changed"), 12, BLUE if not touched else MUTED, weight=500 if not touched else 400))
-    lg, ly = legend(24, top + 11 * 30 + 12, [(color[k], s) for k, s in keys()], W)
-    return svg(W, ly + 20, "".join(body) + lg)
+        body.append(t(round(x + 8, 1), y + 14, fmt(len(ws)) + ("" if touched else "   never changed"), 12, MUTED if touched else INK, weight=400 if touched else 500))
+    lg, ly = legend(24, top + 11 * 30 + 16, [(color[k], s) for k, s in keys()], W)
+    return svg(W, ly + 22, "".join(body) + lg)
 
 
 def year(d):
@@ -253,7 +233,7 @@ def count65(d):
 
 
 def subjects():
-    W, H, L, R, T, B = 860, 300, 56, 30, 50, 44
+    W, H, L, R, T, B = 860, 312, 56, 30, 58, 52
     days = sorted({e["day"] for e in history["65"]["edits"]} | {19931225})
     pts = [(d, count65(d)) for d in days]
     x0, x1 = 1993.9, 2027.0
@@ -266,40 +246,43 @@ def subjects():
         else:
             path.append(f"H{X(year(d)):.1f}V{Y(n):.1f}")
         prev = n
-    body = [t(24, 30, "Subjects of the Federation listed in article 65, counted from its words on each day", 13, MUTED)]
+    body = [t(24, 34, "Subjects of the Federation listed in article 65, counted from its words on each day", 13, MUTED)]
     for n in (83, 85, 87, 89):
-        body += [f'<line x1="{L}" y1="{Y(n)}" x2="{W - R}" y2="{Y(n)}" stroke="#f1f3f7"/>', t(L - 8, Y(n) + 4, n, 11, MUTED, "end")]
+        body += [f'<line x1="{L}" y1="{Y(n)}" x2="{W - R}" y2="{Y(n)}" stroke="{LINE}"/>', t(L - 8, Y(n) + 4, n, 11, MUTED, "end")]
     body += [axis(X, H - B + 6, x0, x1, [1995, 2000, 2005, 2010, 2015, 2020, 2025]),
-             f'<path d="{"".join(path)}" fill="none" stroke="{BLUE}" stroke-width="2"/>']
+             f'<path d="{"".join(path)}" fill="none" stroke="{MARK}" stroke-width="2"/>']
     last = None
     for d, n in pts:
         if n != last:
-            body += [f'<circle cx="{X(year(d))}" cy="{Y(n)}" r="3.5" fill="#fff" stroke="{BLUE}" stroke-width="1.5"/>']
+            body += [f'<circle cx="{X(year(d)):.1f}" cy="{Y(n):.1f}" r="4" fill="{BG}" stroke="{MARK}" stroke-width="2"/>']
             if d in (19931225, 20080301, 20140401, 20221005):
-                body.append(t(X(year(d)) + 6, Y(n) - 8, n, 12, INK, weight=600))
+                body.append(t(round(X(year(d)) + 7, 1), Y(n) - 9, n, 12, INK, weight=600))
         else:
-            body.append(f'<circle cx="{X(year(d))}" cy="{Y(n)}" r="2.5" fill="{C65}"/>')
+            body.append(f'<circle cx="{X(year(d)):.1f}" cy="{Y(n):.1f}" r="4" fill="{color["a65"]}" stroke="{BG}" stroke-width="2"/>')
         last = n
     body += [t(X(2006.6), Y(81.6), "six mergers, 2005 to 2008", 11, MUTED, "middle"),
              t(X(2014.3), Y(86.2), "2014", 11, MUTED, "middle"), t(X(2022.8), Y(90.3), "2022", 11, MUTED, "middle"),
-             t(W - R, H - 8, "Small gray dots are decrees that renamed a subject.", 11, MUTED, "end")]
+             t(W - R, H - 12, "Small gray dots are decrees that renamed a subject.", 11, MUTED, "end")]
     return svg(W, H, "".join(body))
 
 
 def growth():
-    W, H, L, R, T, B = 860, 280, 64, 30, 50, 44
+    W, H, L, R, T, B = 860, 284, 64, 30, 58, 40
     days = sorted({e["day"] for u in history.values() for e in u["edits"]})
     total = lambda d: sum(len(spans(blame(u, d)[0] or "")) for u in history.values())
     pts = [(19931225, total(19931225))] + [(d, total(d)) for d in days]
     x0, x1 = 1993.9, 2027.0
     X = lambda v: L + (W - L - R) * (v - x0) / (x1 - x0)
     Y = lambda n: T + (H - T - B) * (14000 - n) / (14000 - 8000)
-    path = f"M{X(year(pts[0][0])):.1f},{Y(pts[0][1]):.1f}" + "".join(f"H{X(year(d)):.1f}V{Y(n):.1f}" for d, n in pts[1:]) + f"H{X(2026.95):.1f}"
-    body = [t(24, 30, "Words in the Constitution over time", 13, MUTED)]
+    path = f"M{X(year(pts[0][0])):.0f},{Y(pts[0][1]):.0f}" + "".join(f"H{X(year(d)):.0f}V{Y(n):.0f}" for d, n in pts[1:]) + f"H{X(2026.95):.0f}"
+    i = days.index(laws["2020-1fkz"]["inforce"]) + 1
+    x = X(year(pts[i][0]))
+    body = [t(24, 34, "Words in the Constitution over time", 13, MUTED)]
     for n in (8000, 10000, 12000, 14000):
-        body += [f'<line x1="{L}" y1="{Y(n)}" x2="{W - R}" y2="{Y(n)}" stroke="#f1f3f7"/>', t(L - 8, Y(n) + 4, fmt(n), 11, MUTED, "end")]
-    body += [axis(X, H - B + 6, x0, x1, [1995, 2000, 2005, 2010, 2015, 2020, 2025]),
-             f'<path d="{path}" fill="none" stroke="{BLUE}" stroke-width="2"/>',
+        body += [f'<line x1="{L}" y1="{Y(n)}" x2="{W - R}" y2="{Y(n)}" stroke="{LINE}"/>', t(L - 8, Y(n) + 4, fmt(n), 11, MUTED, "end")]
+    body += [axis(X, H - B, x0, x1, [1995, 2000, 2005, 2010, 2015, 2020, 2025]),
+             f'<path d="{path}" fill="none" stroke="{MARK}" stroke-width="2"/>',
+             f'<line x1="{x:.0f}" y1="{Y(pts[i - 1][1]) - 1:.0f}" x2="{x:.0f}" y2="{Y(pts[i][1]) + 1:.0f}" stroke="{color["2020-1fkz"]}" stroke-width="2"/>',
              t(X(1994.3), Y(pts[0][1]) - 10, fmt(pts[0][1]) + " in 1993", 12, INK, weight=600),
              t(X(2020.5) - 6, Y(pts[-1][1]) - 10, "the 2020 law", 12, MUTED, "end"),
              t(X(2026.95), Y(pts[-1][1]) - 10, fmt(pts[-1][1]) + " today", 12, INK, "end", 600)]
@@ -307,40 +290,40 @@ def growth():
 
 
 def terms():
-    W, L = 860, 150
+    W, L = 860, 88
     x0, x1 = 1996, 2042
-    X = lambda v: L + (W - L - 24) * (v - x0) / (x1 - x0)
+    X = lambda v: L + (W - L - 36) * (v - x0) / (x1 - x0)
     held = [(1996, 2000, "Yeltsin"), (2000, 2004, "Putin"), (2004, 2008, "Putin"), (2008, 2012, "Medvedev"),
             (2012, 2018, "Putin"), (2018, 2024, "Putin"), (2024, 2030, "Putin"), (2030, 2036, "next"), (2036, 2042, "next")]
-    body = [t(24, 30, "Could the person who was President on 4 July 2020 run for each later term?", 13, MUTED)]
+    body = [t(24, 34, "Could the person who was President on 4 July 2020 run for each later term?", 13, MUTED)]
     for a, b, who in held:
-        fill = "#f6f7fa" if who == "next" else "#eef1f6"
-        body += [f'<rect x="{X(a) + 1}" y="46" width="{X(b) - X(a) - 2}" height="24" rx="4" fill="{fill}" stroke="{LINE}"/>',
-                 t((X(a) + X(b)) / 2, 62, who, 11, MUTED if who == "next" else INK, "middle"), t(X(a), 86, a, 10, MUTED, "middle")]
-    body.append(t(X(2042), 86, 2042, 10, MUTED, "middle"))
-    body += [f'<line x1="{X(2020.5)}" y1="92" x2="{X(2020.5)}" y2="206" stroke="{INK}" stroke-dasharray="3 3"/>',
-             t(X(2020.5) - 5, 104, "4 July 2020", 10, MUTED, "end")]
+        nxt = who == "next"
+        body += [f'<rect x="{X(a) + 1.5:.1f}" y="52.5" width="{X(b) - X(a) - 3:.1f}" height="23" rx="3" fill="{"none" if nxt else TRACK}" stroke="{LINE if nxt else TRACK}"/>',
+                 t(round((X(a) + X(b)) / 2, 1), 68, who, 11, MUTED if nxt else INK, "middle"), t(round(X(a), 1), 93, a, 11, MUTED, "middle")]
+    body.append(t(X(2042), 93, 2042, 11, MUTED, "middle"))
+    body += [f'<line x1="{X(2020.5):.1f}" y1="100" x2="{X(2020.5):.1f}" y2="216" stroke="{color["2020-1fkz"]}" stroke-width="1.5" stroke-dasharray="4 3"/>',
+             t(round(X(2020.5) - 6, 1), 111, "4 July 2020", 11, MUTED, "end")]
     rules = [("1993 text: no more than two in a row", ["barred", "barred", "barred"]),
              ("2020 text, part 3 alone: two in total", ["barred", "barred", "barred"]),
              ("2020 text with part 3.1: earlier terms not counted", ["allowed", "allowed", "barred"])]
     for i, (name, vs) in enumerate(rules):
-        y = 110 + i * 34
+        y = 118 + i * 34
         body.append(t(24, y + 16, name, 12))
         for (a, b, _), v in zip(held[6:], vs):
             ok = v == "allowed"
-            body += [f'<rect x="{X(a) + 3}" y="{y}" width="{X(b) - X(a) - 6}" height="24" rx="4" fill="{BLUE if ok else "#fff"}" stroke="{BLUE if ok else LINE}"/>',
-                     t((X(a) + X(b)) / 2, y + 16, v, 12, "#fff" if ok else MUTED, "middle", 600 if ok else 400)]
-    body.append(t(24, 226, "Served in full under part 3.1, that is 2000 to 2008 and 2012 to 2036: 32 years. Each verdict is a theorem in Zakon/Model/Terms.lean.", 11, MUTED))
-    return svg(W, 242, "".join(body))
+            body += [f'<rect x="{X(a) + 3.5:.1f}" y="{y + 0.5}" width="{X(b) - X(a) - 7:.1f}" height="23" rx="3" fill="{INK if ok else "none"}" stroke="{INK if ok else "#3b3e46"}"/>',
+                     t(round((X(a) + X(b)) / 2, 1), y + 16, v, 12, BG if ok else MUTED, "middle", 600 if ok else 400)]
+    body.append(t(24, 238, "Served in full under part 3.1, that is 2000 to 2008 and 2012 to 2036: 32 years. Each verdict is a theorem in Zakon/Model/Terms.lean.", 11, MUTED))
+    return svg(W, 256, "".join(body))
 
 
 def votes():
     proc = {l["id"]: l for l in json.loads((ROOT / "data/procedure.json").read_text())["laws"]}
-    W, L, top, cw = 860, 330, 64, 155
+    W, L, top, cw = 860, 330, 70, 155
     cols = [("State Duma", 2 / 3), ("Federation Council", 3 / 4), ("Regional legislatures", 2 / 3)]
-    body = [t(24, 30, "Votes for each Law on Amendment against the share the Constitution requires (dark tick)", 13, MUTED)]
+    body = [t(24, 34, "Votes for each Law on Amendment against the share the Constitution requires (light tick)", 13, MUTED)]
     for j, (c, _) in enumerate(cols):
-        body.append(t(L + j * (cw + 16), 54, c, 12, INK, weight=600))
+        body.append(t(L + j * (cw + 16), 62, c, 12, INK, weight=600))
     for i, k in enumerate(amend):
         p, y = proc[k], top + 12 + i * 40
         cells = [(p["duma"]["final"]["vote"]["for"], 450), (p["federation_council"]["vote"]["for"], p["federation_council"]["total_members"]),
@@ -348,10 +331,10 @@ def votes():
         body.append(t(24, y + 13, SHORT[k], 12))
         for j, ((n, d), (_, need)) in enumerate(zip(cells, cols)):
             x = L + j * (cw + 16)
-            body += [rect(x, y + 2, cw, 12, "#eef1f6", 3), rect(x, y + 2, cw * n / d, 12, color[k] if k != amend[0] else TINTS[1], 3),
-                     f'<rect x="{x + cw * need - 1}" y="{y - 2}" width="2" height="20" fill="{INK}"/>',
+            body += [rect(x, y + 4, cw, 8, TRACK, 3), rect(x, y + 4, round(cw * n / d, 1), 8, color[k], 3),
+                     rect(round(x + cw * need - 3), y, 6, 16, BG), rect(round(x + cw * need - 1), y, 2, 16, INK),
                      t(x, y + 30, f"{n} of {d}", 11, MUTED)]
-    return svg(W, top + 12 + len(amend) * 40 + 10, "".join(body))
+    return svg(W, top + 12 + len(amend) * 40 + 8, "".join(body))
 
 
 def bills():
@@ -360,20 +343,20 @@ def bills():
     rows = [("Regional legislatures", by.get("regional_legislature", 0), 0), ("Groups of deputies", by.get("deputies", 0), a["passed_by_initiator"].get("deputies", 0)),
             ("Federation Council or its members", by.get("federation_council", 0) + by.get("federation_council_members", 0), 0),
             ("The President", by.get("president", 0), a["passed_by_initiator"].get("president", 0))]
-    W, L, top, u = 860, 260, 46, 22
-    body = [t(24, 30, f"The {a['total']} bills to amend the Constitution introduced since 1994, by who introduced them", 13, MUTED)]
+    W, L, top, u = 860, 260, 54, 22
+    body = [t(24, 34, f"The {a['total']} bills to amend the Constitution introduced since 1994, by who introduced them", 13, MUTED)]
     for i, (name, n, ok) in enumerate(rows):
         y = top + i * 30
         body.append(t(24, y + 14, name, 13))
         for k in range(n):
-            body.append(rect(L + k * u, y + 2, u - 4, 16, BLUE if k < ok else C1993, 3))
+            body.append(rect(L + k * u, y + 2, u - 4, 16, INK if k < ok else "#54575f", 3))
         body.append(t(L + n * u + 6, y + 14, f"{n}" + ((", all became law" if ok == n else f", {ok} became law") if ok else ""), 12, MUTED))
-    return svg(W, top + 4 * 30 + 10, "".join(body))
+    return svg(W, top + 4 * 30 + 12, "".join(body))
 
 
 def main():
     OUT.mkdir(exist_ok=True)
-    figs = {"wordmap": wordmap, "share": share, "chapters": chapters, "growth": growth, "subjects": subjects,
+    figs = {"share": share, "chapters": chapters, "growth": growth, "subjects": subjects,
             "terms": terms, "votes": votes, "bills": bills}
     for name, f in figs.items():
         s = f()
