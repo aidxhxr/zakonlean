@@ -1204,7 +1204,7 @@ function md(t) { return esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").
   if (!cards.length) $("#limits").remove();
   else $("#limits").replaceChildren(h("h2", { class: "sec-title" }, "Limits and sources"),
     h("div", { class: "cols" }, cards.map(f => h("div", {}, h("h3", {}, f.title), f.lede ? h("p", {}, f.lede) : null, asList(f.body).map(p => h("p", {}, p))))));
-  $("#foot").replaceChildren(h("span", {}, "Zakonlean. After ", h("a", { href: "https://leanvidhan.kuber.studio" }, "Leanvidhan"), ", which did this for India. Not an official text and not legal advice."),
+  $("#foot").replaceChildren(h("span", {}, "Zakonlean. Not an official text and not legal advice."),
     h("span", {}, `Data built ${fmtDay(D.built)}`, D.source ? [" · ", h("a", { href: D.source }, "Source on GitHub")] : null));
 })();
 

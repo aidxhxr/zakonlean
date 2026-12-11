@@ -29,7 +29,7 @@ The Constitution of the Russian Federation, as adopted on 12 December 1993 and a
 
 Every change to the text is an edit that has to find the exact words it removes. Replayed in order, the 157 edits made by 20 laws and decrees have to rebuild today's official text character for character, and every word an edit inserts has to be quoted from the law that made it. On top of the text sit 115 theorems, tests and citations about what it says: term limits, how amendment works, how a government is formed, how many regions there are, and whether each amendment cleared its votes. None of them uses `sorry`.
 
-The idea comes from [Leanvidhan](https://github.com/Kuberwastaken/leanvidhan), which does this for the Constitution of India. Russia's text needed different choices. It has been amended far less often, but a single law in 2020 rewrote a third of it. Its list of regions changes by decree and by laws admitting new regions, not by amendment. Its first, second and ninth chapters cannot be amended at all.
+Only five laws have amended the text, but one of them, in 2020, rewrote a third of it. The list of regions changes by decree and by laws admitting new regions, not by amendment. The first, second and ninth chapters cannot be amended at all.
 
 ## Contents
 
