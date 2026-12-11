@@ -1,0 +1,201 @@
+[
+ {
+  "id": "rewrite",
+  "title": "One law in 2020 added 4,113 words. Everything else since 1993 added 361.",
+  "lede": "Twenty instruments have changed the text. One of them did almost all of it.",
+  "body": [
+   "The Constitution adopted on 12 December 1993 had about 9,100 words. Today it has about 13,100. Five Laws on Amendment and fifteen decrees and admission laws made 157 edits to 50 of its units.",
+   "The Law on Amendment of 14 March 2020 made 110 of those edits, created five new articles (67.1, 75.1, 79.1, 92.1 and 103.1) and added 4,113 words. It also restated another 2,117 words without changing them. The other nineteen instruments added 361 words between them, most of it in 2014 when the Supreme Arbitration Court was merged into the Supreme Court."
+  ],
+  "figure": "share_by_law",
+  "lean": {
+   "file": "Zakon/Replay.lean",
+   "theorems": [
+    "ch1_ok",
+    "ch3_ok",
+    "all_quoted"
+   ]
+  }
+ },
+ {
+  "id": "untouched",
+  "title": "Chapters 1, 2 and 9 have never changed",
+  "lede": "Every edit came by the road the Constitution gives it.",
+  "body": [
+   "The Constitution sets three ways to change it. Chapters 1 (the foundations), 2 (rights and freedoms) and 9 (amendment) cannot be revised by the Federal Assembly at all (article 135). Chapters 3 to 8 change by a Law on Amendment, approved by two thirds of the regional legislatures (article 136). Article 65, the list of regions, changes by a law admitting or forming a region, or by a decree entering a new name (article 137).",
+   "Each edit in the history records the instrument that made it, so this can be checked rather than assumed. No edit has ever touched chapters 1, 2 or 9, the preamble or Section Two. Every Law on Amendment stayed inside chapters 3 to 8. Every decree and admission law changed article 65 and nothing else, and no Law on Amendment ever changed article 65.",
+   "This checks where the words changed, not what they mean. Critics of the 2020 amendment argued that new articles in chapter 3 change the meaning of chapters 1 and 2. That is a question for readers, not for the kernel."
+  ],
+  "figure": "untouched",
+  "lean": {
+   "file": "Zakon/Procedure.lean",
+   "theorems": [
+    "closed_chapters",
+    "amendments_in_3_to_8",
+    "article_137_only_65",
+    "article_65_only_by_137"
+   ]
+  }
+ },
+ {
+  "id": "terms",
+  "title": "A term limit that set no limit, and the reset that replaced it",
+  "lede": "Three versions of article 81 give three different answers to how long one person can be President.",
+  "body": [
+   "The 1993 text said no one may hold the office «более двух сроков подряд», more than two terms in a row. A career of two terms on and one off obeys that rule forever. Lean proves that for any number of terms there is a career that obeys the 1993 rule and holds at least that many.",
+   "In 2020 the word «подряд» was removed: two terms, full stop. But a new part 3.1 says the limit applies to a person who «занимавшему и (или) занимающему», held or holds, the office «без учета числа сроков», without counting the terms held when the amendment came into force.",
+   "Applied to the terms that actually happened: the 2024 term was the third in a row (2012, 2018, 2024), so the 1993 rule would have barred it, and it was the fifth in total, so the two-term rule would have too. Part 3.1 allows it, and one more from 2030. A term from 2036 is barred. Served in full, that is 32 years as President.",
+   "The words «занимавшему и (или) занимающему» reach a former President as well as the incumbent. Dmitry Medvedev, with one term behind him, could seek two more under part 3.1, where part 3 alone gives him one."
+  ],
+  "figure": "terms",
+  "lean": {
+   "file": "Zakon/Model/Terms.lean",
+   "theorems": [
+    "no_limit_1993",
+    "barred_by_1993",
+    "barred_by_two_terms",
+    "allowed_by_reset",
+    "allowed_2030",
+    "barred_2036",
+    "thirty_two_years",
+    "medvedev_reset"
+   ]
+  }
+ },
+ {
+  "id": "selfprotect",
+  "title": "The amendment rule protects itself",
+  "lede": "Russia's drafters closed the loophole Kurt Gödel worried about.",
+  "body": [
+   "In 1947 Kurt Gödel told a judge he had found a way to turn the United States into a dictatorship without breaking its constitution. The usual reading is a two-step: first amend the rule on amendment, then do what it used to forbid. India's Parliament tried exactly that in the 1970s.",
+   "Article 135 says chapters 1, 2 and 9 cannot be revised by the Federal Assembly, and article 135 itself sits in chapter 9. Lean proves the general fact behind this: a list of protected chapters survives every sequence of lawful amendments if and only if it protects the chapter that holds the list. Had article 135 stood in chapter 8, two lawful steps would have been enough to undo it.",
+   "Revising those chapters needs a Constitutional Assembly, convened under a federal constitutional law. That law has never been adopted. Eight drafts were introduced between 1997 and 2023; two were withdrawn, three returned, and three rejected, the last on 13 June 2023."
+  ],
+  "figure": null,
+  "lean": {
+   "file": "Zakon/Model/Entrenchment.lean",
+   "theorems": [
+    "stands_iff",
+    "art135_stands",
+    "art135_elsewhere",
+    "rule_in_its_own_chapter",
+    "never_touched"
+   ]
+  }
+ },
+ {
+  "id": "subjects",
+  "title": "The list of regions: 89, 83, 85, 89",
+  "lede": "Lean counts the subjects in article 65 on any day, from the words of the article.",
+  "body": [
+   "Article 65 listed 89 subjects in 1993. Six mergers between 2005 and 2008 brought the list to 83. Two entries were added in 2014 and four in 2022, bringing it back to 89. Five decrees changed names: Ingushetia, North Ossetia–Alania, Kalmykia, Chuvashia, Yugra, and in 2019 Kuzbass.",
+   "The number is not only a list. Two thirds of it is how many regional legislatures must approve an amendment, and twice it is the number of regional senators in the Federation Council.",
+   "The text is recorded as Russia publishes it. The UN General Assembly declared the 2014 and 2022 annexations of Ukrainian territory invalid (resolution 68/262, 100 votes to 11, and resolution ES-11/4, 143 votes to 5). Recording the text takes no view on that."
+  ],
+  "figure": "subjects",
+  "lean": {
+   "file": "Zakon/Model/Subjects.lean",
+   "theorems": [
+    "counts",
+    "quiet_years"
+   ]
+  }
+ },
+ {
+  "id": "votes",
+  "title": "Every amendment cleared its thresholds, counted from the text",
+  "lede": "The denominators come from the Constitution itself: 450 deputies, two senators per region, two thirds of the regions in article 65 on the day.",
+  "body": [
+   "All five Laws on Amendment passed the State Duma with at least 345 of 450 votes (300 needed) and the Federation Council with at least 80 percent of its members (75 needed). The closest was the 2014 law on the Council itself: 137 of 170 senators, where 128 were enough. Every regional legislature approved each law.",
+   "Article 136 asks for no popular vote. The 2020 law added one in its own article 3, approved if more than half of those taking part said yes. On 1 July 2020, 57,747,288 of 74,114,217 participants voted yes (77.92 percent). That also clears the stricter bar article 135 sets for adopting a new Constitution by nationwide vote, where more than half of all voters must also take part.",
+   "For the 2013 and 2014 laws, the per-deputy records on the Duma's voting site show one vote fewer than the totals announced in the chamber. The outcome is the same either way."
+  ],
+  "figure": "votes",
+  "lean": {
+   "file": "Zakon/Model/Votes.lean",
+   "theorems": [
+    "all_passed",
+    "council_sizes",
+    "closest",
+    "either_count",
+    "cleared_its_own_bar",
+    "cleared_135s_bar_too"
+   ]
+  }
+ },
+ {
+  "id": "government",
+  "title": "The Duma can delay a Prime Minister, not stop one",
+  "lede": "After three refusals the President appoints. Nothing says the three nominees must differ.",
+  "body": [
+   "Under article 111 the President nominates and the State Duma votes. After three rejections the President appoints the Prime Minister anyway. In 1993 the President then had to dissolve the Duma, so refusing cost deputies their seats. Since 2020 the President may dissolve it, and a Prime Minister appointed that way is safe from a vote of no confidence for a year (article 117 part 6).",
+   "If the President nominates the same person three times, that person is Prime Minister whatever the Duma votes, under either text. The Duma's votes matter only when the President chooses to nominate someone else."
+  ],
+  "figure": null,
+  "lean": {
+   "file": "Zakon/Model/Government.lean",
+   "theorems": [
+    "president_decides",
+    "within_three",
+    "price_of_refusal",
+    "duma_matters_only_if"
+   ]
+  }
+ },
+ {
+  "id": "attempts",
+  "title": "47 bills to amend the Constitution, 5 laws",
+  "lede": "Four of the five came from the President.",
+  "body": [
+   "Since 1994, 47 bills to amend the Constitution have been introduced in the State Duma: 19 by regional legislatures, 19 by groups of deputies, 5 by the Federation Council or its members, and 4 by the President. All four of the President's became law. Of the other 43, one did: the 2014 law on the Federation Council, introduced by 91 deputies.",
+   "None has been introduced since the 2021 election. The bill list comes from the Duma's public feed, which runs to February 2025, and from records of its sittings after that."
+  ],
+  "figure": "attempts",
+  "lean": null
+ },
+ {
+  "id": "witness",
+  "title": "The copies agree today. The early ones did not.",
+  "lede": "Every text here is voted on by several independent copies.",
+  "body": [
+   "Today's text was taken from four web copies (the Kremlin, ConsultantPlus, Garant and Wikisource) and checked against a reading of the scanned official publication of 6 October 2022. The four agree letter for letter. The only real difference found is a semicolon on the Kremlin's site that ends article 102 part 1 point «м», where the official text has a full stop.",
+   "The 1993 text has no machine-readable official copy, so four early copies vote on every word. The government's own site, gov.ru, carried the text in 2000 with errors: chapter 3 titled «Федеральное устройство» instead of «Федеративное устройство», and «соединяя» instead of «сохраняя» in the preamble. Constitution.ru in 2001 printed «преследуется» for «преследуются» in article 3 and «Российской Федерация» in articles 61 and 87. Each was outvoted."
+  ],
+  "figure": "witness",
+  "lean": null
+ },
+ {
+  "id": "checked",
+  "title": "A checker that catches mistakes",
+  "lede": "A checker that accepts everything would also accept the truth.",
+  "body": [
+   "So every one of the 157 edits was broken on purpose in four ways: left out, moved one byte along, with one byte changed, and made twice. Lean rejects all 628 broken histories. That is a theorem too."
+  ],
+  "figure": null,
+  "lean": {
+   "file": "Zakon/Tests/Mutation.lean",
+   "theorems": [
+    "caught",
+    "mutant_count"
+   ]
+  }
+ },
+ {
+  "id": "limits",
+  "title": "Limits",
+  "body": [
+   "This is an independent project, built largely by AI models under one person's direction, and not reviewed by lawyers.",
+   "The proofs are about words, or about small programs written to model a rule. They do not say what a court would hold. Where a model stands between the text and a theorem, the model is a reading.",
+   "The 1993 text rests on early web copies, not on a scan of the Российская газета of 25 December 1993. Article 65 in 1993 rests on two copies. Six of the sixteen versions of article 65 are reconstructed from the instruments, not seen in a dated copy.",
+   "Where a law does not say where a name goes in the list of article 65, the placement follows the official editions.",
+   "This is not an official text and not legal advice. The official text is published at publication.pravo.gov.ru."
+  ]
+ },
+ {
+  "id": "sources",
+  "title": "Sources",
+  "body": [
+   "The official publication of 6 October 2022 on publication.pravo.gov.ru; kremlin.ru; ConsultantPlus; Garant; ru.wikisource; web.archive.org copies of gov.ru (2000) and constitution.ru (2001); the State Duma's stenograms and voting records; the Federation Council's records; the Central Election Commission; the official scans of every Law on Amendment, decree and admission law. Every file is listed with its address and sha256 in the data folder."
+  ]
+ }
+]
