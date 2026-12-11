@@ -1,0 +1,158 @@
+[
+ {
+  "name": "democratic_federal",
+  "doc": "Russia is a democratic federal state under the rule of law, with a republican form of government.",
+  "article": "1",
+  "quote": "демократическое федеративное правовое государство с республиканской формой правления"
+ },
+ {
+  "name": "rights_highest_value",
+  "doc": "The person, and the person's rights and freedoms, are the highest value.",
+  "article": "2",
+  "quote": "Человек, его права и свободы являются высшей ценностью."
+ },
+ {
+  "name": "no_state_ideology",
+  "doc": "No ideology may be made the state's or compulsory.",
+  "article": "13",
+  "quote": "Никакая идеология не может устанавливаться в качестве государственной или обязательной."
+ },
+ {
+  "name": "secular",
+  "doc": "Russia is a secular state.",
+  "article": "14",
+  "quote": "Российская Федерация — светское государство."
+ },
+ {
+  "name": "treaties_over_laws",
+  "doc": "Where a treaty and a federal law differ, the treaty applies.",
+  "article": "15",
+  "quote": "то применяются правила международного договора"
+ },
+ {
+  "name": "foundations_first",
+  "doc": "No other provision may contradict the foundations of the constitutional order.",
+  "article": "16",
+  "quote": "Никакие другие положения настоящей Конституции не могут противоречить основам конституционного строя Российской Федерации."
+ },
+ {
+  "name": "right_to_life",
+  "doc": "Everyone has the right to life.",
+  "article": "20",
+  "quote": "Каждый имеет право на жизнь."
+ },
+ {
+  "name": "forty_eight_hours",
+  "doc": "No detention beyond 48 hours without a court's decision.",
+  "article": "22",
+  "quote": "До судебного решения лицо не может быть подвергнуто задержанию на срок более 48 часов."
+ },
+ {
+  "name": "no_censorship",
+  "doc": "Censorship is forbidden.",
+  "article": "29",
+  "quote": "Цензура запрещается."
+ },
+ {
+  "name": "assembly",
+  "doc": "Citizens may assemble peacefully, without weapons.",
+  "article": "31",
+  "quote": "имеют право собираться мирно, без оружия"
+ },
+ {
+  "name": "no_extradition",
+  "doc": "A citizen cannot be expelled or handed to another state.",
+  "article": "61",
+  "quote": "не может быть выслан за пределы Российской Федерации или выдан другому государству"
+ },
+ {
+  "name": "state_forming_people",
+  "doc": "Russian is the state language, as the language of the state-forming people (2020).",
+  "article": "68",
+  "quote": "русский язык как язык государствообразующего народа"
+ },
+ {
+  "name": "marriage",
+  "doc": "Marriage is protected as a union of a man and a woman (2020).",
+  "article": "72",
+  "quote": "защита института брака как союза мужчины и женщины"
+ },
+ {
+  "name": "interstate_decisions",
+  "doc": "Decisions of interstate bodies read against the Constitution are not to be carried out (2020).",
+  "article": "79",
+  "quote": "не подлежат исполнению в Российской Федерации"
+ },
+ {
+  "name": "no_alienation",
+  "doc": "Acts aimed at giving away territory, and calls for them, are not allowed (2020).",
+  "article": "67",
+  "quote": "направленные на отчуждение части территории Российской Федерации, а также призывы к таким действиям не допускаются"
+ },
+ {
+  "name": "president_six_years",
+  "doc": "The President is elected for six years.",
+  "article": "81",
+  "quote": "избирается сроком на шесть лет"
+ },
+ {
+  "name": "two_terms",
+  "doc": "Not more than two terms.",
+  "article": "81",
+  "quote": "не может занимать должность Президента Российской Федерации более двух сроков."
+ },
+ {
+  "name": "terms_reset",
+  "doc": "The terms held before 2020 are not counted.",
+  "article": "81",
+  "quote": "без учета числа сроков"
+ },
+ {
+  "name": "residence_25",
+  "doc": "A candidate must have lived in Russia for at least 25 years.",
+  "article": "81",
+  "quote": "не менее 25 лет"
+ },
+ {
+  "name": "senator_for_life",
+  "doc": "A former President is a senator for life.",
+  "article": "95",
+  "quote": "— пожизненно"
+ },
+ {
+  "name": "duma_450",
+  "doc": "The State Duma has 450 deputies.",
+  "article": "95",
+  "quote": "Государственная Дума состоит из 450 депутатов."
+ },
+ {
+  "name": "duma_five_years",
+  "doc": "The State Duma is elected for five years.",
+  "article": "96",
+  "quote": "избирается сроком на пять лет"
+ },
+ {
+  "name": "three_rejections",
+  "doc": "After three rejections of a Prime Minister, the President appoints.",
+  "article": "111",
+  "quote": "После трехкратного отклонения"
+ },
+ {
+  "name": "court_11",
+  "doc": "The Constitutional Court has 11 judges.",
+  "article": "125",
+  "quote": "состоит из 11 судей"
+ },
+ {
+  "name": "entrenched",
+  "doc": "Chapters 1, 2 and 9 cannot be revised by the Federal Assembly.",
+  "article": "135",
+  "quote": "Положения глав 1, 2 и 9 Конституции Российской Федерации не могут быть пересмотрены Федеральным Собранием."
+ },
+ {
+  "name": "two_thirds_of_subjects",
+  "doc": "Amendments to chapters 3 to 8 need two thirds of the subjects' legislatures.",
+  "article": "136",
+  "quote": "не менее чем двух третей субъектов Российской Федерации"
+ }
+]

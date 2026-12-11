@@ -1,0 +1,807 @@
+[
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "democratic_federal",
+  "kind": "test",
+  "doc": "Russia is a democratic federal state under the rule of law, with a republican form of government.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "rights_highest_value",
+  "kind": "test",
+  "doc": "The person, and the person's rights and freedoms, are the highest value.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "no_state_ideology",
+  "kind": "test",
+  "doc": "No ideology may be made the state's or compulsory.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "secular",
+  "kind": "test",
+  "doc": "Russia is a secular state.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "treaties_over_laws",
+  "kind": "test",
+  "doc": "Where a treaty and a federal law differ, the treaty applies.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "foundations_first",
+  "kind": "test",
+  "doc": "No other provision may contradict the foundations of the constitutional order.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "right_to_life",
+  "kind": "test",
+  "doc": "Everyone has the right to life.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "forty_eight_hours",
+  "kind": "test",
+  "doc": "No detention beyond 48 hours without a court's decision.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "no_censorship",
+  "kind": "test",
+  "doc": "Censorship is forbidden.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "assembly",
+  "kind": "test",
+  "doc": "Citizens may assemble peacefully, without weapons.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "no_extradition",
+  "kind": "test",
+  "doc": "A citizen cannot be expelled or handed to another state.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "state_forming_people",
+  "kind": "test",
+  "doc": "Russian is the state language, as the language of the state-forming people (2020).",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "marriage",
+  "kind": "test",
+  "doc": "Marriage is protected as a union of a man and a woman (2020).",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "interstate_decisions",
+  "kind": "test",
+  "doc": "Decisions of interstate bodies read against the Constitution are not to be carried out (2020).",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "no_alienation",
+  "kind": "test",
+  "doc": "Acts aimed at giving away territory, and calls for them, are not allowed (2020).",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "president_six_years",
+  "kind": "test",
+  "doc": "The President is elected for six years.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "two_terms",
+  "kind": "test",
+  "doc": "Not more than two terms.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "terms_reset",
+  "kind": "test",
+  "doc": "The terms held before 2020 are not counted.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "residence_25",
+  "kind": "test",
+  "doc": "A candidate must have lived in Russia for at least 25 years.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "senator_for_life",
+  "kind": "test",
+  "doc": "A former President is a senator for life.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "duma_450",
+  "kind": "test",
+  "doc": "The State Duma has 450 deputies.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "duma_five_years",
+  "kind": "test",
+  "doc": "The State Duma is elected for five years.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "three_rejections",
+  "kind": "test",
+  "doc": "After three rejections of a Prime Minister, the President appoints.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "court_11",
+  "kind": "test",
+  "doc": "The Constitutional Court has 11 judges.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "entrenched",
+  "kind": "test",
+  "doc": "Chapters 1, 2 and 9 cannot be revised by the Federal Assembly.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Charter.lean",
+  "name": "two_thirds_of_subjects",
+  "kind": "test",
+  "doc": "Amendments to chapters 3 to 8 need two thirds of the subjects' legislatures.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Kernel/Cite.lean",
+  "name": "says_of_at",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Kernel/Cite.lean",
+  "name": "Says.bytes",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Kernel/History.lean",
+  "name": "Op.run_splice",
+  "kind": "theorem",
+  "doc": "An accepted splice replaces `old` by `new` and touches nothing else.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Kernel/History.lean",
+  "name": "sameText_eq",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Kernel/History.lean",
+  "name": "ok_sound",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Kernel/History.lean",
+  "name": "on_of_settled",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Kernel/History.lean",
+  "name": "on_of_untouched",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Kernel/Text.lean",
+  "name": "dec_enc",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Kernel/Text.lean",
+  "name": "dec_append",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Kernel/Text.lean",
+  "name": "dec_add_mul",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Kernel/Text.lean",
+  "name": "dec_mod",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Kernel/Text.lean",
+  "name": "slice_bytes",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Kernel/Text.lean",
+  "name": "splice_bytes",
+  "kind": "theorem",
+  "doc": "The arithmetic is text editing: what stood before `i` and after the cut is untouched, and `new` stands between.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Kernel/Text.lean",
+  "name": "has_sound",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Entrenchment.lean",
+  "name": "not_by_parliament",
+  "kind": "cite",
+  "doc": "",
+  "says": "a135 at 19931225 says \"Положения глав 1, 2 и 9 Конституции Российской Федерации не могут быть пересмотрены Федеральным Собранием.\""
+ },
+ {
+  "file": "Zakon/Model/Entrenchment.lean",
+  "name": "assembly_needs_a_law",
+  "kind": "cite",
+  "doc": "",
+  "says": "a135 at 19931225 says \"то в соответствии с федеральным конституционным законом созывается Конституционное Собрание\""
+ },
+ {
+  "file": "Zakon/Model/Entrenchment.lean",
+  "name": "rule_in_its_own_chapter",
+  "kind": "theorem",
+  "doc": "Article 135 stands in chapter 9, one of the chapters it protects.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Entrenchment.lean",
+  "name": "never_touched",
+  "kind": "theorem",
+  "doc": "And no instrument has ever changed a word of chapters 1, 2 or 9.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Entrenchment.lean",
+  "name": "stands_of_self",
+  "kind": "theorem",
+  "doc": "If the rule protects its own chapter, it holds forever.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Entrenchment.lean",
+  "name": "two_step",
+  "kind": "theorem",
+  "doc": "If it does not, and the rule's chapter could be rewritten to protect nothing, two lawful steps undo any protection: first rewrite the rule, then the chapter it guarded.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Entrenchment.lean",
+  "name": "stands_iff",
+  "kind": "theorem",
+  "doc": "**Exactly when the rule protects its own chapter**, given that the rule's chapter could be rewritten to protect nothing and the rule protects some other chapter.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Entrenchment.lean",
+  "name": "art135_protects_itself",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Entrenchment.lean",
+  "name": "art135_stands",
+  "kind": "theorem",
+  "doc": "Chapters 1, 2 and 9 stay as they are under any sequence of amendments the Federal Assembly can lawfully make.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Entrenchment.lean",
+  "name": "art135_elsewhere",
+  "kind": "theorem",
+  "doc": "Had article 135 stood in chapter 8, two steps would have been enough.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Government.lean",
+  "name": "consent_1993",
+  "kind": "cite",
+  "doc": "",
+  "says": "a111 at 19931225 says \"назначается Президентом Российской Федерации с согласия Государственной Думы\""
+ },
+ {
+  "file": "Zakon/Model/Government.lean",
+  "name": "must_dissolve",
+  "kind": "cite",
+  "doc": "",
+  "says": "a111 at 19931225 says \"назначает Председателя Правительства Российской Федерации, распускает Государственную Думу и назначает новые выборы\""
+ },
+ {
+  "file": "Zakon/Model/Government.lean",
+  "name": "may_dissolve",
+  "kind": "cite",
+  "doc": "",
+  "says": "a111 at 20200704 says \"В этом случае Президент Российской Федерации вправе распустить Государственную Думу\""
+ },
+ {
+  "file": "Zakon/Model/Government.lean",
+  "name": "year_of_grace",
+  "kind": "cite",
+  "doc": "Since 2020 a Prime Minister appointed over three refusals is also safe from a vote of no confidence for a year.",
+  "says": "a117 at 20200704 says \"а также в течение года после назначения Председателя Правительства Российской Федерации в соответствии с частью 4 статьи 111\""
+ },
+ {
+  "file": "Zakon/Model/Government.lean",
+  "name": "president_decides",
+  "kind": "theorem",
+  "doc": "**The Duma can delay, not decide.** If the President nominates the same person each time, that person is Prime Minister, whatever the Duma votes, under either text.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Government.lean",
+  "name": "within_three",
+  "kind": "theorem",
+  "doc": "Within three rounds.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Government.lean",
+  "name": "price_of_refusal",
+  "kind": "theorem",
+  "doc": "In 1993 three refusals cost the Duma its seats; since 2020 only if the President wishes.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Government.lean",
+  "name": "duma_matters_only_if",
+  "kind": "theorem",
+  "doc": "The only way the Duma's votes matter at all is if the President nominates someone else.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Subjects.lean",
+  "name": "twoThirds_spec",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Subjects.lean",
+  "name": "counts",
+  "kind": "theorem",
+  "doc": "89 in 1993, six mergers down to 83 by March 2008, 85 from April 2014, 89 from October 2022.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Subjects.lean",
+  "name": "quiet_years",
+  "kind": "theorem",
+  "doc": "The count is the same on every day between those changes that the history records.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "four_years",
+  "kind": "cite",
+  "doc": "",
+  "says": "a81 at 19931225 says \"избирается на четыре года\""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "in_a_row",
+  "kind": "cite",
+  "doc": "",
+  "says": "a81 at 19931225 says \"более двух сроков подряд.\""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "six_years",
+  "kind": "cite",
+  "doc": "",
+  "says": "a81 at 20081231 says \"избирается сроком на шесть лет\""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "two_terms",
+  "kind": "cite",
+  "doc": "",
+  "says": "a81 at 20200704 says \"более двух сроков.\\n3.1.\""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "held_or_holds",
+  "kind": "cite",
+  "doc": "",
+  "says": "a81 at 20200704 says \"применяется к лицу, занимавшему и (или) занимающему должность Президента Российской Федерации, без учета числа сроков\""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "in_a_row_gone",
+  "kind": "theorem",
+  "doc": "In 2020 the word \"подряд\" left article 81.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "six_years_from_2012",
+  "kind": "theorem",
+  "doc": "The 2008 law applies the six-year term only to a President elected after it came into force.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "inARow_false",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "inARow_tf",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "tandem_inARow",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "tandem_held",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "no_limit_1993",
+  "kind": "theorem",
+  "doc": "**Under the 1993 text there is no limit.** For any number of terms, some career obeys \"not more than two terms in a row\" and holds at least that many.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "limit_2020",
+  "kind": "theorem",
+  "doc": "Under the 2020 text, without part 3.1, nobody holds more than two terms.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "barred_by_1993",
+  "kind": "theorem",
+  "doc": "The 2024 term was the third in a row (2012, 2018, 2024): the 1993 text would have barred it.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "barred_by_two_terms",
+  "kind": "theorem",
+  "doc": "So would the 2020 text without part 3.1: it is the fifth term.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "allowed_by_reset",
+  "kind": "theorem",
+  "doc": "Part 3.1 allows it.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "allowed_2030",
+  "kind": "theorem",
+  "doc": "A further term from 2030 is allowed too.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "barred_2036",
+  "kind": "theorem",
+  "doc": "One from 2036 is not.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "thirty_two_years",
+  "kind": "theorem",
+  "doc": "If every allowed term is served, that is 32 years as President, to 2036.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "twelve_years",
+  "kind": "theorem",
+  "doc": "Anyone else elected today: two terms, twelve years.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Terms.lean",
+  "name": "medvedev_reset",
+  "kind": "theorem",
+  "doc": "Part 3.1 is not only about the incumbent. \"Held or holds\" covers a former President too: Dmitry Medvedev, with one term behind him, could seek two more, where part 3 alone gives one.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Votes.lean",
+  "name": "duma_450",
+  "kind": "cite",
+  "doc": "",
+  "says": "a95 at 19931225 says \"Государственная Дума состоит из 450 депутатов.\""
+ },
+ {
+  "file": "Zakon/Model/Votes.lean",
+  "name": "duma_450_today",
+  "kind": "cite",
+  "doc": "",
+  "says": "a95 at 20200704 says \"Государственная Дума состоит из 450 депутатов.\""
+ },
+ {
+  "file": "Zakon/Model/Votes.lean",
+  "name": "thresholds_1993",
+  "kind": "cite",
+  "doc": "",
+  "says": "a108 at 19931225 says \"не менее трех четвертей голосов от общего числа членов Совета Федерации и не менее двух третей голосов от общего числа депутатов Государственной Думы\""
+ },
+ {
+  "file": "Zakon/Model/Votes.lean",
+  "name": "two_per_subject",
+  "kind": "cite",
+  "doc": "",
+  "says": "a95 at 19931225 says \"по два представителя от каждого субъекта Российской Федерации\""
+ },
+ {
+  "file": "Zakon/Model/Votes.lean",
+  "name": "subjects_ratify",
+  "kind": "cite",
+  "doc": "",
+  "says": "a136 at 19931225 says \"после их одобрения органами законодательной власти не менее чем двух третей субъектов Российской Федерации\""
+ },
+ {
+  "file": "Zakon/Model/Votes.lean",
+  "name": "all_passed",
+  "kind": "theorem",
+  "doc": "Every Law on Amendment cleared all three thresholds.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Votes.lean",
+  "name": "council_sizes",
+  "kind": "theorem",
+  "doc": "The Federation Council's size, from article 65: 166 in 2008 and 2013, 170 in 2014 and 2020.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Votes.lean",
+  "name": "closest",
+  "kind": "theorem",
+  "doc": "The closest call: 137 of 170 senators for the 2014 law on the Council itself, where 128 were needed.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Votes.lean",
+  "name": "either_count",
+  "kind": "theorem",
+  "doc": "The per-deputy records on vote.duma.gov.ru show one vote fewer than the totals announced in the chamber for the 2013 and 2014 laws. The outcome is the same either way.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Votes.lean",
+  "name": "no_vote_in_136",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Votes.lean",
+  "name": "law_asks_a_vote",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Votes.lean",
+  "name": "double_majority",
+  "kind": "cite",
+  "doc": "",
+  "says": "a135 at 19931225 says \"если за нее проголосовало более половины избирателей, принявших участие в голосовании, при условии, что в нем приняло участие более половины избирателей\""
+ },
+ {
+  "file": "Zakon/Model/Votes.lean",
+  "name": "cleared_its_own_bar",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Model/Votes.lean",
+  "name": "cleared_135s_bar_too",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Procedure.lean",
+  "name": "closed_chapters",
+  "kind": "theorem",
+  "doc": "Nothing has ever changed chapters 1, 2 or 9, the preamble or Section Two.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Procedure.lean",
+  "name": "amendments_in_3_to_8",
+  "kind": "theorem",
+  "doc": "Every Law on Amendment changed only chapters 3 to 8.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Procedure.lean",
+  "name": "article_137_only_65",
+  "kind": "theorem",
+  "doc": "Every decree and every law on admitting or forming a subject changed only article 65.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Procedure.lean",
+  "name": "article_65_only_by_137",
+  "kind": "theorem",
+  "doc": "And no Law on Amendment ever changed article 65.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Refs.lean",
+  "name": "refs_resolve",
+  "kind": "theorem",
+  "doc": "Every article, part and point the Constitution refers to exists today.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Replay.lean",
+  "name": "opening_ok",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Replay.lean",
+  "name": "ch1_ok",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Replay.lean",
+  "name": "ch2_ok",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Replay.lean",
+  "name": "ch3_ok",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Replay.lean",
+  "name": "ch4_ok",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Replay.lean",
+  "name": "ch5_ok",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Replay.lean",
+  "name": "ch6_ok",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Replay.lean",
+  "name": "ch7_ok",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Replay.lean",
+  "name": "ch8_ok",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Replay.lean",
+  "name": "ch9_ok",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Replay.lean",
+  "name": "transitional_ok",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Replay.lean",
+  "name": "all_quoted",
+  "kind": "theorem",
+  "doc": "Every word an edit put in stands, letter for letter, in the instrument that made it.",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Tests/Mutation.lean",
+  "name": "mutant_count",
+  "kind": "theorem",
+  "doc": "",
+  "says": ""
+ },
+ {
+  "file": "Zakon/Tests/Mutation.lean",
+  "name": "caught",
+  "kind": "theorem",
+  "doc": "**Every broken history is rejected.**",
+  "says": ""
+ }
+]
