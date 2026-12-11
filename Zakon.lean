@@ -8,3 +8,4 @@ import Zakon.Model.Terms
 import Zakon.Model.Entrenchment
 import Zakon.Model.Government
 import Zakon.Replay
+import Zakon.Procedure
