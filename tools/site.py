@@ -1,4 +1,4 @@
-import os
+import os, shutil
 import json, re, datetime, difflib
 from pathlib import Path
 
@@ -161,8 +161,11 @@ def main():
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page = (SITE / "index.html").read_text()
     page = page.replace("/*CSS*/", (SITE / "style.css").read_text()).replace("/*JS*/", (SITE / "app.js").read_text()).replace("{/*DATA*/}", blob)
+    page = page.replace("/*URL*/", os.environ.get("ZAKON_URL", "https://zakon.aidxhxr.com/"))
     (SITE / "dist").mkdir(exist_ok=True)
     (SITE / "dist" / "index.html").write_text(page)
+    if (SITE / "card.png").exists():
+        shutil.copy(SITE / "card.png", SITE / "dist" / "card.png")
     for b in broken:
         print(f"warning: unit {b} does not replay to today's text")
     print(f"site/dist/index.html {len(page.encode()) // 1024} KB, {len(us)} units, {sum(len(u['e']) for u in us)} edits, {len(law_list)} instruments")
