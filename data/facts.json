@@ -1,0 +1,1180 @@
+{
+ "retrieved": 20261210,
+ "notes": [
+  "Dates are integers YYYYMMDD. Each source gives the URL, the saved file under sources/ (gitignored), its sha256, the retrieval date and, where possible, a verbatim quote; '...' joins non-adjacent passages. Quotes from Wikipedia raw files are shown with wiki link markup removed.",
+  "Entries of the form {file: data/..., article, quote} point to the constitutional texts already collated in this repo.",
+  "sozd.duma.gov.ru, cikrf.ru, izbirkom.ru and ksrf.ru were unreachable; SOZD pages come from the Wayback Machine, and some facts rest on ru.wikipedia, marked in notes."
+ ],
+ "presidents": {
+  "term_length": [
+   {
+    "years": 5,
+    "applies_to": "Президент РСФСР, избранный 12 июня 1991 года",
+    "basis": "ст. 121-2 Конституции РСФСР в ред. 24.05.1991; п. 3 раздела второго Конституции 1993 года сохранил этот срок",
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_vybory_prezidenta.txt",
+      "sha256": "46894156a9c9191f155ce0d0e986515ad51bbcfba6bc76c6cf1c2b2cad2a6029",
+      "retrieved": 20261210,
+      "quote": "Президент РСФСР избирался на пятилетний срок"
+     },
+     {
+      "file": "data/text1993.json",
+      "article": "раздел второй, п. 3",
+      "quote": "Президент Российской Федерации, избранный в соответствии с Конституцией (Основным Законом) Российской Федерации — России, со дня вступления в силу настоящей Конституции осуществляет установленные ею полномочия до истечения срока, на который он был избран."
+     }
+    ]
+   },
+   {
+    "years": 4,
+    "applies_to": "Президенты, избранные в 1996, 2000, 2004 и 2008 годах",
+    "basis": "ст. 81 ч. 1 в ред. 1993 года",
+    "sources": [
+     {
+      "file": "data/text1993.json",
+      "article": "81",
+      "quote": "1. Президент Российской Федерации избирается на четыре года гражданами Российской Федерации на основе всеобщего равного и прямого избирательного права при тайном голосовании."
+     },
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_vybory_prezidenta.txt",
+      "sha256": "46894156a9c9191f155ce0d0e986515ad51bbcfba6bc76c6cf1c2b2cad2a6029",
+      "retrieved": 20261210,
+      "quote": "Выборы 16 июня — 3 июля 1996 года ... Президент впервые избирался на четырёхлетний срок."
+     }
+    ]
+   },
+   {
+    "years": 6,
+    "applies_to": "Президенты, избранные после 31 декабря 2008 года; первые такие выборы 4 марта 2012 года",
+    "basis": "Закон РФ о поправке к Конституции РФ от 30.12.2008 № 6-ФКЗ, ст. 1 и ст. 2 (вступил в силу 31.12.2008, см. data/procedure.json)",
+    "sources": [
+     {
+      "url": "http://kremlin.ru/acts/bank/28713",
+      "file": "sources/laws/2008-6fkz-kremlin.html",
+      "sha256": "d212adf3f09c33644712efc329c2503e1c76e6ed32a276e0e02b63bc2cc48610",
+      "retrieved": 20261210,
+      "quote": "Настоящий Закон Российской Федерации о поправке к Конституции Российской Федерации применяется в отношении Президента Российской Федерации и Государственной Думы, которые избраны после его вступления в силу."
+     },
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_vybory_prezidenta.txt",
+      "sha256": "46894156a9c9191f155ce0d0e986515ad51bbcfba6bc76c6cf1c2b2cad2a6029",
+      "retrieved": 20261210,
+      "quote": "Выборы 4 марта 2012 года ... Президент впервые избирался на шестилетний срок."
+     }
+    ]
+   }
+  ],
+  "term_limit": {
+   "text_1993": "ст. 81 ч. 3: «Одно и то же лицо не может занимать должность Президента Российской Федерации более двух сроков подряд.»",
+   "text_today": "ст. 81 ч. 3: «Одно и то же лицо не может занимать должность Президента Российской Федерации более двух сроков.»; ч. 3.1 не засчитывает сроки, которые лицо занимало или занимает на момент вступления в силу поправки 2020 года",
+   "sources": [
+    {
+     "file": "data/today.json",
+     "article": "81",
+     "quote": "3. Одно и то же лицо не может занимать должность Президента Российской Федерации более двух сроков."
+    },
+    {
+     "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202210060013",
+     "file": "sources/witnesses/official-2022.pdf",
+     "sha256": "f17dcd8054ebedbd4b688e47a3f0e88999d678e9087710f0135c80f55d464510",
+     "retrieved": 20261210,
+     "note": "official publication of 6 October 2022 (pravo.gov.ru No 0001202210060013); article 81 parts 3 and 3.1"
+    }
+   ]
+  },
+  "start_and_end_rule": {
+   "text": "ст. 92 ч. 1: Президент приступает к исполнению полномочий с момента принесения присяги и прекращает их с момента принесения присяги вновь избранным Президентом",
+   "sources": [
+    {
+     "file": "data/text1993.json",
+     "article": "92",
+     "quote": "1. Президент Российской Федерации приступает к исполнению полномочий с момента принесения им присяги и прекращает их исполнение с истечением срока его пребывания в должности с момента принесения присяги вновь избранным Президентом Российской Федерации."
+    }
+   ]
+  },
+  "terms": [
+   {
+    "n": 1,
+    "person": "Ельцин Борис Николаевич",
+    "election": {
+     "rounds": [
+      19910612
+     ],
+     "note": "elected President of the RSFSR"
+    },
+    "took_office": 19910710,
+    "ended": 19960809,
+    "end_reason": "oath of the President elected in 1996 (himself)",
+    "term_years": 5,
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_vybory_prezidenta.txt",
+      "sha256": "46894156a9c9191f155ce0d0e986515ad51bbcfba6bc76c6cf1c2b2cad2a6029",
+      "retrieved": 20261210,
+      "quote": "Выборы 12 июня 1991 года"
+     },
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%98%D0%BD%D0%B0%D1%83%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_inauguraciya.txt",
+      "sha256": "91125d4341ffebf37c903d767bfe4e7dc40e1dbb1091bb456e4dfcb451f732de",
+      "retrieved": 20261210,
+      "quote": "Первая инаугурация российского президента Бориса Ельцина состоялась 10 июля 1991 года"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "person": "Ельцин Борис Николаевич",
+    "election": {
+     "rounds": [
+      19960616,
+      19960703
+     ]
+    },
+    "took_office": 19960809,
+    "ended": 19991231,
+    "end_reason": "resignation; powers ceased at 12:00 on 31 December 1999",
+    "term_years": 4,
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_vybory_prezidenta.txt",
+      "sha256": "46894156a9c9191f155ce0d0e986515ad51bbcfba6bc76c6cf1c2b2cad2a6029",
+      "retrieved": 20261210,
+      "quote": "Выборы 16 июня — 3 июля 1996 года ... Во второй тур выборов, состоявшийся 3 июля 1996 года, вышли Б. Н. Ельцин и Г. А. Зюганов."
+     },
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%98%D0%BD%D0%B0%D1%83%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_inauguraciya.txt",
+      "sha256": "91125d4341ffebf37c903d767bfe4e7dc40e1dbb1091bb456e4dfcb451f732de",
+      "retrieved": 20261210,
+      "quote": "Там же прошла его вторая инаугурация 9 августа 1996 года."
+     },
+     {
+      "url": "https://www.svoboda.org/a/24216709.html",
+      "file": "sources/facts/svoboda_24216709_yeltsin_resign.html",
+      "sha256": "668b18d6e4eb37b81479c3e0b763dd37cbcb0c58140ea83fadb0b5d08f23e5d2",
+      "retrieved": 20261210,
+      "quote": "Сегодня же Борис Ельцин подписал указ \"Об исполнении полномочий президента РФ\" - согласно этому указу, Борис Ельцин с 12 часов 31 декабря прекращает исполнение полномочий президента России."
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "person": "Путин Владимир Владимирович",
+    "election": {
+     "rounds": [
+      20000326
+     ],
+     "note": "early election after Yeltsin's resignation"
+    },
+    "took_office": 20000507,
+    "ended": 20040507,
+    "end_reason": "end of term",
+    "term_years": 4,
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_vybory_prezidenta.txt",
+      "sha256": "46894156a9c9191f155ce0d0e986515ad51bbcfba6bc76c6cf1c2b2cad2a6029",
+      "retrieved": 20261210,
+      "quote": "Выборы 26 марта 2000 года ... Президент избирался на четырёхлетний срок. ... Выборы были досрочными в связи с отставкой президента Бориса Ельцина."
+     },
+     {
+      "url": "http://www.kremlin.ru/events/president/transcripts/21410",
+      "file": "sources/facts/kremlin_inaug_2000.html",
+      "sha256": "330413adb38076d755872f09f2326abd1e4fe033118c21f42e44d3807cc38c81",
+      "retrieved": 20261210,
+      "quote": "Церемония вступления Владимира Путина в должность Президента России 7 мая 2000 года"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "person": "Путин Владимир Владимирович",
+    "election": {
+     "rounds": [
+      20040314
+     ]
+    },
+    "took_office": 20040507,
+    "ended": 20080507,
+    "end_reason": "end of term",
+    "term_years": 4,
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_vybory_prezidenta.txt",
+      "sha256": "46894156a9c9191f155ce0d0e986515ad51bbcfba6bc76c6cf1c2b2cad2a6029",
+      "retrieved": 20261210,
+      "quote": "Выборы 14 марта 2004 года"
+     },
+     {
+      "url": "http://www.kremlin.ru/events/president/news/30888",
+      "file": "sources/facts/kremlin_inaug_2004.html",
+      "sha256": "d6106c1678516cf0f5c1afc72760d0d73af5593fb6d1f1dc0b02b8457c51c7bb",
+      "retrieved": 20261210,
+      "quote": "В Кремле состоялась церемония вступления Владимира Путина в должность Президента России 7 мая 2004 года"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "person": "Медведев Дмитрий Анатольевич",
+    "election": {
+     "rounds": [
+      20080302
+     ]
+    },
+    "took_office": 20080507,
+    "ended": 20120507,
+    "end_reason": "end of term",
+    "term_years": 4,
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_vybory_prezidenta.txt",
+      "sha256": "46894156a9c9191f155ce0d0e986515ad51bbcfba6bc76c6cf1c2b2cad2a6029",
+      "retrieved": 20261210,
+      "quote": "Выборы 2 марта 2008 года"
+     },
+     {
+      "url": "http://www.kremlin.ru/events/president/transcripts/3",
+      "file": "sources/facts/kremlin_inaug_2008.html",
+      "sha256": "b0fd24d2dc32ae073e69178eafcb9c1de8b1a712736fdb7375468109f6e55539",
+      "retrieved": 20261210,
+      "quote": "Церемония вступления Дмитрия Медведева в должность Президента России (запись телевизионной трансляции) 7 мая 2008 года"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "person": "Путин Владимир Владимирович",
+    "election": {
+     "rounds": [
+      20120304
+     ]
+    },
+    "took_office": 20120507,
+    "ended": 20180507,
+    "end_reason": "end of term",
+    "term_years": 6,
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_vybory_prezidenta.txt",
+      "sha256": "46894156a9c9191f155ce0d0e986515ad51bbcfba6bc76c6cf1c2b2cad2a6029",
+      "retrieved": 20261210,
+      "quote": "Выборы 4 марта 2012 года ... Президент впервые избирался на шестилетний срок."
+     },
+     {
+      "url": "http://www.kremlin.ru/events/president/news/15224",
+      "file": "sources/facts/kremlin_inaug_2012.html",
+      "sha256": "a21eebf4edcff4947154c234088e599d72bd46d9f6e98927c6eef526ea74b424",
+      "retrieved": 20261210,
+      "quote": "Владимир Путин вступил в должность Президента России В Большом Кремлёвском дворце состоялась торжественная церемония вступления Владимира Путина в должность Президента России. 7 мая 2012 года"
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "person": "Путин Владимир Владимирович",
+    "election": {
+     "rounds": [
+      20180318
+     ]
+    },
+    "took_office": 20180507,
+    "ended": 20240507,
+    "end_reason": "end of term",
+    "term_years": 6,
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_vybory_prezidenta.txt",
+      "sha256": "46894156a9c9191f155ce0d0e986515ad51bbcfba6bc76c6cf1c2b2cad2a6029",
+      "retrieved": 20261210,
+      "quote": "Выборы 18 марта 2018 года"
+     },
+     {
+      "url": "http://www.kremlin.ru/events/president/news/57416",
+      "file": "sources/facts/kremlin_inaug_2018.html",
+      "sha256": "3b34a416a5fb6aa8c602bc6abd12f2111728b798d4edda54bf9d4b533360707f",
+      "retrieved": 20261210,
+      "quote": "В Большом Кремлёвском дворце состоялась торжественная церемония вступления Владимира Путина в должность Президента России. 7 мая 2018 года"
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "person": "Путин Владимир Владимирович",
+    "election": {
+     "rounds": [
+      20240315,
+      20240316,
+      20240317
+     ],
+     "note": "one round held over three days"
+    },
+    "took_office": 20240507,
+    "ended": null,
+    "end_reason": "in office on 10 December 2026; term runs until the oath of the President elected in 2030",
+    "term_years": 6,
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_vybory_prezidenta.txt",
+      "sha256": "46894156a9c9191f155ce0d0e986515ad51bbcfba6bc76c6cf1c2b2cad2a6029",
+      "retrieved": 20261210,
+      "quote": "Выборы проходили с 15 по 17 марта 2024 года. Президент избирался на шестилетний срок (то есть до 7 мая 2030 года)."
+     },
+     {
+      "url": "http://www.kremlin.ru/events/president/news/73981",
+      "file": "sources/facts/kremlin_inaug_2024.html",
+      "sha256": "480bb05f5ac50b77fee6a5721cc5dad6c15e527d8e0eec3f3a01765c5e73bb8c",
+      "retrieved": 20261210,
+      "quote": "В Кремле состоялась торжественная церемония вступления Владимира Путина в должность Президента Российской Федерации. 7 мая 2024 года"
+     }
+    ]
+   }
+  ],
+  "acting": [
+   {
+    "person": "Путин Владимир Владимирович",
+    "as": "Председатель Правительства Российской Федерации",
+    "from": 19991231,
+    "to": 20000507,
+    "basis": "ст. 92 ч. 3 (в ред. 1993 года): во всех случаях, когда Президент не в состоянии выполнять свои обязанности, их временно исполняет Председатель Правительства",
+    "sources": [
+     {
+      "url": "https://www.svoboda.org/a/24216709.html",
+      "file": "sources/facts/svoboda_24216709_yeltsin_resign.html",
+      "sha256": "668b18d6e4eb37b81479c3e0b763dd37cbcb0c58140ea83fadb0b5d08f23e5d2",
+      "retrieved": 20261210,
+      "quote": "С этого же момента исполнять обязанности главы государства Борис Ельцин поручил Владимиру Путину"
+     },
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BF%D0%BE%D0%BB%D0%BD%D0%BE%D0%BC%D0%BE%D1%87%D0%B8%D0%B9%20%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_acting_president.txt",
+      "sha256": "dca54a1f09c696170ea4b38e36171c02eb3cd0e386bbb4f5840fddafa7bab6da",
+      "retrieved": 20261210,
+      "quote": "31 декабря 1999 — 7 мая 2000 Путин (и. о.)"
+     },
+     {
+      "file": "data/text1993.json",
+      "article": "92",
+      "quote": "3. Во всех случаях, когда Президент Российской Федерации не в состоянии выполнять свои обязанности, их временно исполняет Председатель Правительства Российской Федерации."
+     }
+    ],
+    "unverified": "number of Yeltsin's decree of 31.12.1999 «Об исполнении полномочий Президента Российской Федерации» (commonly cited as № 1761) was not retrieved from an official source"
+   }
+  ],
+  "notes": [
+   "No other acting presidency under the 1993 Constitution: the list of acting heads in the Wikipedia source shows only the 31.12.1999 to 07.05.2000 period after 25.12.1993.",
+   "Election dates come from ru.wikipedia because cikrf.ru and izbirkom.ru were unreachable; inauguration dates are confirmed by kremlin.ru for 2000 onward."
+  ]
+ },
+ "dumas": {
+  "term_rules": [
+   {
+    "convocations": [
+     1
+    ],
+    "years": 2,
+    "basis": "раздел второй, п. 7 Конституции 1993 года",
+    "sources": [
+     {
+      "file": "data/text1993.json",
+      "article": "раздел второй, п. 7",
+      "quote": "7. Совет Федерации первого созыва и Государственная Дума первого созыва избираются сроком на два года."
+     }
+    ]
+   },
+   {
+    "convocations": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "years": 4,
+    "basis": "ст. 96 ч. 1 в ред. 1993 года",
+    "sources": [
+     {
+      "file": "data/text1993.json",
+      "article": "96",
+      "quote": "1. Государственная Дума избирается сроком на четыре года."
+     }
+    ]
+   },
+   {
+    "convocations": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "years": 5,
+    "basis": "6-ФКЗ от 30.12.2008, применяется к Думе, избранной после 31.12.2008",
+    "sources": [
+     {
+      "file": "data/today.json",
+      "article": "96",
+      "quote": "1. Государственная Дума избирается сроком на пять лет."
+     },
+     {
+      "url": "http://kremlin.ru/acts/bank/28713",
+      "file": "sources/laws/2008-6fkz-kremlin.html",
+      "sha256": "d212adf3f09c33644712efc329c2503e1c76e6ed32a276e0e02b63bc2cc48610",
+      "retrieved": 20261210,
+      "quote": "применяется в отношении Президента Российской Федерации и Государственной Думы, которые избраны после его вступления в силу."
+     }
+    ]
+   }
+  ],
+  "end_rule": {
+   "text": "a convocation's powers end when the next convocation begins work (ст. 99 ч. 4); so 'ended' below is the first sitting of the next convocation",
+   "sources": [
+    {
+     "file": "data/text1993.json",
+     "article": "99",
+     "quote": "4. С момента начала работы Государственной Думы нового созыва полномочия Государственной Думы прежнего созыва прекращаются."
+    }
+   ]
+  },
+  "convocations": [
+   {
+    "n": 1,
+    "election": [
+     19931212
+    ],
+    "first_sitting": 19940111,
+    "ended": 19960116,
+    "term_years": 2,
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%B2%20%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%83%D1%8E%20%D0%B4%D1%83%D0%BC%D1%83&action=raw",
+      "file": "sources/facts/wiki_vybory_gd.txt",
+      "sha256": "31a4826936a8fb1fd997ab9917985ebebfb8335a0c6e8c8e2a3e377f2eb26518",
+      "retrieved": 20261210,
+      "quote": "Выборы 1 созыва ГД: 12 декабря 1993"
+     },
+     {
+      "url": "http://transcript.duma.gov.ru/node/3262/",
+      "file": "sources/facts/transcript_chronicle_19940111.html",
+      "sha256": "357db03ff67ac1d478fb7b51e8e0f2a67d287c8b1926db66f7d571e0f28a847e",
+      "retrieved": 20261210,
+      "quote": "ХРОНИКА заседания Государственной Думы 11 января В соответствии с Конституцией Российской Федерации первое заседание открывает старейший по возрасту депутат Государственной Думы Г.Г.Лукава."
+     }
+    ],
+    "note": "the chronicle heading on the page reads 'Хроника заседания 11 января 1994 г.'"
+   },
+   {
+    "n": 2,
+    "election": [
+     19951217
+    ],
+    "first_sitting": 19960116,
+    "ended": 20000118,
+    "term_years": 4,
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%B2%20%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%83%D1%8E%20%D0%B4%D1%83%D0%BC%D1%83&action=raw",
+      "file": "sources/facts/wiki_vybory_gd.txt",
+      "sha256": "31a4826936a8fb1fd997ab9917985ebebfb8335a0c6e8c8e2a3e377f2eb26518",
+      "retrieved": 20261210,
+      "quote": "Выборы 2 созыва ГД: 17 декабря 1995"
+     },
+     {
+      "url": "http://transcript.duma.gov.ru/node/3001/",
+      "file": "sources/facts/transcript_chronicle_19960116.html",
+      "sha256": "f8ea2298393b228556804b8ceb246fcce0bed706d7ac1322f884d4cbe6f01e59",
+      "retrieved": 20261210,
+      "quote": "ХРОНИКА заседания Государственной Думы 16 января 1996 года В повестку дня первого заседания Государственной Думы второго созыва"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "election": [
+     19991219
+    ],
+    "first_sitting": 20000118,
+    "ended": 20031229,
+    "term_years": 4,
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%B2%20%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%83%D1%8E%20%D0%B4%D1%83%D0%BC%D1%83&action=raw",
+      "file": "sources/facts/wiki_vybory_gd.txt",
+      "sha256": "31a4826936a8fb1fd997ab9917985ebebfb8335a0c6e8c8e2a3e377f2eb26518",
+      "retrieved": 20261210,
+      "quote": "Выборы 3 созыва ГД: 19 декабря 1999"
+     },
+     {
+      "url": "http://transcript.duma.gov.ru/node/2264/",
+      "file": "sources/facts/transcript_chronicle_20000118.html",
+      "sha256": "2fdfdd1b2e2628c424cb907c6d148fe6a77680666677679f6c98fe6d120fa03a",
+      "retrieved": 20261210,
+      "quote": "ХРОНИКА заседания Государственной Думы 18 января 2000 года На первом заседании Государственной Думы третьего созыва"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "election": [
+     20031207
+    ],
+    "first_sitting": 20031229,
+    "ended": 20071224,
+    "term_years": 4,
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%B2%20%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%83%D1%8E%20%D0%B4%D1%83%D0%BC%D1%83&action=raw",
+      "file": "sources/facts/wiki_vybory_gd.txt",
+      "sha256": "31a4826936a8fb1fd997ab9917985ebebfb8335a0c6e8c8e2a3e377f2eb26518",
+      "retrieved": 20261210,
+      "quote": "Выборы 4 созыва ГД: 7 декабря 2003"
+     },
+     {
+      "url": "http://transcript.duma.gov.ru/node/1385/",
+      "file": "sources/facts/transcript_chronicle_20031229.html",
+      "sha256": "f6366c3ce75189cdd827ec6cdef48a3ac57deb82c97e70ba7a3ba1f392f5b6ba",
+      "retrieved": 20261210,
+      "quote": "Первое заседание Государственной Думы четвертого созыва открыл старейший по возрасту депутат палаты"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "election": [
+     20071202
+    ],
+    "first_sitting": 20071224,
+    "ended": 20111221,
+    "term_years": 4,
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%B2%20%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%83%D1%8E%20%D0%B4%D1%83%D0%BC%D1%83&action=raw",
+      "file": "sources/facts/wiki_vybory_gd.txt",
+      "sha256": "31a4826936a8fb1fd997ab9917985ebebfb8335a0c6e8c8e2a3e377f2eb26518",
+      "retrieved": 20261210,
+      "quote": "Выборы 5 созыва ГД: 2 декабря 2007"
+     },
+     {
+      "url": "http://transcript.duma.gov.ru/node/614/",
+      "file": "sources/facts/transcript_chronicle_20071224.html",
+      "sha256": "602e4e96db92582767a5a2db96cbb0c81e800c039b5cdb1c62503e3b8be11694",
+      "retrieved": 20261210,
+      "quote": "Первое заседание Государственной Думы пятого созыва открыл старейший по возрасту депутат палаты"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "election": [
+     20111204
+    ],
+    "first_sitting": 20111221,
+    "ended": 20161005,
+    "term_years": 5,
+    "note": "actual tenure shorter than five years: the next election was moved to 18 September 2016; the Constitutional Court (ruling of 1 July 2015 No 18-П) held that a one-time shortening by federal law for constitutionally significant aims was permissible. The federal law that moved the date was not retrieved.",
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%B2%20%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%83%D1%8E%20%D0%B4%D1%83%D0%BC%D1%83&action=raw",
+      "file": "sources/facts/wiki_vybory_gd.txt",
+      "sha256": "31a4826936a8fb1fd997ab9917985ebebfb8335a0c6e8c8e2a3e377f2eb26518",
+      "retrieved": 20261210,
+      "quote": "Выборы 6 созыва ГД: 4 декабря 2011"
+     },
+     {
+      "url": "http://transcript.duma.gov.ru/node/3550/",
+      "file": "sources/facts/transcript_chronicle_20111221.html",
+      "sha256": "f6d2aab9240c595b02847f40d82465ced2c3fe2468e876f9cf32e38a83ac319d",
+      "retrieved": 20261210,
+      "quote": "Первое заседание Государственной Думы шестого созыва открыл старейший по возрасту депутат палаты"
+     },
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B4%D1%83%D0%BC%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8%20VI%20%D1%81%D0%BE%D0%B7%D1%8B%D0%B2%D0%B0&action=raw",
+      "file": "sources/facts/wiki_gd6.txt",
+      "sha256": "2f94f27c99d0f0c24304dc31d7f5109ee6245df18869c91761412c7864cb3a53",
+      "retrieved": 20261210,
+      "quote": "Дата окончания — 5 октября 2016 года"
+     },
+     {
+      "url": "https://legalacts.ru/doc/postanovlenie-konstitutsionnogo-suda-rf-ot-01072015-n/",
+      "file": "sources/facts/legalacts_ks_18-P_20150701.html",
+      "sha256": "0df6569c4c06a9016629d15769d098b309a10100aba1a99650b0743144d8f3d9",
+      "retrieved": 20261210,
+      "quote": "Положения статей 96 (часть 1) и 99 (части 1 , 2 и 4 ) Конституции Российской Федерации во взаимосвязи с другими ее положениями не исключают возможности однократного изменения федеральным законом даты очередных выборов, ведущего к сокращению реального (фактического) срока полномочий Государственной Думы текущего созыва"
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "election": [
+     20160918
+    ],
+    "first_sitting": 20161005,
+    "ended": 20211012,
+    "term_years": 5,
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%B2%20%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%83%D1%8E%20%D0%B4%D1%83%D0%BC%D1%83&action=raw",
+      "file": "sources/facts/wiki_vybory_gd.txt",
+      "sha256": "31a4826936a8fb1fd997ab9917985ebebfb8335a0c6e8c8e2a3e377f2eb26518",
+      "retrieved": 20261210,
+      "quote": "Выборы 7 созыва ГД: 18 сентября 2016"
+     },
+     {
+      "url": "http://transcript.duma.gov.ru/node/4522/",
+      "file": "sources/facts/transcript_chronicle_20161005.html",
+      "sha256": "8dc587c9d0628c448689b32e5e647d67380a80c59f3491c458494f02a0ca1640",
+      "retrieved": 20261210,
+      "quote": "Первое заседание Государственной Думы седьмого созыва открыл старейший по возрасту депутат палаты"
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "election": [
+     20210919
+    ],
+    "first_sitting": 20211012,
+    "ended": 20260930,
+    "term_years": 5,
+    "note": "voting was held over several days ending 19 September 2021; the first day is not confirmed by the saved sources",
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D1%8B%20%D0%B2%20%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%83%D1%8E%20%D0%B4%D1%83%D0%BC%D1%83&action=raw",
+      "file": "sources/facts/wiki_vybory_gd.txt",
+      "sha256": "31a4826936a8fb1fd997ab9917985ebebfb8335a0c6e8c8e2a3e377f2eb26518",
+      "retrieved": 20261210,
+      "quote": "Выборы 8 созыва ГД: 19 сентября 2021"
+     },
+     {
+      "url": "http://transcript.duma.gov.ru/node/5690/",
+      "file": "sources/facts/transcript_chronicle_20211012.html",
+      "sha256": "4a9e739df75148098f2db727032b88563aa8fff235376bcb187f0b5f27e582d5",
+      "retrieved": 20261210,
+      "quote": "Первое заседание Государственной Думы восьмого созыва открыла депутат Государственной Думы"
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "election": [
+     20260918,
+     20260919,
+     20260920
+    ],
+    "first_sitting": 20260930,
+    "ended": null,
+    "term_years": 5,
+    "note": "in office on 10 December 2026",
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B4%D1%83%D0%BC%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8%20IX%20%D1%81%D0%BE%D0%B7%D1%8B%D0%B2%D0%B0&action=raw",
+      "file": "sources/facts/wiki_gd9.txt",
+      "sha256": "324568dbd91993084faacc8d65a015da02b106885a826cea305b34dee30bf7e7",
+      "retrieved": 20261210,
+      "quote": "избранный на выборах, которые прошли с 18 по 20 сентября 2026 года"
+     },
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B4%D1%83%D0%BC%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8%20IX%20%D1%81%D0%BE%D0%B7%D1%8B%D0%B2%D0%B0&action=raw",
+      "file": "sources/facts/wiki_gd9.txt",
+      "sha256": "324568dbd91993084faacc8d65a015da02b106885a826cea305b34dee30bf7e7",
+      "retrieved": 20261210,
+      "quote": "Государственная Дума IX созыва на первом заседании 30 сентября 2026 года образовала 34 комитета"
+     },
+     {
+      "url": "http://transcript.duma.gov.ru/node/6877/",
+      "file": "sources/facts/transcript_chronicle_20260930.html",
+      "sha256": "aa65e23c106c9c818f8e2caa542f46b0df599a2934e6d583a09bf4af0538abc9",
+      "retrieved": 20261210,
+      "quote": "Первое заседание Государственной Думы девятого созыва открыл депутат Государственной Думы"
+     }
+    ]
+   }
+  ]
+ },
+ "constitutional_assembly": {
+  "fkz_adopted": false,
+  "as_of": 20261210,
+  "summary": "No federal constitutional law on the Constitutional Assembly (ст. 135 ч. 2) has been adopted. The official publication portal lists every federal constitutional law published since 7 December 2011 (115 entries on 10 December 2026) and none concerns the Constitutional Assembly; the 2023 Duma vote rejecting the last known bill is the latest floor action found.",
+  "sources": [
+   {
+    "url": "http://publication.pravo.gov.ru/api/Documents?PageSize=200&Index=1&DocumentTypes=93273da3-3133-4acf-96c2-4adc1ae70e19&PeriodType=range&PublishDateFrom=2022-10-01&PublishDateTo=2026-12-10",
+    "file": "sources/facts/pravo_api_fkz_all_20261210.json",
+    "sha256": "532a27db236bb367a11062710eff0aaeb1d1adc2677b00e3b5e47497b912f9f2",
+    "retrieved": 20261210,
+    "note": "full list of федеральные конституционные законы on publication.pravo.gov.ru (itemsTotalCount 115, earliest 07.12.2011, latest 02.12.2026); no title contains 'Конституционн... Собрани...'"
+   },
+   {
+    "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B5%20%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5&action=raw",
+    "file": "sources/facts/wiki_konst_sobranie.txt",
+    "sha256": "33f8b9679d3a6210dbc106c7aca77da26da5b0b8779924d3aeeb1aa43484ffe6",
+    "retrieved": 20261210,
+    "quote": "Конституционное собрание созывается в соответствии с федеральным конституционным законом (который не принят до сих пор)"
+   },
+   {
+    "url": "https://www.fontanka.ru/2026/08/21/76601818/",
+    "file": "sources/facts/fontanka_20260821_minkh.html",
+    "sha256": "57b29943378a05f145f5bbdd27eaf360d0cff385b07ce9a66f118f5af65c6d70",
+    "retrieved": 20261210,
+    "quote": "Действующая Конституция РФ обладает достаточным запасом прочности и на данном этапе не нуждается в изменениях."
+   }
+  ],
+  "bills": [
+   {
+    "number": "97018921-2",
+    "introduced": 19970319,
+    "initiator": "Депутаты Государственной Думы Г.А.Зюганов, Н.М.Харитонов, Н.И.Рыжков, А.И.Лукьянов, Н.И.Шаклеин, В.А.Калягин, Ю.П.Иванов",
+    "title": "О Конституционном Собрании Российской Федерации",
+    "fate": "withdrawn",
+    "fate_date": 20001205,
+    "detail": "Duma Council removed it from consideration after the initiators withdrew it",
+    "sources": [
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/97018921-2",
+      "file": "sources/facts/sozd_97018921-2.html",
+      "sha256": "80389fb0c010a435c45054782559150e73ea3ec7aebe5854e695312518cc516f",
+      "retrieved": 20261210,
+      "quote": "Депутаты Государственной Думы Г.А.Зюганов, Н.М.Харитонов, Н.И.Рыжков, А.И.Лукьянов, Н.И.Шаклеин, В.А.Калягин, Ю.П.Иванов ... 05.12.2000 снять законопроект с рассмотрения Государственной Думы в связи с отзывом субъектом права законодательной инициативы"
+     }
+    ]
+   },
+   {
+    "number": "98052983-2",
+    "introduced": 19980622,
+    "initiator": "Депутат Государственной Думы В.П.Зволинский",
+    "title": "О Конституционном Собрании Российской Федерации",
+    "fate": "withdrawn",
+    "fate_date": 20011030,
+    "sources": [
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/98052983-2",
+      "file": "sources/facts/sozd_98052983-2.html",
+      "sha256": "ca07c64366979ce88691f7f1d163a725561dc7143c11e1abf9019fdddbcb2c2b",
+      "retrieved": 20261210,
+      "quote": "Депутат Государственной Думы В.П.Зволинский ... 30.10.2001 снять законопроект с рассмотрения Государственной Думы в связи с отзывом субъектом права законодательной инициативы"
+     }
+    ]
+   },
+   {
+    "number": "90056938-3",
+    "introduced": 20000630,
+    "initiator": "Депутаты Государственной Думы Б.Б.Надеждин, А.И.Лукьянов, В.В.Володин, В.А.Крюков (Е.Б.Мизулина withdrew her name 10.09.2012)",
+    "title": "О Конституционном Собрании (о создании Конституционного Собрания в целях внесения изменений в Конституцию Российской Федерации)",
+    "fate": "rejected in first reading",
+    "fate_date": 20120914,
+    "resolution": "777-6 ГД",
+    "vote": {
+     "for": 58,
+     "against": 2,
+     "abstained": 5
+    },
+    "sources": [
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/90056938-3",
+      "file": "sources/facts/sozd_90056938-3.html",
+      "sha256": "98259f347e7e771caeaca74eaca4d7a6b39ad3d5c27128c0d42dfe9b3146b96c",
+      "retrieved": 20261210,
+      "quote": "Депутаты Государственной Думы Б.Б.Надеждин, А.И.Лукьянов, В.В.Володин, В.А.Крюков ... 777-6 ГД 14.09.2012 отклонить законопроект"
+     },
+     {
+      "url": "http://transcript.duma.gov.ru/node/3694/",
+      "file": "sources/facts/transcript_chronicle_20120914.html",
+      "sha256": "4817781db290bcb2cabb37d6fe6dcbdb7e53b656208e1cc025b056a09f24dcea",
+      "retrieved": 20261210,
+      "quote": "Проекты федеральных конституционных законов с одинаковым наименованием \"О Конституционном Собрании\" (пункты 12 и 13 повестки дня) не одобрены в первом чтении. Результаты голосования по пункту 12 повестки дня: \"за\" — 58 чел. (12,9%), \"против\" — 2 чел. (0,4%), \"воздержалось\" — 5 чел. (1,1%); по пункту 13 повестки дня: \"за\" — 0."
+     }
+    ]
+   },
+   {
+    "number": "4800-3",
+    "introduced": 20000908,
+    "initiator": "Депутат Государственной Думы С.А.Ковалев",
+    "title": "О Конституционном Собрании (о создании органа для внесения изменений в Конституцию Российской Федерации)",
+    "fate": "rejected in first reading",
+    "fate_date": 20120914,
+    "resolution": "778-6 ГД",
+    "vote": {
+     "for": 0
+    },
+    "sources": [
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/4800-3",
+      "file": "sources/facts/sozd_4800-3.html",
+      "sha256": "315189611c761425a703c128f1228f22685e8c63fe940d0aeac2829cc55cd3ab",
+      "retrieved": 20261210,
+      "quote": "Депутат Государственной Думы С.А.Ковалев ... 778-6 ГД 14.09.2012 отклонить законопроект"
+     },
+     {
+      "url": "http://transcript.duma.gov.ru/node/3694/",
+      "file": "sources/facts/transcript_chronicle_20120914.html",
+      "sha256": "4817781db290bcb2cabb37d6fe6dcbdb7e53b656208e1cc025b056a09f24dcea",
+      "retrieved": 20261210,
+      "quote": "по пункту 13 повестки дня: \"за\" — 0."
+     }
+    ]
+   },
+   {
+    "number": "488365-4",
+    "introduced": 20071102,
+    "initiator": "Депутаты Государственной Думы В.И.Алкснис, С.Н.Бабурин, И.К.Викторов, И.В.Савельева",
+    "title": "О Конституционном Собрании Российской Федерации",
+    "fate": "returned to initiators",
+    "fate_date": 20071115,
+    "detail": "Duma Council returned it for failure to meet the requirements of the Constitution and the Duma Rules",
+    "sources": [
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/488365-4",
+      "file": "sources/facts/sozd_488365-4.html",
+      "sha256": "8bfa7af4ecc299b79c3aced7df0c9aa53f95a7f9eda8932f83ea57ad1b0d9c10",
+      "retrieved": 20261210,
+      "quote": "Депутаты Государственной Думы В.И.Алкснис, С.Н.Бабурин, И.К.Викторов, И.В.Савельева ... 02.11.2007 02:00 зарегистрирован и направлен Председателю Государственной Думы ... 15.11.2007 вернуть законопроект субъекту права законодательной инициативы для выполнения требований Конституции Российской Федерации и Регламента Государственной Думы"
+     }
+    ]
+   },
+   {
+    "number": "316307-7",
+    "introduced": 20171116,
+    "initiator": "Депутат Государственной Думы В.В.Бортко",
+    "title": "О Конституционном Собрании Российской Федерации",
+    "fate": "returned to initiator",
+    "fate_date": 20171205,
+    "detail": "the responsible committee decided to return it for failure to meet the requirements of the Constitution and the Duma Rules; this is the last entry in the archived SOZD chronology",
+    "sources": [
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/316307-7",
+      "file": "sources/facts/sozd_316307-7.html",
+      "sha256": "df41ccf9e4ef702a8014cd279ab54fdda22a8b0ff3ed8597f5599fbff8a324b4",
+      "retrieved": 20261210,
+      "quote": "Депутат Государственной Думы В.В.Бортко ... 16.11.2017 14:00 зарегистрирован и направлен Председателю Государственной Думы ... 05.12.2017 вернуть законопроект субъекту права законодательной инициативы для выполнения требований Конституции Российской Федерации и Регламента Государственной Думы"
+     }
+    ]
+   },
+   {
+    "number": "916140-7",
+    "introduced": 20200306,
+    "initiator": "Депутаты Государственной Думы Г.А.Зюганов, И.И.Мельников, В.И.Кашин, Н.В.Коломейцев и др. (КПРФ, 43 deputies)",
+    "title": "О Конституционном Собрании Российской Федерации",
+    "fate": "returned to initiators",
+    "fate_date": 20200617,
+    "detail": "returned by the responsible committee because the Government's opinion required by art. 104 ч. 3 was missing",
+    "sources": [
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/916140-7",
+      "file": "sources/facts/sozd_916140-7.html",
+      "sha256": "629f7c288cf27521535b7e025aec2857a90f1a1be38e21b69bdbe3a978d12dc1",
+      "retrieved": 20261210,
+      "quote": "Депутаты Государственной Думы Г.А.Зюганов, И.И.Мельников, В.И.Кашин, Н.В.Коломейцев ... 06.03.2020 12:09 зарегистрирован и направлен Председателю Государственной Думы ... 17.06.2020 вернуть законопроект субъекту права законодательной инициативы для выполнения требований Конституции Российской Федерации и Регламента Государственной Думы (в связи с несоблюдением требований части третьей статьи 104 Конституции Российской Федерации и статьи 105 Регламента Государственной Думы (отсутствует заключение Правительства Российской Федерации))"
+     },
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B5%20%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5&action=raw",
+      "file": "sources/facts/wiki_konst_sobranie.txt",
+      "sha256": "33f8b9679d3a6210dbc106c7aca77da26da5b0b8779924d3aeeb1aa43484ffe6",
+      "retrieved": 20261210,
+      "quote": "6 марта 2020 года фракция КПРФ во главе с Геннадием Зюгановым внесла в нижнюю палату проект закона «О Конституционном собрании» ... 17 июня 2020 проект был возвращён инициаторам в связи с нарушением процедуры внесения законопроекта"
+     }
+    ]
+   },
+   {
+    "number": "1046036-7",
+    "introduced": 20201028,
+    "initiator": "Депутаты Государственной Думы Г.А.Зюганов, И.И.Мельников, В.И.Кашин, Н.В.Коломейцев и др. (КПРФ)",
+    "title": "О Конституционном Собрании Российской Федерации (о порядке созыва и деятельности Конституционного Собрания)",
+    "fate": "rejected in first reading",
+    "fate_date": 20230613,
+    "vote": {
+     "for": 94
+    },
+    "sources": [
+     {
+      "url": "http://web.archive.org/web/2022id_/https://sozd.duma.gov.ru/bill/1046036-7",
+      "file": "sources/facts/sozd_1046036-7.html",
+      "sha256": "79cebdb7429c802719e6c6ae408b460bd168283b9b031b00eefca6b4265067f3",
+      "retrieved": 20261210,
+      "quote": "Депутаты Государственной Думы Г.А.Зюганов, И.И.Мельников, В.И.Кашин, Н.В.Коломейцев ... 28.10.2020 15:56 зарегистрирован и направлен Председателю Государственной Думы"
+     },
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B5%20%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5&action=raw",
+      "file": "sources/facts/wiki_konst_sobranie.txt",
+      "sha256": "33f8b9679d3a6210dbc106c7aca77da26da5b0b8779924d3aeeb1aa43484ffe6",
+      "retrieved": 20261210,
+      "quote": "28 октября 2020 года КПРФ вновь внесли исправленный законопроект, однако 13 июня 2023 года он был окончательно отклонён"
+     },
+     {
+      "url": "http://transcript.duma.gov.ru/node/6114/",
+      "file": "sources/facts/transcript_chronicle_20230613.html",
+      "sha256": "336e44be83661e1677d974f4a5052d3dfc10ca0a22cc121322ca95e28a6a9de1",
+      "retrieved": 20261210,
+      "quote": "О проекте федерального конституционного закона \"О Конституционном Собрании Российской Федерации\" (пункт 15 повестки дня) сделал доклад депутат Государственной Думы Ю. П. Синельщиков. ... Законопроект не получил одобрения в первом чтении (\"за\" — 94 чел. (20,9%)."
+     }
+    ]
+   }
+  ],
+  "coverage": "Bills are those listed by ru.wikipedia and checked against archived SOZD pages and Duma chronicles where available. A Duma transcript phrase search for 'О Конституционном Собрании' from 14.06.2023 to 10.12.2026 found only speeches mentioning a prepared or earlier bill and no floor consideration of a new one; whether a new bill was registered but never considered after mid-2023 could not be checked because sozd.duma.gov.ru is unreachable."
+ },
+ "constitutional_court": {
+  "judges_in_text": [
+   {
+    "from": 19931225,
+    "to": 20200704,
+    "number": 19,
+    "article": "125 ч. 1",
+    "sources": [
+     {
+      "file": "data/text1993.json",
+      "article": "125",
+      "quote": "1. Конституционный Суд Российской Федерации состоит из 19 судей."
+     }
+    ]
+   },
+   {
+    "from": 20200704,
+    "to": null,
+    "number": 11,
+    "article": "125 ч. 1",
+    "includes": "Председатель и его заместитель",
+    "sources": [
+     {
+      "file": "data/today.json",
+      "article": "125",
+      "quote": "Конституционный Суд Российской Федерации состоит из 11 судей, включая Председателя Конституционного Суда Российской Федерации и его заместителя."
+     },
+     {
+      "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202210060013",
+      "file": "sources/witnesses/official-2022.pdf",
+      "sha256": "f17dcd8054ebedbd4b688e47a3f0e88999d678e9087710f0135c80f55d464510",
+      "retrieved": 20261210,
+      "note": "official text of 6 October 2022, article 125 part 1"
+     }
+    ]
+   }
+  ],
+  "in_practice": [
+   {
+    "date": 202001,
+    "sitting": 15,
+    "note": "per ru.wikipedia; judges in office when the 2020 amendment took effect kept their seats until their powers ended on statutory grounds",
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%81%D1%83%D0%B4%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_konst_sud.txt",
+      "sha256": "58441ac591622e8617bedfc53ef16c5385b90e4a9fec6ff10f46812f7df8e779",
+      "retrieved": 20261210,
+      "quote": "Однако по состоянию на январь 2020 года в Конституционном суде осталось только 15 судей ... При этом все 15 судей, состоявшие в Конституционном суде на момент вступления в силу поправок, продолжили осуществлять свои полномочия до их прекращения по предусмотренным законом основаниям"
+     }
+    ]
+   },
+   {
+    "date": 2022,
+    "sitting": 10,
+    "note": "no new judges 2010 to 2022; by 2022 ten remained",
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%81%D1%83%D0%B4%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_konst_sud.txt",
+      "sha256": "58441ac591622e8617bedfc53ef16c5385b90e4a9fec6ff10f46812f7df8e779",
+      "retrieved": 20261210,
+      "quote": "из списочного состава в 19 человек в суде осталось лишь 10 судей"
+     }
+    ]
+   },
+   {
+    "date": 20261210,
+    "sitting": 10,
+    "judges": [
+     "Зорькин В.Д. (Председатель)",
+     "Князев С.Д.",
+     "Кокотов А.Н.",
+     "Бушев А.Ю.",
+     "Сивицкий В.А.",
+     "Лобов М.Б.",
+     "Коновалов А.В. (заместитель Председателя с 01.10.2026)",
+     "Калиновский К.Б.",
+     "Тарибо Е.В.",
+     "Коробченко В.В."
+    ],
+    "note": "from the ru.wikipedia table of sitting judges; ksrf.ru was unreachable, so the count is unverified against the Court's own site. The latest appointment found is Коробченко, appointed by the Federation Council on 24 July 2026.",
+    "sources": [
+     {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%81%D1%83%D0%B4%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+      "file": "sources/facts/wiki_konst_sud.txt",
+      "sha256": "58441ac591622e8617bedfc53ef16c5385b90e4a9fec6ff10f46812f7df8e779",
+      "retrieved": 20261210,
+      "quote": "Действующие судьи Конституционного суда Российской Федерации"
+     },
+     {
+      "url": "https://www.fontanka.ru/2026/07/24/76551857/",
+      "file": "sources/facts/fontanka_20260724_ks.html",
+      "sha256": "97c5d80e16092b21628306b5ec17909da61f344e33b3f402849ef8eb96f3e101",
+      "retrieved": 20261210,
+      "quote": "Совет Федерации на заседании 24 июля назначил Александра Коновалова заместителем председателя Конституционного суда РФ, а Викторию Коробченко — судьей КС РФ. ... Коновалов заступит в должность с 1 октября 2026 года на шестилетний срок."
+     }
+    ]
+   }
+  ]
+ },
+ "federation_council": {
+  "as_of": 20261210,
+  "members": 177,
+  "regions_represented": 89,
+  "regional_members": 177,
+  "regions_with_one_member": [
+   "Запорожская область"
+  ],
+  "presidential_appointees": 0,
+  "lifetime_members": 0,
+  "former_president_member": false,
+  "note": "Counted from the senators list on council.gov.ru (177 entries, 89 distinct regions, every region with 2 except Запорожская область with 1, and no member listed outside a region). The Wikipedia source agrees (177 on 27 November 2026) and states that no presidential or lifetime senators have ever sat. The only living former President, Д. А. Медведев, is not on the list. Constitutional maximum: 2 x 89 regional seats, plus a former President for life (ст. 95 ч. 2 п. б), plus up to 30 presidential appointees, of whom at most 7 for life (п. в).",
+  "sources": [
+   {
+    "url": "http://council.gov.ru/structure/members/",
+    "file": "sources/facts/council_members_20261210.html",
+    "sha256": "aace15a9b8057c8175066b18d707ddce8bdfe6844fe77a1f18f62901331292ae",
+    "retrieved": 20261210,
+    "note": "senators list; count of data-region-title attributes"
+   },
+   {
+    "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%20%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8&action=raw",
+    "file": "sources/facts/wiki_sovet_federacii.txt",
+    "sha256": "2d8c0afec19c8c0c99014823d8cf25f20b95bf14b682c42c5992d693f8013e2a",
+    "retrieved": 20261210,
+    "quote": "в состав палаты входят 177 сенатора РФ ... Сенаторы от Президента РФ, а также пожизненные сенаторы в состав палаты ни разу не входили."
+   },
+   {
+    "file": "data/today.json",
+    "article": "95",
+    "quote": "в) не более 30 представителей Российской Федерации, назначаемых Президентом Российской Федерации, из которых не более семи могут быть назначены пожизненно."
+   }
+  ]
+ },
+ "un_resolutions": [
+  {
+   "symbol": "A/RES/68/262",
+   "date": 20140327,
+   "title": "Territorial integrity of Ukraine",
+   "vote": {
+    "for": 100,
+    "against": 11,
+    "abstained": 58
+   },
+   "description": "Affirms the General Assembly's commitment to the territorial integrity of Ukraine within its internationally recognized borders and states that the 16 March 2014 referendum in Crimea and Sevastopol, having no validity, cannot be the basis for any change in their status.",
+   "sources": [
+    {
+     "url": "https://documents.un.org/api/symbol/access?s=A/RES/68/262&l=en&t=pdf",
+     "file": "sources/facts/un_A_RES_68_262.pdf",
+     "sha256": "c0156b2e043a976794b46d90a56bd6d394cfd016b44e7266b5564133cce42dc7",
+     "retrieved": 20261210,
+     "quote": "Resolution adopted by the General Assembly on 27 March 2014 ... 68/262. Territorial integrity of Ukraine ... Underscores that the referendum held in the Autonomous Republic of Crimea and the city of Sevastopol on 16 March 2014, having no validity, cannot form the basis for any alteration of the status of the Autonomous Republic of Crimea or of the city of Sevastopol"
+    },
+    {
+     "url": "https://documents.un.org/api/symbol/access?s=A/68/PV.80&l=en&t=pdf",
+     "file": "sources/facts/un_A_68_PV.80.pdf",
+     "sha256": "6e7072e50c7eb54424f775cd2489831785272e231133d0caad70d000ed019ceb",
+     "retrieved": 20261210,
+     "quote": "Draft resolution A/68/L.39 was adopted by 100 votes to 11, with 58 abstentions (resolution 68/262)."
+    }
+   ]
+  },
+  {
+   "symbol": "A/RES/ES-11/4",
+   "date": 20221012,
+   "title": "Territorial integrity of Ukraine: defending the principles of the Charter of the United Nations",
+   "vote": {
+    "for": 143,
+    "against": 5,
+    "abstained": 35
+   },
+   "description": "Declares that the September 2022 referendums in parts of the Donetsk, Kherson, Luhansk and Zaporizhzhia regions and their attempted annexation have no validity under international law, and calls on states not to recognize any change in the status of those regions.",
+   "sources": [
+    {
+     "url": "https://documents.un.org/api/symbol/access?s=A/RES/ES-11/4&l=en&t=pdf",
+     "file": "sources/facts/un_A_RES_ES-11_4.pdf",
+     "sha256": "5e4b62e23e16664cd3fef53772fdff452ab705aa7c0be6d0203c81250f92f1d6",
+     "retrieved": 20261210,
+     "quote": "Resolution adopted by the General Assembly on 12 October 2022 ... ES-11/4. Territorial integrity of Ukraine: defending the principles of the Charter of the United Nations ... 4. Calls upon all States, international organizations and United Nations specialized agencies not to recognize any alteration by the Russian Federation of the status of any or all of the Donetsk, Kherson, Luhansk or Zaporizhzhia regions of Ukraine"
+    },
+    {
+     "url": "https://documents.un.org/api/symbol/access?s=A/ES-11/PV.14&l=en&t=pdf",
+     "file": "sources/facts/un_A_ES-11_PV.14.pdf",
+     "sha256": "8149475eb078bbedf0dbb55ed9d71ca4eb7ad1438968d77505b49a8732bdc2c8",
+     "retrieved": 20261210,
+     "quote": "Draft resolution A/ES-11/L.5 was adopted by 143 votes to 5, with 35 abstentions (resolution ES-11/4)."
+    },
+    {
+     "url": "http://web.archive.org/web/2023id_/https://press.un.org/en/2022/ga12458.doc.htm",
+     "file": "sources/facts/un_press_ga12458_2022_wayback.html",
+     "sha256": "b82a52e6489e666575024da12fc4169038a069d6ee8598d9d8b548b4ad8fadbb",
+     "retrieved": 20261210,
+     "quote": "adopted by a recorded vote of 143 in favour to 5 against (Belarus, Democratic People’s Republic of Korea, Nicaragua, Russian Federation, Syria) with 35 abstentions"
+    }
+   ]
+  }
+ ],
+ "post_2022": {
+  "period": [
+   20221006,
+   20261210
+  ],
+  "text_changed": false,
+  "summary": "The Constitution's text has not changed since the official publication of 6 October 2022 (pravo.gov.ru No 0001202210060013), which added the four subjects admitted on 4 October 2022 to article 65. No law on an amendment to the Constitution has been published since 14 March 2020, and no new subject has been admitted since 4 October 2022.",
+  "evidence": [
+   {
+    "what": "Every 'Закон Российской Федерации о поправке к Конституции Российской Федерации' on the official portal: 3 entries (2-ФКЗ 2014, 11-ФКЗ 2014, 1-ФКЗ 2020); the portal does not hold the 2008 laws, which predate it",
+    "sources": [
+     {
+      "url": "http://publication.pravo.gov.ru/api/Documents?PageSize=200&Index=1&DocumentTypes=e0c56da5-17f1-40ac-a10f-8a9a1cee0c4e",
+      "file": "sources/facts/pravo_api_amendment_laws_20261210.json",
+      "sha256": "fe0264daa6dbe590d6d48f2298c9556d825f0b310b89dfb2c75e9b917956e15e",
+      "retrieved": 20261210,
+      "note": "itemsTotalCount 3; latest 0001202003140001 of 14.03.2020"
+     }
+    ]
+   },
+   {
+    "what": "Every official publication of type 'Конституция' on the portal: the latest Russian Federation entry is 0001202210060013 of 06.10.2022",
+    "sources": [
+     {
+      "url": "http://publication.pravo.gov.ru/api/Documents?PageSize=200&Index=1&DocumentTypes=8fb60238-9fee-4a1b-9534-6d99ad0ceff0",
+      "file": "sources/facts/pravo_api_constitution_20261210.json",
+      "sha256": "c305d847ecf0cda2f4225d22818b92f1e9747d12e93b4d77bd13b279ea16d641",
+      "retrieved": 20261210,
+      "note": "itemsTotalCount 6; Russian Federation entries 26.02.2014, 11.04.2014, 01.08.2014, 04.07.2020, 06.10.2022 (the sixth is the Constitution of Ingushetia)"
+     }
+    ]
+   },
+   {
+    "what": "No federal constitutional law admitting a new subject (which changes article 65 under article 137 ч. 1) was published after 05.10.2022; the four of 04.10.2022 (5-ФКЗ to 8-ФКЗ) are the latest",
+    "sources": [
+     {
+      "url": "http://publication.pravo.gov.ru/api/Documents?PageSize=200&Index=1&DocumentTypes=93273da3-3133-4acf-96c2-4adc1ae70e19&PeriodType=range&PublishDateFrom=2022-10-01&PublishDateTo=2026-12-10",
+      "file": "sources/facts/pravo_api_fkz_all_20261210.json",
+      "sha256": "532a27db236bb367a11062710eff0aaeb1d1adc2677b00e3b5e47497b912f9f2",
+      "retrieved": 20261210,
+      "note": "115 federal constitutional laws 07.12.2011 to 02.12.2026; later entries amend existing laws only"
+     }
+    ]
+   },
+   {
+    "what": "News: on 21 August 2026 the presidential envoy to the Duma said the Constitution needs no changes at this stage; a news search in Russian found no amendment adopted or pending in 2026",
+    "sources": [
+     {
+      "url": "https://www.fontanka.ru/2026/08/21/76601818/",
+      "file": "sources/facts/fontanka_20260821_minkh.html",
+      "sha256": "57b29943378a05f145f5bbdd27eaf360d0cff385b07ce9a66f118f5af65c6d70",
+      "retrieved": 20261210,
+      "quote": "Действующая Конституция РФ обладает достаточным запасом прочности и на данном этапе не нуждается в изменениях. Такое мнение в интервью ТАСС высказал полномочный представитель президента РФ в Государственной думе Гарри Минх."
+     }
+    ]
+   }
+  ],
+  "caveat": "The portal API listing is the main evidence; it was retrieved on 10 December 2026. A Russian and English news search on the same day found no amendment adopted or introduced after 2020. It found only talk: Deputy Duma Speaker П. О. Толстой said in May 2025 that the Constitution should be amended again (reported by The Moscow Times, page not saved because it refused automated download), and the envoy's August 2026 statement above."
+ }
+}
