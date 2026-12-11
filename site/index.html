@@ -1,73 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zakonlean: Russia's Constitution as code a computer can check</title>
-<meta name="description" content="The 1993 Constitution of the Russian Federation and every change to its text, written in Lean and checked word for word.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='1' width='14' height='14' rx='3.5' fill='%232457f5'/%3E%3Crect x='4' y='5' width='8' height='1.6' fill='white'/%3E%3Crect x='4' y='8.2' width='5' height='1.6' fill='white'/%3E%3C/svg%3E">
+<meta name="description" content="Every word of Russia's Constitution and the law that wrote it. The 1993 text and every change since, written in Lean and checked word for word.">
+<meta property="og:title" content="Zakonlean: Russia's Constitution as code a computer can check">
+<meta property="og:description" content="Every word of Russia's Constitution and the law that wrote it, checked in Lean.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/*URL*/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0f12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%230e0f12'/%3E%3Crect x='3' y='4' width='10' height='2' fill='%23dcdad3'/%3E%3Crect x='3' y='7' width='4' height='2' fill='%23dcdad3'/%3E%3Crect x='8' y='7' width='5' height='2' fill='%23e5533d'/%3E%3Crect x='3' y='10' width='7' height='2' fill='%23dcdad3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap">
 <style>/*CSS*/</style>
 </head>
 <body>
 <header class="bar">
   <div class="wrap bar-in">
-    <a class="mark" href="#top"><span class="logo" aria-hidden="true"></span>Zakonlean</a>
+    <a class="mark" href="#top">Zakonlean <span lang="ru">(Законлин)</span></a>
     <nav class="nav">
+      <a class="pill-btn" href="#write">Write an amendment</a>
       <a href="#findings">Findings</a>
       <a href="#explore">Explore</a>
-      <a href="#write">Write an amendment</a>
       <a href="#proofs">Proofs</a>
-      <a id="src-link" href="https://github.com/aidxhxr/zakonlean">Source</a>
     </nav>
+    <button class="icon-btn" id="theme" type="button" aria-label="Switch between dark and light"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.4"/><path d="M10 2.2v2.2M10 15.6v2.2M2.2 10h2.2M15.6 10h2.2M4.5 4.5l1.55 1.55M13.95 13.95l1.55 1.55M4.5 15.5l1.55-1.55M13.95 6.05l1.55-1.55"/></svg></button>
+    <a class="star" id="star" href="https://github.com/aidxhxr/zakonlean" aria-label="Star Zakonlean on GitHub">
+      <svg class="gh" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .2a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.19c0 .21.15.46.55.38A8 8 0 0 0 8 .2z"/></svg>
+      <svg class="st" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2.05 4.3 4.7.62-3.44 3.26.87 4.67L8 11.8l-4.18 2.25.87-4.67L1.25 6.12l4.7-.62z"/></svg>
+      <span>Star</span><b id="stars" hidden></b>
+    </a>
   </div>
 </header>
 
 <main id="top">
   <section class="hero wrap">
-    <h1>Russia's Constitution as code a computer can check.</h1>
-    <p class="sub">The 1993 text and every change since, written in Lean. Each change must find the exact words it removes, and together they must rebuild today's text word for word.</p>
-    <figure class="card hero-fig" id="hero">
-      <div class="hero-head">
-        <div>
-          <div class="hero-date" id="hero-date">25 December 1993</div>
-          <div class="hero-note" id="hero-note"></div>
-        </div>
-        <div class="hero-ctl">
-          <button class="btn play" id="hero-play" type="button" aria-label="Play the history"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-play" d="M5 3.5v9l7.5-4.5z"/><g class="i-pause"><rect x="4" y="3.5" width="3" height="9" rx="0.6"/><rect x="9" y="3.5" width="3" height="9" rx="0.6"/></g></svg><span id="hero-play-label">Play</span></button>
-        </div>
+    <h1>Russia's Constitution as code a computer can check</h1>
+    <p class="sub">Every word of the Constitution, and the law that wrote it.</p>
+    <div class="map" id="hero-box">
+      <canvas id="hero-canvas" role="img" aria-label="Every word of the Constitution on the chosen day, drawn as lines of text and coloured by the law that wrote it."></canvas>
+    </div>
+    <div class="tl" id="tl">
+      <svg id="tl-svg" aria-hidden="true"></svg>
+      <div class="tl-pin" id="tl-pin"><span id="tl-year">2026</span></div>
+      <input type="range" id="hero-range" min="0" max="100" value="100" aria-label="Date">
+    </div>
+    <div class="hero-foot">
+      <button class="play" id="hero-play" type="button" aria-label="Play the history"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-play" d="M5.2 3.2v9.6l7.8-4.8z"/><g class="i-pause"><rect x="4" y="3.5" width="3" height="9"/><rect x="9" y="3.5" width="3" height="9"/></g></svg></button>
+      <div class="hero-when">
+        <div class="hero-date" id="hero-date">25 December 1993</div>
+        <div class="hero-count" id="hero-count"></div>
       </div>
-      <div class="slider-row">
-        <input type="range" id="hero-range" min="0" max="100" value="100" aria-label="Date">
-        <svg class="ticks" id="hero-ticks" aria-hidden="true"></svg>
-      </div>
-      <div class="canvas-box" id="hero-box">
-        <canvas id="hero-canvas" role="img" aria-label="Every word of the Constitution on the chosen day, one mark per word, coloured by the instrument that wrote it."></canvas>
-        <div class="tip" id="hero-tip" hidden></div>
-      </div>
-      <figcaption class="keyrow" id="hero-key"></figcaption>
-    </figure>
+      <p class="hero-note" id="hero-note"></p>
+    </div>
+    <div class="keyrow" id="hero-key"></div>
   </section>
 
-  <section class="wrap"><div class="counts" id="counts"></div></section>
+  <section class="wrap"><p class="claim" id="claim"></p></section>
 
   <section class="wrap block" id="findings">
-    <div class="eyebrow">Findings</div>
     <h2 class="sec-title">What the check turned up</h2>
     <div id="findings-list"></div>
   </section>
 
   <section class="wrap block" id="how">
-    <div class="eyebrow">How it works</div>
-    <h2 class="sec-title">Three ideas carry the whole check</h2>
+    <h2 class="sec-title">How it works</h2>
     <div class="steps" id="steps"></div>
-    <div class="snippet card" id="snippet"></div>
+    <div class="snippet" id="snippet"></div>
   </section>
 
   <section class="wrap block" id="explore">
-    <div class="eyebrow">Explore</div>
     <h2 class="sec-title">Every article, on any day</h2>
-    <p class="lead">Pick an article and move the date. Words that a later instrument wrote are underlined in its colour. Below the text is every change the article has had.</p>
-    <div class="explore card">
+    <p class="lead">Pick an article and move the date. Words that a later law wrote are underlined in its colour. Below the text is every change the article has had.</p>
+    <div class="explore panel">
       <aside class="ex-list">
         <input type="search" id="ex-find" placeholder="Find an article or a phrase" aria-label="Find an article or a phrase">
         <div id="ex-units"></div>
@@ -77,26 +85,24 @@
   </section>
 
   <section class="wrap block" id="write">
-    <div class="eyebrow">Write an amendment</div>
-    <h2 class="sec-title">Change an article and see what it takes</h2>
+    <h2 class="sec-title">Write an amendment</h2>
     <p class="lead">Edit today's text of any article. The page works out which procedure the Constitution demands, which tests stop holding, and writes your change in the project's amendment language.</p>
     <div class="write">
-      <div class="card w-edit">
+      <div class="panel w-edit">
         <label class="lbl" for="w-unit">Article</label>
         <select id="w-unit"></select>
-        <textarea id="w-text" spellcheck="false" aria-label="Article text"></textarea>
-        <div class="w-tools"><button class="btn ghost" id="w-reset" type="button">Reset to today's text</button><span class="muted small" id="w-stat"></span></div>
+        <textarea id="w-text" spellcheck="false" aria-label="Article text" lang="ru"></textarea>
+        <div class="w-tools"><button class="btn" id="w-reset" type="button">Reset to today's text</button><span class="muted small" id="w-stat"></span></div>
       </div>
       <div class="w-out">
-        <div class="card w-card" id="w-proc"></div>
-        <div class="card w-card" id="w-tests"></div>
-        <div class="card w-card code-card" id="w-lean"></div>
+        <div class="w-card" id="w-proc"></div>
+        <div class="w-card" id="w-tests"></div>
+        <div class="w-card code-card" id="w-lean"></div>
       </div>
     </div>
   </section>
 
   <section class="wrap block" id="proofs">
-    <div class="eyebrow">Proofs</div>
     <h2 class="sec-title">Every theorem, by file</h2>
     <div class="proof-head"><input type="search" id="pf-find" placeholder="Search theorems" aria-label="Search theorems"><span class="muted small" id="pf-count"></span></div>
     <div id="pf-list"></div>
@@ -106,6 +112,7 @@
 </main>
 
 <div class="wrap"><footer class="foot" id="foot"></footer></div>
+<div class="tip" id="tip" hidden></div>
 
 <script type="application/json" id="data">{/*DATA*/}</script>
 <script>/*JS*/</script>

@@ -1,5 +1,7 @@
 (() => {
 "use strict";
+try { const t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+if (location.hash === "#card") document.documentElement.classList.add("card");
 const D = JSON.parse(document.getElementById("data").textContent);
 const $ = (s, r = document) => r.querySelector(s);
 const SVGNS = "http://www.w3.org/2000/svg";
@@ -45,12 +47,16 @@ const CH_TINY = n => n === 0 ? "Pr" : n === 10 ? "S2" : String(n);
 const chName = n => n === 0 ? "Preamble" : n === 10 ? "Section Two" : "Chapter " + n;
 const chRu = n => n === 10 ? D.section2 : (D.chapters[n] || {}).title;
 
-const C1993 = "#cfd5df", C65 = "#8f9bb3", BLUE = "#2457f5";
-const TINTS = ["#c3d0fc", "#a3b7fa", "#7d9af8", "#5b81f7"];
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const INK = "var(--ink)", INK2 = "var(--ink2)", MUTED = "var(--muted)", FAINT = "var(--faint)", LINE = "var(--line)", LINE2 = "var(--line2)", SOFT = "var(--soft)", PRESS = "var(--press)", BG = "var(--bg)";
+const C1993 = "var(--c93)", C65 = "var(--c65)";
+const HUES = ["--c1", "--c2", "--c3", "--c4", "--c5"];
+const SHORT = { "2008-6fkz": "2008, longer terms", "2008-7fkz": "2008, Government reports", "2014-2fkz": "2014, one Supreme Court", "2014-11fkz": "2014, Federation Council", "2020-1fkz": "2020, public power" };
+const WHAT = { "2008-6fkz": "Longer terms for the President and the Duma", "2008-7fkz": "Yearly Government reports to the Duma", "2014-2fkz": "One Supreme Court in place of two", "2014-11fkz": "Presidential appointees in the Federation Council", "2020-1fkz": "The organisation of public power" };
 const lat = s => String(s || "").replace(/ФКЗ/g, "FKZ").replace(/№\s*/g, "").trim();
 const L = D.laws.map((l, i) => ({ ...l, i }));
 const amendments = L.filter(l => l.kind === "amendment");
-amendments.forEach((l, k) => { l.color = k === amendments.length - 1 ? BLUE : TINTS[Math.min(k, TINTS.length - 1)]; });
+amendments.forEach((l, k) => { l.v = HUES[Math.min(k, HUES.length - 1)]; });
 for (const l of L) {
   const y = Math.floor((l.signed || l.inforce) / 10000);
   if (l.kind === "amendment") l.label = `${y} amendment (${lat(l.number)})`;
@@ -59,11 +65,13 @@ for (const l of L) {
     const yi = Math.floor(l.inforce / 10000);
     l.label = yi !== y ? `${yi} admission law (${lat(l.number)} of ${y})` : `${y} admission law (${lat(l.number)})`;
   }
-  if (!l.color) l.color = C65;
   l.a65 = l.kind !== "amendment";
+  l.v = l.v || "--c65";
+  l.color = `var(${l.v})`;
+  l.short = SHORT[l.id] || l.label;
 }
-const PAL = [C1993, ...L.map(l => l.color)];
-const rgba = (hex, a) => { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${a})`; };
+const PALV = ["--c93", ...L.map(l => l.v)];
+let PAL = PALV.map(css);
 const leanLaw = id => "law" + id.replace(/[^0-9a-zA-Z]/g, "_");
 const leanId = u => u === "preamble" ? "preamble" : u[0] === "h" ? "title" + u.slice(1) : u.startsWith("s2.") ? "t" + u.slice(3) : "a" + u.replace(".", "_");
 const lstr = s => '"' + s.replace(/\\/g, "\\\\").replace(/"/g, '\\"').replace(/\n/g, "\\n") + '"';
@@ -238,72 +246,114 @@ function partOf(text, at) {
   return [part ? "part " + part : "", point ? `point «${point}»` : ""].filter(Boolean).join(", ");
 }
 
+/* tooltip */
+const tipEl = $("#tip");
+let tipHtml = "";
+function tipShow(html, x, y) {
+  if (html !== tipHtml) { tipEl.innerHTML = html; tipHtml = html; }
+  tipEl.hidden = false;
+  const w = tipEl.offsetWidth, th = tipEl.offsetHeight, vw = document.documentElement.clientWidth, vh = window.innerHeight;
+  let left = x + 16, top = y + 20;
+  if (left + w > vw - 8) left = Math.max(8, x - w - 16);
+  if (top + th > vh - 8) top = Math.max(8, y - th - 14);
+  tipEl.style.transform = `translate(${Math.round(left)}px,${Math.round(top)}px)`;
+}
+const tipHide = () => { tipEl.hidden = true; };
+const tipFrom = ev => {
+  const el = ev.target.closest ? ev.target.closest("[data-tip]") : null;
+  if (el) tipShow(el.dataset.tip, ev.clientX, ev.clientY);
+  else if (ev.target.id !== "hero-canvas") tipHide();
+};
+document.addEventListener("pointermove", tipFrom);
+document.addEventListener("pointerdown", tipFrom);
+document.addEventListener("pointerleave", tipHide);
+window.addEventListener("scroll", tipHide, { passive: true });
+const lawTip = (l, extra) => `<b>${esc(l.label)}</b>` + (WHAT[l.id] ? `<div class="more">${esc(WHAT[l.id])}</div>` : `<div class="more" lang="ru">${esc(l.title || "")}</div>`)
+  + `<div class="more">In force ${fmtDay(l.inforce)}${extra ? " · " + extra : ""}</div>`;
+
 /* hero */
 const hero = (() => {
-  const box = $("#hero-box"), cv = $("#hero-canvas"), ctx = cv.getContext("2d"), tip = $("#hero-tip");
-  const range = $("#hero-range"), ticks = $("#hero-ticks"), playBtn = $("#hero-play");
+  const box = $("#hero-box"), cv = $("#hero-canvas"), ctx = cv.getContext("2d");
+  const range = $("#hero-range"), tl = $("#tl"), tlSvg = $("#tl-svg"), pin = $("#tl-pin"), playBtn = $("#hero-play");
+  const CARD = document.documentElement.classList.contains("card");
   range.max = MAXI; range.value = MAXI;
-  let day = TODAY, key = -1, lay = null, hover = null, marks = null, playing = false, raf = 0, dpr = 1;
+  let day = TODAY, key = -1, lay = null, cur = null, cache = [], hover = null, lit = null, playing = false, raf = 0, dpr = 1;
+  const maxWords = Math.max(...blockCounts.map(bc => bc.reduce((a, b) => a + b, 0)));
+  const tlx = d => 20 + (toIdx(d) / MAXI) * (tl.clientWidth - 40);
 
   function layout() {
-    const W = box.clientWidth, narrow = W < 560, G = narrow ? 26 : 62;
-    const target = narrow ? 520 : 470;
-    let pick = null;
-    for (const p of [6, 5, 4, 3]) {
-      const C = Math.max(10, Math.floor((W - G) / p)), gap = Math.max(7, p * 2);
-      let rows = 0;
-      for (const bc of blockCounts) rows = Math.max(rows, bc.reduce((s, n) => s + Math.ceil(n / C), 0));
-      const H = rows * p + gap * (blocks.length - 1);
-      pick = { W, G, p, C, gap, H, narrow };
-      if (H <= target) break;
-    }
-    lay = pick;
+    const W = box.clientWidth, narrow = W < 640;
+    const G = narrow || CARD ? 0 : 56, pitch = narrow ? 9 : 12, bar = narrow ? 6 : 8, gap = narrow ? 3 : 5, cgap = narrow ? 3 : 4;
+    const target = CARD ? 286 : narrow ? 540 : Math.max(330, Math.min(620, window.innerHeight - 566));
+    const nrows = (target - blocks.length * cgap) / pitch - blocks.length * 0.5;
+    const ww = Math.max(0.5, (nrows * (W - G) - U.length * gap) / maxWords);
+    lay = { W, G, pitch, bar, gap, cgap, ww, narrow };
+    cache = DAYS.map(d => build(d));
+    lay.H = Math.max(...cache.map(c => c.h));
     dpr = window.devicePixelRatio || 1;
-    cv.width = Math.round(lay.W * dpr); cv.height = Math.round(lay.H * dpr);
+    cv.width = Math.round(W * dpr); cv.height = Math.round(lay.H * dpr);
     cv.style.height = lay.H + "px";
     key = -1;
-    drawTicks();
+    drawTl();
     setDay(day, true);
   }
 
-  function build() {
-    const { G, p, C, gap } = lay;
-    const mu = [], mw = [], mc = [], by = [];
-    let y = 0;
+  function build(d) {
+    const { W, G, pitch, bar, gap, cgap, ww } = lay;
+    const segs = [], ch = [];
+    let row = 0, x = G, extra = 0, n = 0;
     for (const b of blocks) {
-      const start = mu.length;
+      let any = false;
       for (const u of b.units) {
-        const w = words(versionAt(u, day));
-        for (let i = 0; i < w.n; i++) { mu.push(u.ui); mw.push(i); mc.push(srcPal[w.src[i]]); }
+        const w = words(versionAt(u, d));
+        if (!w.n) continue;
+        if (!any) {
+          if (x > G) { row++; x = G; }
+          if (ch.length) extra += cgap;
+          ch.push({ ch: b.ch, y: row * pitch + extra + 3 });
+          any = true;
+        } else x += gap;
+        if (W - x < ww * 3) { row++; x = G; }
+        n += w.n;
+        let i = 0;
+        while (i < w.n) {
+          const end = Math.min(w.n, i + Math.max(1, Math.floor((W - x + 0.01) / ww)));
+          for (let j = i; j < end;) {
+            const c = srcPal[w.src[j]];
+            let k = j + 1;
+            while (k < end && srcPal[w.src[k]] === c) k++;
+            segs.push({ x: x + (j - i) * ww, y: row * pitch + extra + 3, n: k - j, c, u: u.ui, w0: j, a: j === i, z: k === end });
+            j = k;
+          }
+          x += (end - i) * ww; i = end;
+          if (i < w.n) { row++; x = G; }
+        }
       }
-      const n = mu.length - start, rows = Math.ceil(n / C);
-      by.push({ ch: b.ch, y, start, n, rows });
-      y += rows * p + gap;
     }
-    marks = { mu, mw, mc, by };
+    return { segs, ch, n, h: row * pitch + extra + bar + 3 };
   }
 
   function draw() {
-    const { W, H, G, p, C } = lay, m = p - 1;
+    const { W, H, G, bar, ww } = lay, r = Math.min(2, bar / 2);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, W, H);
-    ctx.font = "11px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
-    ctx.textBaseline = "top";
-    ctx.fillStyle = "#8a909c";
-    let ly = -99;
-    for (const b of marks.by) if (b.n) { ly = Math.max(b.y - 1, ly + 12); ctx.fillText(lay.narrow ? CH_TINY(b.ch) : CH_SHORT(b.ch), 0, ly); }
+    if (G) {
+      ctx.font = `11px ${css("--mono")}`;
+      ctx.textBaseline = "top";
+      ctx.fillStyle = css("--faint");
+      for (const c of cur.ch) ctx.fillText(CH_SHORT(c.ch), 0, c.y - 2);
+    }
     const hu = hover ? hover.u : -1;
     const paths = PAL.map(() => [new Path2D(), new Path2D()]);
-    for (const b of marks.by) {
-      for (let i = 0; i < b.n; i++) {
-        const j = b.start + i, x = G + (i % C) * p, y = b.y + Math.floor(i / C) * p;
-        paths[marks.mc[j]][hu >= 0 && marks.mu[j] !== hu ? 1 : 0].rect(x, y, m, m);
-      }
+    for (const s of cur.segs) {
+      const dim = hu >= 0 ? s.u !== hu : lit ? !lit.has(s.c) : false, p = paths[s.c][dim ? 1 : 0], w = Math.max(1.5, s.n * ww);
+      if (p.roundRect) p.roundRect(s.x, s.y, w, bar, [s.a ? r : 0, s.z ? r : 0, s.z ? r : 0, s.a ? r : 0]); else p.rect(s.x, s.y, w, bar);
     }
+    const low = lit ? 0.16 : 0.3;
     PAL.forEach((c, i) => {
       ctx.fillStyle = c;
       ctx.globalAlpha = 1; ctx.fill(paths[i][0]);
-      ctx.globalAlpha = 0.28; ctx.fill(paths[i][1]);
+      ctx.globalAlpha = low; ctx.fill(paths[i][1]);
     });
     ctx.globalAlpha = 1;
   }
@@ -311,99 +361,97 @@ const hero = (() => {
   function setDay(d, force) {
     day = d;
     $("#hero-date").textContent = fmtDay(d);
+    pin.style.left = tlx(d) + "px";
+    $("#tl-year").textContent = Math.floor(d / 10000);
     let k = 0;
     for (let i = 0; i < DAYS.length; i++) if (DAYS[i] <= d) k = i;
-    if (k !== key || force) {
-      key = k;
-      build(); draw();
-      const inForce = E.filter(e => e.day <= d);
-      const last = inForce.reduce((a, e) => (!a || e.day >= a.day ? e : a), null);
-      const total = marks.mu.length;
-      $("#hero-note").textContent = last
-        ? `${fmt(total)} words. ${fmt(inForce.length)} edits in force; the latest came from the ${L[last.law].label}, in force ${fmtDay(last.day)}.`
-        : `${fmt(total)} words, as adopted by popular vote on 12 December 1993 and published on 25 December.`;
-      key_(d);
-    }
-  }
-
-  function key_(d) {
+    if (k === key && !force) return;
+    key = k; cur = cache[k]; hover = null;
+    draw();
     const c = new Array(PAL.length).fill(0);
-    for (const x of marks.mc) c[x]++;
-    const items = [[C1993, "Text of 1993", c[0]]];
-    for (const l of amendments) if (c[l.i + 1]) items.push([l.color, l.label, c[l.i + 1]]);
-    const a65 = L.filter(l => l.a65).reduce((s, l) => s + c[l.i + 1], 0);
-    if (a65) items.push([C65, "Article 65 decrees and laws", a65]);
-    $("#hero-key").replaceChildren(...items.map(([col, name, n]) => h("span", { class: "k" }, h("i", { class: "sw", style: `background:${col}` }), name, " ", h("b", {}, fmt(n)))));
+    for (const s of cur.segs) c[s.c] += s.n;
+    const arts = U.filter(u => /^\d/.test(u.id) && versionAt(u, d).text != null).length;
+    $("#hero-count").textContent = `${fmt(cur.n)} words in ${arts} articles`;
+    const inForce = E.filter(e => e.day <= d), last = inForce.reduce((a, e) => (!a || e.day >= a.day ? e : a), null);
+    $("#hero-note").textContent = !last ? "The text as adopted by popular vote on 12 December 1993 and published on 25 December."
+      : `${d >= TODAY ? "Today, " : ""}${fmt(c[0])} of the ${fmt(cur.n)} words are still those of 1993. The latest change came from the ${L[last.law].label}, in force ${fmtDay(last.day)}.`;
+    legend(c);
   }
 
-  function drawTicks() {
-    const W = range.clientWidth, x = d => 9 + (toIdx(d) / MAXI) * (W - 18);
-    const kids = [];
-    let lastX = -99;
-    const am = new Map();
-    for (const l of L) {
-      const X = x(l.inforce);
-      kids.push(sv("line", { x1: X, x2: X, y1: 1, y2: l.a65 ? 6 : 9, stroke: l.color, "stroke-width": l.a65 ? 1 : 2 }));
-      if (!l.a65) am.set(Math.floor(l.inforce / 10000), X);
+  function legend(c) {
+    const items = [{ set: new Set([0]), col: C1993, name: "Text of 1993", n: c[0], tip: `<b>Text of 1993</b><div class="more">Adopted by popular vote on 12 December 1993</div>` }];
+    for (const l of amendments) if (c[l.i + 1]) items.push({ set: new Set([l.i + 1]), col: l.color, name: l.short, n: c[l.i + 1], tip: lawTip(l, `${fmt(c[l.i + 1])} words in the text on this day`) });
+    const a65 = L.filter(l => l.a65), n65 = a65.reduce((s, l) => s + c[l.i + 1], 0);
+    if (n65) items.push({ set: new Set(a65.map(l => l.i + 1)), col: C65, name: "Regions added and renamed", n: n65, tip: `<b>Article 65 decrees and laws</b><div class="more">The list of regions changes without a Law on Amendment: by a law admitting a region, or by a decree when a region renames itself.</div>` });
+    $("#hero-key").replaceChildren(...items.map(it => h("span", {
+      class: "k", "data-law": "1", "data-tip": it.tip,
+      onpointerenter: () => { lit = it.set; draw(); }, onpointerleave: () => { lit = null; draw(); },
+    }, h("i", { class: "sw", style: `background:${it.col}` }), it.name, " ", h("b", {}, fmt(it.n)))));
+  }
+
+  function drawTl() {
+    const W = tl.clientWidth, base = 70, narrow = W < 640, A = D.added || {};
+    const max = Math.max(1, ...L.map(l => (A[l.id] || [0])[0]));
+    const kids = [sv("line", { x1: 0, x2: W, y1: base + 0.5, y2: base + 0.5, stroke: LINE2 })];
+    for (let y = 2000; y <= Math.floor(TODAY / 10000); y += narrow ? 10 : 5) {
+      const X = tlx(y * 10000 + 101);
+      kids.push(sv("line", { x1: X, x2: X, y1: base, y2: base + 5, stroke: LINE2 }), sv("text", { x: X, y: base + 36, "text-anchor": "middle" }, y));
     }
-    kids.push(sv("text", { x: 0, y: 22 }, "1993"));
-    lastX = 30;
-    for (const [y, X] of am) if (X - lastX > 34 && W - X > 40) { kids.push(sv("text", { x: X, y: 22, "text-anchor": "middle" }, y)); lastX = X; }
-    kids.push(sv("text", { x: W, y: 22, "text-anchor": "end" }, "Today"));
-    ticks.replaceChildren(...kids);
+    kids.push(sv("text", { x: 0, y: base + 36 }, "1993"));
+    const seen = {};
+    for (const l of L) {
+      const k = seen[l.inforce] = (seen[l.inforce] || 0) + 1, n = (A[l.id] || [0])[0];
+      const X = tlx(l.inforce) + (k - 1) * 4, hgt = 8 + 50 * Math.sqrt(n / max), w = l.a65 ? 2 : 3;
+      const set = new Set([l.i + 1]);
+      kids.push(sv("g", {
+        class: "tb", "data-tip": lawTip(l, `${fmt(n)} words written`) + `<div class="hint">Click to go to this day</div>`,
+        onpointerenter: () => { lit = set; draw(); }, onpointerleave: () => { lit = null; draw(); },
+        onclick: () => { stop(); range.value = toIdx(l.inforce); setDay(l.inforce); },
+      }, sv("rect", { x: X - 5, y: 0, width: 10, height: base, fill: "transparent" }), sv("rect", { x: X - w / 2, y: base - hgt, width: w, height: hgt, fill: l.color })));
+    }
+    tlSvg.replaceChildren(...kids);
   }
 
   function at(ev) {
-    const r = cv.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top;
-    const { G, p, C } = lay;
-    if (x < G) return null;
-    for (const b of marks.by) {
-      if (y >= b.y && y < b.y + b.rows * p) {
-        const i = Math.floor((y - b.y) / p) * C + Math.floor((x - G) / p);
-        if (i >= 0 && i < b.n && Math.floor((x - G) / p) < C) { const j = b.start + i; return { u: marks.mu[j], w: marks.mw[j], x, y }; }
-      }
+    const r = cv.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top, { pitch, ww } = lay;
+    for (const s of cur.segs) {
+      if (y >= s.y - 2 && y < s.y - 2 + pitch && x >= s.x && x < s.x + Math.max(1.5, s.n * ww)) return { u: s.u, w: s.w0 + Math.min(s.n - 1, Math.floor((x - s.x) / ww)), c: s.c };
     }
     return null;
   }
 
-  function showTip(t) {
+  function wordTip(t) {
     const u = U[t.u], v = versionAt(u, day), w = words(v), text = v.text;
-    const a = Math.max(0, t.w - 5), b = Math.min(w.n - 1, t.w + 5);
+    const a = Math.max(0, t.w - 6), b = Math.min(w.n - 1, t.w + 6);
     const before = text.slice(w.s[a], w.s[t.w]).replace(/\s+/g, " "), word = text.slice(w.s[t.w], w.e[t.w]), after = text.slice(w.e[t.w], w.e[b]).replace(/\s+/g, " ");
     const src = w.src[t.w], e = src ? E[src - 1] : null, where = partOf(text, w.s[t.w]);
-    tip.innerHTML = `<b>${esc(unitTitle(u.id))}</b>${where ? ` <span class="muted">${esc(where)}</span>` : ""}`
-      + `<div class="ctx">${a > 0 ? "… " : ""}${esc(before)}<mark>${esc(word)}</mark>${esc(after)}${b < w.n - 1 ? " …" : ""}</div>`
-      + `<div class="who"><i class="sw" style="background:${PAL[srcPal[src]]}"></i>${e ? `${esc(L[e.law].label)}, ${esc(e.sec)}` : "Text of 1993"}</div>`
-      + (e ? `<div class="muted">In force ${fmtDay(e.day)}</div>` : "");
-    tip.hidden = false;
-    const bw = box.clientWidth, tw = tip.offsetWidth, th = tip.offsetHeight;
-    let left = t.x + 14, top = t.y + 16;
-    if (left + tw > bw) left = Math.max(0, t.x - tw - 14);
-    if (top + th > lay.H + 40) top = Math.max(0, t.y - th - 12);
-    tip.style.left = left + "px"; tip.style.top = top + "px";
+    return `<b>${esc(unitTitle(u.id))}</b>${where ? ` <span class="muted">${esc(where)}</span>` : ""}`
+      + (u.ch ? `<div class="more">${esc(chName(u.ch))}${CH_EN[u.ch] && u.ch < 10 ? ". " + esc(CH_EN[u.ch]) : ""}</div>` : "")
+      + `<div class="ctx" lang="ru" style="--c:var(${PALV[t.c]})">${a > 0 ? "… " : ""}${esc(before)}<mark>${esc(word)}</mark>${esc(after)}${b < w.n - 1 ? " …" : ""}</div>`
+      + `<div class="who"><i class="sw" style="background:var(${PALV[t.c]})"></i><span>${e ? `Written by the ${esc(L[e.law].label)}, in force ${fmtDay(e.day)}` : "Text of 1993, unchanged since"}</span></div>`;
   }
 
   cv.addEventListener("pointermove", ev => {
     const t = at(ev);
-    if (!t) { if (hover) { hover = null; tip.hidden = true; draw(); } return; }
+    if (!t) { if (hover) { hover = null; draw(); } tipHide(); return; }
     const redraw = !hover || hover.u !== t.u;
     hover = t;
     if (redraw) draw();
-    showTip(t);
+    tipShow(wordTip(t), ev.clientX, ev.clientY);
   });
-  cv.addEventListener("pointerleave", () => { hover = null; tip.hidden = true; draw(); });
+  cv.addEventListener("pointerleave", () => { hover = null; tipHide(); draw(); });
   cv.addEventListener("click", ev => {
     const t = at(ev);
     if (t && ev.pointerType !== "touch") explore.open(U[t.u].id, day);
   });
 
   range.addEventListener("input", () => { stop(); setDay(fromIdx(+range.value)); });
-  function stop() { playing = false; cancelAnimationFrame(raf); playBtn.classList.remove("on"); $("#hero-play-label").textContent = "Play"; }
+  function stop() { playing = false; cancelAnimationFrame(raf); playBtn.classList.remove("on"); playBtn.setAttribute("aria-label", "Play the history"); }
   function play() {
     if (+range.value >= MAXI) range.value = 0;
-    playing = true; playBtn.classList.add("on"); $("#hero-play-label").textContent = "Pause";
+    playing = true; playBtn.classList.add("on"); playBtn.setAttribute("aria-label", "Pause");
     let last = performance.now(), pos = +range.value;
-    const rate = MAXI / 11000;
+    const rate = MAXI / 12000;
     const step = t => {
       if (!playing) return;
       pos = Math.min(MAXI, pos + (t - last) * rate); last = t;
@@ -416,30 +464,21 @@ const hero = (() => {
   }
   playBtn.addEventListener("click", () => (playing ? stop() : play()));
   window.addEventListener("resize", debounce(layout, 120));
-  return { layout, get day() { return day; } };
+  return { layout, redraw: () => { if (lay) draw(); }, get day() { return day; } };
 })();
 
-/* counts */
+/* claim */
 (() => {
-  const c = countAt(TODAY), total = c.reduce((a, b) => a + b, 0);
-  const last = amendments[amendments.length - 1], A = D.added || {};
-  const cells = [
-    [fmt(L.length), "instruments changed the text"],
-    [fmt(E.length), "edits, each one checked"],
-  ];
-  if (last && A[last.id]) {
-    cells.push([fmt(A[last.id][0]), `words added by the ${Math.floor(last.signed / 10000)} amendment`]);
-    cells.push([fmt(L.filter(l => l !== last).reduce((s, l) => s + (A[l.id] ? A[l.id][0] : 0), 0)), `added by the other ${L.length - 1} instruments`]);
-  }
-  cells.push([fmt(c[0]), `of today's ${fmt(total)} words date from 1993`]);
-  if (D.theorems) cells.push([fmt(D.theorems.length), "theorems, tests and citations"]);
-  cells.push([String(D.lean.sorry), D.lean.sorry === 0 ? "uses of sorry: nothing is assumed" : "uses of sorry left in the proofs"]);
-  $("#counts").replaceChildren(...cells.map(([n, l]) => h("div", { class: "count" }, h("div", { class: "n" }, n), h("div", { class: "l" }, l))));
+  const good = !problems.length && matched === U.length;
+  $("#claim").replaceChildren(
+    `The text of 1993 and all ${fmt(E.length)} edits made to it by ${L.length} laws and decrees are written in Lean, a language for proofs. Each edit has to find the exact words it removes, and replayed in order they have to rebuild today's official text letter for letter. `,
+    h("span", {}, good ? `They do. ${D.theorems ? fmt(D.theorems.length) + " theorems, tests and citations check it, and " : ""}${D.lean.sorry === 0 ? "nothing is assumed." : D.lean.sorry + " steps are still assumed."}`
+      : `${U.length - matched} of ${U.length} units do not match yet.`));
 })();
 
 /* figures */
 const FIG = {};
-const figLabel = (x, y, t, a = {}) => sv("text", { x, y, "font-size": 12, fill: "#5b6270", ...a }, t);
+const figLabel = (x, y, t, a = {}) => sv("text", { x, y, "font-size": 12, fill: MUTED, ...a }, t);
 
 FIG.share_by_law = W => {
   const c = countAt(TODAY), total = c.reduce((a, b) => a + b, 0);
@@ -455,7 +494,7 @@ FIG.share_by_law = W => {
   let x = 0;
   for (const r of rows) {
     const w = (r.n / total) * W;
-    kids.push(sv("rect", { x, y: 0, width: Math.max(0, w - 1), height: 26, rx: 3, fill: r.color }, sv("title", {}, `${r.name}: ${fmt(r.n)} words`)));
+    kids.push(sv("rect", { x, y: 0, width: Math.max(1, w - 2), height: 26, rx: 2, fill: r.color, "data-tip": `<b>${esc(r.name)}</b><div class="more">${fmt(r.n)} words, ${pct(r.n, total)} of today's text</div>` }));
     x += w;
   }
   kids.push(figLabel(0, 46, narrow ? `Today's ${fmt(total)} words, by who wrote them` : `All ${fmt(total)} words of today's text, by the instrument that wrote them`));
@@ -463,14 +502,14 @@ FIG.share_by_law = W => {
   rows.forEach((r, i) => {
     const y = top + i * rh;
     if (narrow) {
-      kids.push(sv("text", { x: 0, y: y + 13, "font-size": 12.5, fill: "#0b0f19" }, r.name));
-      kids.push(sv("text", { x: W, y: y + 13, "font-size": 12, fill: "#5b6270", "text-anchor": "end" }, `${fmt(r.n)} · ${pct(r.n, total)}`));
+      kids.push(sv("text", { x: 0, y: y + 13, "font-size": 12.5, fill: INK }, r.name));
+      kids.push(sv("text", { x: W, y: y + 13, "font-size": 12, fill: MUTED, "text-anchor": "end" }, `${fmt(r.n)} · ${pct(r.n, total)}`));
       kids.push(sv("rect", { x: 0, y: y + 20, width: Math.max(2, (r.n / max) * W), height: 10, rx: 2, fill: r.color }));
-      if (r.add != null && D.added) kids.push(sv("text", { x: W, y: y + 30, "font-size": 11.5, fill: "#8a909c", "text-anchor": "end" }, `added ${fmt(r.add)}`));
+      if (r.add != null && D.added) kids.push(sv("text", { x: W, y: y + 30, "font-size": 11.5, fill: FAINT, "text-anchor": "end" }, `added ${fmt(r.add)}`));
     } else {
-      kids.push(sv("text", { x: 0, y: y + 15, "font-size": 13, fill: "#0b0f19" }, r.name));
+      kids.push(sv("text", { x: 0, y: y + 15, "font-size": 13, fill: INK }, r.name));
       kids.push(sv("rect", { x: lw, y: y + 5, width: Math.max(2, (r.n / max) * bw), height: 14, rx: 3, fill: r.color }));
-      kids.push(sv("text", { x: lw + Math.max(2, (r.n / max) * bw) + 8, y: y + 16, "font-size": 12.5, fill: "#5b6270" }, tail(r)));
+      kids.push(sv("text", { x: lw + Math.max(2, (r.n / max) * bw) + 8, y: y + 16, "font-size": 12.5, fill: MUTED }, tail(r)));
     }
   });
   return [sv("svg", { width: W, height: H, viewBox: `0 0 ${W} ${H}` }, kids),
@@ -480,42 +519,42 @@ FIG.share_by_law = W => {
 FIG.terms = W => {
   const terms = [[1996, 2000, "Yeltsin", "Y"], [2000, 2004, "Putin", "P"], [2004, 2008, "Putin", "P"], [2008, 2012, "Medvedev", "M"], [2012, 2018, "Putin", "P"], [2018, 2024, "Putin", "P"], [2024, 2030, "Putin", "P"], [2030, 2036, "?", "?"], [2036, 2042, "?", "?"]];
   const rules = [
-    ["1993 text: no more than two terms in a row", [["barred_by_1993", 0], ["", 0], ["", 0]]],
-    ["2020 text, part 3 alone: no more than two terms", [["barred_by_two_terms", 0], ["", 0], ["", 0]]],
-    ["2020 text with part 3.1: earlier terms not counted", [["allowed_by_reset", 1], ["allowed_2030", 1], ["barred_2036", 0]]],
+    ["1993 text", "no more than two terms in a row", [["barred_by_1993", 0], ["", 0], ["", 0]]],
+    ["2020 text, part 3 alone", "no more than two terms", [["barred_by_two_terms", 0], ["", 0], ["", 0]]],
+    ["2020 text with part 3.1", "earlier terms not counted", [["allowed_by_reset", 1], ["allowed_2030", 1], ["barred_2036", 0]]],
   ];
-  const narrow = W < 620, lw = narrow ? 0 : 250, x0 = lw, x1 = W - 4;
+  const narrow = W < 620, stack = W < 900, lw = stack ? 0 : 212, x0 = lw, x1 = W - 4;
   const X = y => x0 + ((y - 1996) / (2042 - 1996)) * (x1 - x0);
   const kids = [];
-  const rowH = narrow ? 52 : 40, top = 26;
-  kids.push(figLabel(0, 12, narrow ? "Who held each term" : "Term of office and who held it", { "font-weight": 600, fill: "#0b0f19" }));
+  const rowH = stack ? 54 : 46, top = 26;
+  kids.push(figLabel(0, 12, narrow ? "Who held each term" : "Term of office and who held it", { "font-weight": 600, fill: INK }));
   terms.forEach(([a, b, who, ini]) => {
     const hyp = who === "?";
-    kids.push(sv("rect", { x: X(a) + 1, y: top + 2, width: X(b) - X(a) - 2, height: 26, rx: 4, fill: hyp ? "#fff" : "#f1f3f7", stroke: hyp ? "#d3d8e1" : "none", "stroke-dasharray": hyp ? "3 3" : null }));
+    kids.push(sv("rect", { x: X(a) + 1, y: top + 2, width: X(b) - X(a) - 2, height: 26, rx: 2, fill: hyp ? "transparent" : PRESS, stroke: hyp ? LINE2 : "none", "stroke-dasharray": hyp ? "3 3" : null, "data-tip": `<b>${hyp ? "A later term" : who}</b><div class="more">${a} to ${b}</div>` }));
     const label = narrow ? ini : who === "?" ? "next" : who;
-    kids.push(sv("text", { x: (X(a) + X(b)) / 2, y: top + 19, "font-size": 12, "text-anchor": "middle", fill: hyp ? "#8a909c" : "#2b3140" }, label));
+    kids.push(sv("text", { x: (X(a) + X(b)) / 2, y: top + 19, "font-size": 12, "text-anchor": "middle", fill: hyp ? FAINT : INK2, "pointer-events": "none" }, label));
   });
   [1996, 2000, 2008, 2012, 2018, 2024, 2030, 2036, 2042].forEach(y => {
     if (narrow && [2000, 2008, 2018, 2030, 2042].includes(y)) return;
-    kids.push(sv("text", { x: X(y), y: top + 44, "font-size": 11, "text-anchor": y === 1996 ? "start" : y === 2042 ? "end" : "middle", fill: "#8a909c" }, y));
+    kids.push(sv("text", { x: X(y), y: top + 44, "font-size": 11, "text-anchor": y === 1996 ? "start" : y === 2042 ? "end" : "middle", fill: FAINT }, y));
   });
   const xa = X(2020.5);
   let y = top + 62;
-  rules.forEach(([name, cells]) => {
-    if (narrow) { kids.push(sv("text", { x: 0, y: y + 12, "font-size": 12.5, fill: "#0b0f19" }, name)); }
-    else kids.push(sv("text", { x: 0, y: y + 19, "font-size": 13, fill: "#0b0f19" }, name));
-    const cy = narrow ? y + 20 : y + 4;
-    kids.push(sv("line", { x1: x0, x2: x1, y1: cy + 12, y2: cy + 12, stroke: "#e6e8ee" }));
+  rules.forEach(([name, sub, cells]) => {
+    if (stack) kids.push(sv("text", { x: 0, y: y + 12, "font-size": 13, fill: INK }, name, sv("tspan", { fill: MUTED, "font-size": 12 }, "  " + sub)));
+    else kids.push(sv("text", { x: 0, y: y + 13, "font-size": 13, fill: INK }, name), sv("text", { x: 0, y: y + 29, "font-size": 11.5, fill: FAINT }, sub));
+    const cy = stack ? y + 21 : y + 4;
+    kids.push(sv("line", { x1: x0, x2: x1, y1: cy + 12, y2: cy + 12, stroke: LINE }));
     [2024, 2030, 2036].forEach((ty, k) => {
       const [thm, ok] = cells[k], a = X(ty) + 1, w = X(ty + 6) - X(ty) - 2;
-      kids.push(sv("rect", { x: a, y: cy, width: w, height: 24, rx: 4, fill: ok ? BLUE : "#fff", stroke: ok ? BLUE : "#c9ced8" }, sv("title", {}, thm ? `Theorem ${thm}` : "Follows from the term before")));
-      kids.push(sv("text", { x: a + w / 2, y: cy + 16, "font-size": narrow ? 10.5 : 12, "text-anchor": "middle", fill: ok ? "#fff" : "#5b6270" }, narrow ? (ok ? "yes" : "no") : ok ? "allowed" : "barred"));
+      kids.push(sv("rect", { x: a, y: cy, width: w, height: 24, rx: 2, fill: ok ? INK : "transparent", stroke: ok ? INK : LINE2, "data-tip": `<b>${ok ? "Allowed to run" : "Barred from running"} in ${ty}</b><div class="more">${thm ? "Theorem " + thm + " in Zakon/Model/Terms.lean" : "Follows from the term before"}</div>` }));
+      kids.push(sv("text", { x: a + w / 2, y: cy + 16, "font-size": narrow ? 10.5 : 12, "text-anchor": "middle", fill: ok ? BG : MUTED, "pointer-events": "none" }, narrow ? (ok ? "yes" : "no") : ok ? "allowed" : "barred"));
     });
     y += rowH;
   });
-  kids.push(sv("line", { x1: xa, x2: xa, y1: top - 6, y2: narrow ? top + 32 : y - 6, stroke: "#0b0f19", "stroke-width": 1, "stroke-dasharray": "2 3" }));
-  if (narrow) kids.push(sv("text", { x: W, y: 12, "font-size": 11, "text-anchor": "end", fill: "#0b0f19" }, "dotted: 4 Jul 2020"));
-  else kids.push(sv("text", { x: xa - 4, y: top - 10, "font-size": 11, "text-anchor": "end", fill: "#0b0f19" }, "Amendment in force, 4 July 2020"));
+  kids.push(sv("line", { x1: xa, x2: xa, y1: top - 6, y2: y - 8, stroke: "var(--c5)", "stroke-width": 1.5, "stroke-dasharray": "2 3" }));
+  if (narrow) kids.push(sv("text", { x: W, y: 12, "font-size": 11, "text-anchor": "end", fill: INK }, "dotted: 4 Jul 2020"));
+  else kids.push(sv("text", { x: xa - 4, y: top - 10, "font-size": 11, "text-anchor": "end", fill: INK }, "Amendment in force, 4 July 2020"));
   const H = y;
   return [sv("svg", { width: W, height: H + 4, viewBox: `0 -4 ${W} ${H + 4}` }, kids),
     h("p", { class: "figcap" }, "Could the person who was President on 4 July 2020 run for each later term? The verdicts for 2024 under each rule, and for 2030 and 2036 under part 3.1, are theorems in Zakon/Model/Terms.lean: ", ["barred_by_1993", "barred_by_two_terms", "allowed_by_reset", "allowed_2030", "barred_2036"].map((t, i) => {
@@ -548,25 +587,30 @@ FIG.subjects = W => {
   const kids = [];
   for (let n = lo; n <= hi; n++) {
     if ((hi - lo) > 8 && n % 2) continue;
-    kids.push(sv("line", { x1: lp, x2: W - 10, y1: Y(n), y2: Y(n), stroke: "#eef0f4" }));
-    kids.push(sv("text", { x: lp - 8, y: Y(n) + 4, "font-size": 11, "text-anchor": "end", fill: "#8a909c" }, n));
+    kids.push(sv("line", { x1: lp, x2: W - 10, y1: Y(n), y2: Y(n), stroke: LINE }));
+    kids.push(sv("text", { x: lp - 8, y: Y(n) + 4, "font-size": 11, "text-anchor": "end", fill: FAINT }, n));
   }
   let d = "";
   pts.forEach((p, i) => { d += i ? `H${X(p.day)}V${Y(p.n)}` : `M${X(p.day)},${Y(p.n)}`; });
   d += `H${X(TODAY)}`;
-  kids.push(sv("path", { d, fill: "none", stroke: BLUE, "stroke-width": 2 }));
+  kids.push(sv("path", { d, fill: "none", stroke: INK, "stroke-width": 2 }));
   const years = [1994, 2000, 2005, 2010, 2015, 2020, 2025].filter(y => !narrow || y % 10 === 0 || y === 1994);
-  years.forEach(y => kids.push(sv("text", { x: X(y * 10000 + 101), y: top + ch + 20, "font-size": 11, "text-anchor": "middle", fill: "#8a909c" }, y)));
+  years.forEach(y => kids.push(sv("text", { x: X(y * 10000 + 101), y: top + ch + 20, "font-size": 11, "text-anchor": "middle", fill: FAINT }, y)));
   pts.forEach((p, i) => {
     if (!i) return;
     const changed = p.added.length || p.removed.length;
     const x = X(p.day);
+    const tip = `<b>${fmtDay(p.day)}</b><div class="more">${p.n === pts[i - 1].n ? p.n + " regions, one renamed" : pts[i - 1].n + " regions become " + p.n}</div>`
+      + (p.added.length ? `<div class="more" lang="ru">${p.n === pts[i - 1].n ? "new name" : "added"}: ${esc(p.added.join(", "))}</div>` : "")
+      + (p.removed.length ? `<div class="more" lang="ru">${p.n === pts[i - 1].n ? "was" : "removed"}: ${esc(p.removed.join(", "))}</div>` : "");
     if (p.n !== pts[i - 1].n) {
-      kids.push(sv("circle", { cx: x, cy: Y(p.n), r: 3.5, fill: "#fff", stroke: BLUE, "stroke-width": 2 }, sv("title", {}, `${fmtDay(p.day)}: ${p.n} subjects`)));
+      kids.push(sv("circle", { cx: x, cy: Y(p.n), r: 3.5, fill: BG, stroke: INK, "stroke-width": 2 }));
+      kids.push(sv("circle", { cx: x, cy: Y(p.n), r: 11, fill: "transparent", "data-tip": tip }));
       const nx = pts.slice(i + 1).find(q => q.n !== p.n), low = p.n < pts[i - 1].n && (!nx || nx.n > p.n), high = p.n > pts[i - 1].n && (!nx || nx.n < p.n);
-      if (low || high) kids.push(sv("text", { x: x + 6, y: low ? Y(p.n) + 16 : Y(p.n) - 8, "font-size": 11.5, fill: "#0b0f19" }, p.n));
+      if (low || high) kids.push(sv("text", { x: x + 6, y: low ? Y(p.n) + 16 : Y(p.n) - 8, "font-size": 11.5, fill: INK }, p.n));
     } else if (changed) {
-      kids.push(sv("line", { x1: x, x2: x, y1: top + ch - 6, y2: top + ch + 4, stroke: C65, "stroke-width": 1.5 }, sv("title", {}, `${fmtDay(p.day)}: renamed`)));
+      kids.push(sv("line", { x1: x, x2: x, y1: top + ch - 6, y2: top + ch + 4, stroke: C65, "stroke-width": 2 }));
+      kids.push(sv("rect", { x: x - 6, y: top + ch - 12, width: 12, height: 22, fill: "transparent", "data-tip": tip }));
     }
   });
   const H = top + ch + 30;
@@ -591,29 +635,28 @@ FIG.votes = W => {
   const P = D.procedure;
   if (!P) return null;
   const narrow = W < 640;
-  const bar = (v, need, of) => {
-    const w = 100;
-    return sv("svg", { width: "100%", height: 12, viewBox: `0 0 ${w} 12`, preserveAspectRatio: "none", style: "display:block;margin-top:6px" },
-      sv("rect", { x: 0, y: 3, width: w, height: 6, rx: 1.5, fill: "#eef0f4" }),
-      sv("rect", { x: 0, y: 3, width: (v / of) * w, height: 6, rx: 1.5, fill: BLUE }),
-      sv("rect", { x: (need / of) * w - 0.4, y: 0, width: 0.8, height: 12, fill: "#0b0f19" }));
-  };
-  const cell = (v, need, of) => v == null || !of ? h("div", { class: "muted small" }, "not recorded")
-    : narrow ? h("div", {}, h("div", { class: "num", style: "font-size:13px" }, h("b", {}, fmt(v)), `/${fmt(of)}`), h("div", { class: "muted small num" }, `needed ${fmt(need)}`), bar(v, need, of))
-    : h("div", {}, h("div", { class: "num", style: "font-size:13.5px" }, h("b", {}, fmt(v)), ` of ${fmt(of)}`, h("span", { class: "muted" }, ` · needed ${fmt(need)}`)), bar(v, need, of));
-  const head = narrow ? ["", "Duma", "Council", "Regions"] : ["", "State Duma, final vote", "Federation Council", "Regional legislatures"];
-  const grid = h("div", { style: `display:grid;grid-template-columns:${narrow ? "repeat(3,minmax(0,1fr))" : "minmax(150px,1.1fr) repeat(3,minmax(0,1fr))"};gap:${narrow ? "6px 14px" : "14px 22px"};align-items:end` });
-  if (!narrow) head.forEach(t => grid.append(h("div", { class: "muted small", style: "font-weight:600" }, t)));
+  const bar = (v, need, of, col) => sv("svg", { width: "100%", height: 14, viewBox: "0 0 100 14", preserveAspectRatio: "none", style: "display:block;margin-top:7px" },
+    sv("rect", { x: 0, y: 4, width: 100, height: 6, fill: PRESS }),
+    sv("rect", { x: 0, y: 4, width: (v / of) * 100, height: 6, fill: col }),
+    sv("rect", { x: (need / of) * 100 - 0.3, y: 0, width: 0.6, height: 14, fill: INK }));
+  const cell = (v, need, of, col, what) => v == null || !of ? h("div", { class: "muted small" }, "not recorded")
+    : h("div", { "data-tip": `<b>${fmt(v)} of ${fmt(of)} ${what}</b><div class="more">${fmt(need)} were needed, so ${fmt(v - need)} to spare</div>` },
+      h("div", { class: "num", style: "font-size:13.5px" }, h("b", {}, fmt(v)), narrow ? `/${fmt(of)}` : ` of ${fmt(of)}`, narrow ? null : h("span", { class: "muted" }, ` · needed ${fmt(need)}`)),
+      narrow ? h("div", { class: "muted small num" }, `needed ${fmt(need)}`) : null, bar(v, need, of, col));
+  const head = narrow ? ["Duma", "Council", "Regions"] : ["State Duma, final vote", "Federation Council", "Regional legislatures"];
+  const said = ["deputies voted for", "members voted for", "regional legislatures approved"];
+  const grid = h("div", { class: "vote-grid" });
+  if (!narrow) grid.append(h("div"), ...head.map(t => h("div", { class: "vh" }, t)));
   for (const p of P) {
-    const l = L.find(x => x.id === p.id);
-    grid.append(h("div", { style: narrow ? "grid-column:1/-1;margin-top:12px;font-size:13.5px;font-weight:600" : "font-size:13.5px;font-weight:600;align-self:center" }, l ? l.label : p.id));
+    const l = L.find(x => x.id === p.id), col = l ? l.color : INK;
+    grid.append(h("div", { class: "vl" }, h("i", { class: "sw", style: `background:${col}` }), l ? l.label : p.id));
     ["duma", "fc", "regions"].forEach((k, i) => {
-      const x = p[k] || {}, c = cell(x.for, x.need, x.of);
-      grid.append(narrow ? h("div", {}, h("div", { class: "muted small" }, head[i + 1]), c) : c);
+      const x = p[k] || {}, c = cell(x.for, x.need, x.of, col, said[i]);
+      grid.append(narrow ? h("div", {}, h("div", { class: "muted small" }, head[i]), c) : c);
     });
   }
   const people = P.find(p => p.people);
-  const out = [grid, h("p", { class: "figcap" }, "Thresholds: two thirds of the 450 deputies, three quarters of the Federation Council's members, two thirds of the regional legislatures (article 108 part 2 and article 136). The black tick marks the threshold.")];
+  const out = [grid, h("p", { class: "figcap" }, "Thresholds: two thirds of the 450 deputies, three quarters of the Federation Council's members, two thirds of the regional legislatures (article 108 part 2 and article 136). The tick marks the threshold.")];
   if (people) {
     const v = people.people;
     out.push(h("p", { class: "figcap" }, `The 2020 law also required an all-Russian vote, held on ${fmtDay(v.official_date)}: ${v.yes_percent}% yes and ${v.no_percent}% no, with turnout of ${v.turnout_percent}%, according to the Central Election Commission.`));
@@ -622,7 +665,7 @@ FIG.votes = W => {
 };
 
 FIG.untouched = W => {
-  const narrow = W < 560, lw = narrow ? 0 : 250, sq = 14, g = 3, rw = narrow ? W : W - lw - 90;
+  const narrow = W < 560, lw = narrow ? 0 : 284, sq = 14, g = 3, rw = narrow ? W : W - lw - 76;
   const per = Math.max(4, Math.floor((rw + g) / (sq + g)));
   const kids = [];
   let y = 0;
@@ -632,30 +675,33 @@ FIG.untouched = W => {
     const sub = b.ch ? CH_EN[b.ch] : "";
     const rows = Math.ceil(b.units.length / per);
     if (narrow) {
-      kids.push(sv("text", { x: 0, y: y + 12, "font-size": 12.5, fill: "#0b0f19", "font-weight": 600 }, label + " "));
-      kids.push(sv("text", { x: W, y: y + 12, "font-size": 12, fill: "#5b6270", "text-anchor": "end" }, `${edited} of ${b.units.length} edited`));
+      kids.push(sv("text", { x: 0, y: y + 12, "font-size": 12.5, fill: INK, "font-weight": 600 }, label + " "));
+      kids.push(sv("text", { x: W, y: y + 12, "font-size": 12, fill: MUTED, "text-anchor": "end" }, `${edited} of ${b.units.length} edited`));
       y += 20;
     } else {
-      kids.push(sv("text", { x: 0, y: y + 11, "font-size": 13, fill: "#0b0f19", "font-weight": 600 }, label));
-      kids.push(sv("text", { x: 0, y: y + 27, "font-size": 11.5, fill: "#8a909c" }, sub.length > 38 ? sub.slice(0, 36) + "…" : sub));
+      kids.push(sv("text", { x: 0, y: y + 11, "font-size": 13, fill: INK, "font-weight": 600 }, label));
+      kids.push(sv("text", { x: 0, y: y + 27, "font-size": 11.5, fill: FAINT }, sub));
     }
     const x0 = narrow ? 0 : lw;
     b.units.forEach((u, i) => {
       const x = x0 + (i % per) * (sq + g), yy = y + Math.floor(i / per) * (sq + g);
-      kids.push(sv("rect", { x, y: yy, width: sq, height: sq, rx: 3, fill: u.edits.length ? (u.edits.some(e => !L[e.law].a65) ? BLUE : C65) : "#e9ecf1" }, sv("title", {}, `${unitTitle(u.id)}: ${u.edits.length ? u.edits.length + " edit" + (u.edits.length > 1 ? "s" : "") : "never changed"}`)));
+      const am = u.edits.filter(e => !L[e.law].a65), lastE = am.length ? am.reduce((a, e) => (e.day >= a.day ? e : a)) : null;
+      const by = [...new Set(u.edits.map(e => L[e.law].label))];
+      kids.push(sv("rect", { x, y: yy, width: sq, height: sq, rx: 2, fill: lastE ? L[lastE.law].color : u.edits.length ? C65 : PRESS, style: "cursor:pointer", onclick: () => explore.open(u.id, TODAY),
+        "data-tip": `<b>${esc(unitTitle(u.id))}</b><div class="more">${by.length ? "Changed by the " + esc(by.join(", the ")) : "Never changed"}</div><div class="hint">Click to read it</div>` }));
     });
-    if (!narrow) kids.push(sv("text", { x: W, y: y + 11, "font-size": 12, fill: edited ? "#5b6270" : "#0b0f19", "text-anchor": "end" }, `${edited} of ${b.units.length}`));
+    if (!narrow) kids.push(sv("text", { x: W, y: y + 11, "font-size": 12, fill: edited ? MUTED : INK, "text-anchor": "end" }, `${edited} of ${b.units.length}`));
     y += Math.max(narrow ? 0 : 34, rows * (sq + g)) + (narrow ? 14 : 12);
   }
   return [sv("svg", { width: W, height: y, viewBox: `0 0 ${W} ${y}` }, kids),
-    h("p", { class: "figcap" }, "One square per unit: the preamble, each chapter heading, each article and each point of Section Two. Blue: changed by an amendment law. Gray-blue: changed only in article 65's list. Pale: never changed.")];
+    h("p", { class: "figcap" }, "One square per unit: the preamble, each chapter heading, each article and each point of Section Two. A coloured square was changed by an amendment law and takes the colour of the last one. Gray: changed only in article 65's list. Dim: never changed.")];
 };
 
 FIG.attempts = W => {
   const A = D.attempts;
   if (!A) return null;
   const WHO = [["president", "The President"], ["deputies", "Groups of deputies"], ["regional_legislature", "Regional legislatures"], ["federation_council", "The Federation Council or its members", "federation_council_members"]];
-  const FATE = [["passed", "became law", BLUE], ["rejected", "rejected by the Duma", "#8f99aa"], ["rejected_by_federation_council", "passed the Duma, stopped in the Federation Council", "#aab2c0"], ["returned", "returned unheard", "#c6ccd6"], ["withdrawn", "withdrawn by the sponsor", "#dadfe6"], ["withdrawn_from_consideration", "taken off the agenda", "#e6e9ee"], ["no_decision", "no recorded decision", "#f0f2f5"], ["unknown", "fate not found", "#f0f2f5"]];
+  const FATE = [["passed", "became law", INK], ["rejected", "rejected by the Duma", "var(--g1)"], ["rejected_by_federation_council", "passed the Duma, stopped in the Federation Council", "var(--g2)"], ["returned", "returned unheard", "var(--g3)"], ["withdrawn", "withdrawn by the sponsor", "var(--g4)"], ["withdrawn_from_consideration", "taken off the agenda", PRESS], ["no_decision", "no recorded decision", "none"], ["unknown", "fate not found", "none"]];
   const known = new Set(WHO.flatMap(w => w.slice(2).concat(w[0])));
   const rows = WHO.map(([k, name, ...more]) => {
     const c = {};
@@ -668,22 +714,22 @@ FIG.attempts = W => {
   const rh = narrow ? 50 : 36, kids = [];
   rows.forEach((r, i) => {
     const y = i * rh + (narrow ? 16 : 0);
-    kids.push(sv("text", { x: 0, y: narrow ? y - 4 : y + 17, "font-size": 13, fill: "#0b0f19" }, r.name));
+    kids.push(sv("text", { x: 0, y: narrow ? y - 4 : y + 17, "font-size": 13, fill: INK }, r.name));
     let x = lw;
     for (const [f, label, col] of FATE) {
       const n = r.c[f] || 0;
       if (!n) continue;
       const w = n * unit;
-      kids.push(sv("rect", { x: x + 0.5, y: y + 2, width: Math.max(1, w - 1), height: 22, rx: 3, fill: col, stroke: col === "#f0f2f5" ? "#d3d8e1" : "none" }, sv("title", {}, `${n} ${label}`)));
-      if (w > 26) kids.push(sv("text", { x: x + w / 2, y: y + 17, "font-size": 12, "text-anchor": "middle", fill: f === "passed" ? "#fff" : "#2b3140" }, n));
+      kids.push(sv("rect", { x: x + 1, y: y + 2, width: Math.max(1, w - 2), height: 22, rx: 2, fill: col === "none" ? "transparent" : col, stroke: col === "none" ? LINE2 : "none", "data-tip": `<b>${n} ${label}</b><div class="more">Introduced by: ${esc(r.name.toLowerCase())}</div>` }));
+      if (w > 26) kids.push(sv("text", { x: x + w / 2, y: y + 17, "font-size": 12, "text-anchor": "middle", fill: f === "passed" ? BG : INK, "pointer-events": "none" }, n));
       x += w;
     }
-    kids.push(sv("text", { x: x + 8, y: y + 17, "font-size": 12, fill: "#5b6270" }, r.c.passed ? `${r.c.passed} of ${r.n} became law` : `${r.n}, none became law`));
+    kids.push(sv("text", { x: x + 8, y: y + 17, "font-size": 12, fill: MUTED }, r.c.passed ? `${r.c.passed} of ${r.n} became law` : `${r.n}, none became law`));
   });
   const H = rows.length * rh + (narrow ? 16 : 0);
   const used = FATE.filter(([f]) => rows.some(r => r.c[f]));
   return [sv("svg", { width: W, height: H, viewBox: `0 0 ${W} ${H}` }, kids),
-    h("div", { class: "keyrow", style: "margin-top:10px" }, used.map(([, label, col]) => h("span", { class: "k" }, h("i", { class: "sw", style: `background:${col};${col === "#f0f2f5" ? "box-shadow:inset 0 0 0 1px #d3d8e1" : ""}` }), label))),
+    h("div", { class: "keyrow plain" }, used.map(([, label, col]) => h("span", { class: "k" }, h("i", { class: "sw", style: col === "none" ? "box-shadow:inset 0 0 0 1px var(--line2)" : `background:${col}` }), label))),
     h("p", { class: "figcap" }, `All ${A.total} bills to amend the Constitution introduced in the State Duma since 1994, by who introduced them and what became of them.`)];
 };
 
@@ -742,18 +788,17 @@ const figs = [];
   const list = (D.findings || []).filter(f => !["limits", "sources"].includes(f.id));
   if (!list.length) { $("#findings").remove(); document.querySelector('.nav a[href="#findings"]').remove(); return; }
   $("#findings-list").replaceChildren(...list.map((f, i) => {
+    const main = h("div", { class: "f-main" });
     const sec = h("article", { class: "finding", id: "f-" + f.id },
-      h("div", { class: "f-num" }, String(i + 1).padStart(2, "0")),
-      h("h3", {}, f.title),
-      f.lede ? h("p", { class: "f-lede" }, f.lede) : null);
+      h("div", { class: "f-head" }, h("h3", {}, f.title), f.lede ? h("p", { class: "f-lede" }, f.lede) : null), main);
     if (FIG[f.figure]) {
-      const box = h("div", { class: "card f-fig" });
+      const box = h("div", { class: "f-fig" });
       box.dataset.fig = f.figure;
-      sec.append(box); figs.push(box);
+      main.append(box); figs.push(box);
     }
-    sec.append(h("div", { class: "f-body" }, asList(f.body).map(p => h("p", {}, p))));
+    main.append(h("div", { class: "f-body" }, asList(f.body).map(p => h("p", {}, p))));
     const lr = leanRef(f.lean);
-    if (lr) sec.append(lr);
+    if (lr) main.append(lr);
     return sec;
   }));
 })();
@@ -770,7 +815,7 @@ function renderFigs() {
 /* how it works */
 (() => {
   const S = D.lean.snippet;
-  const st = h("div", { class: "card step" }, h("div", { class: "sn" }, "1"), h("h3", {}, "The replay"),
+  const st = h("div", { class: "step" }, h("h3", {}, "The replay"),
     h("p", {}, `Start from the text of 1993 and apply all ${fmt(E.length)} edits in the order they came into force. Each edit names the exact words it removes and where. If those words are not there, Lean stops.`),
     h("p", {}, `The result must equal today's official text, character for character, in all ${U.length} units: the preamble, every chapter heading, article and transitional point.`),
     h("div", { class: "demo" }, h("p", { class: "small" }, h("span", { class: "ok" }, "Checked in your browser. "),
@@ -787,7 +832,7 @@ function renderFigs() {
   };
   inp.addEventListener("input", show); show();
   const a81 = byId["81"] ? new TextEncoder().encode(todayText(byId["81"])).length : 0;
-  const st2 = h("div", { class: "card step" }, h("div", { class: "sn" }, "2"), h("h3", {}, "Text as a number"),
+  const st2 = h("div", { class: "step" }, h("h3", {}, "Text as a number"),
     h("p", {}, "Lean checks text by arithmetic. Each Cyrillic letter is two bytes, each byte a number from 0 to 255, and the bytes read in base 256 make one whole number. Cutting text is division; joining is multiplication and addition."),
     a81 ? h("p", {}, `Article 81 as it stands today is one number about ${fmt(Math.round(a81 * Math.log10(256)))} digits long.`) : null,
     h("div", { class: "demo" }, inp, out));
@@ -800,7 +845,7 @@ function renderFigs() {
     }
   }
   const lawL = S ? L.find(l => l.id === S.law) : null;
-  const st3 = h("div", { class: "card step" }, h("div", { class: "sn" }, "3"), h("h3", {}, "The quotation check"),
+  const st3 = h("div", { class: "step" }, h("h3", {}, "The quotation check"),
     h("p", {}, "Every word an edit puts in must stand in the instrument that made it. Lean folds both to lower-case letters and digits, then looks the new words up in the instrument's own text, at a recorded place."),
     q && lawL ? h("div", { class: "demo" }, h("p", { class: "small muted", style: "margin-bottom:6px" }, `From the ${lawL.label}:`), q,
       S.unit === "96" ? h("p", { class: "small gloss", style: "margin-top:6px" }, "Part 1 of article 96 is to read: “1. The State Duma is elected for a term of five years.”") : null) : null);
@@ -860,7 +905,7 @@ const explore = (() => {
       const s = t.slice(p, p + r[i + 1]); p += r[i + 1];
       if (!r[i]) { out += esc(s); continue; }
       const e = E[r[i] - 1], l = L[e.law];
-      out += `<span class="w" style="--c:${l.color};--bg:${rgba(l.color, l.a65 ? 0.16 : 0.12)}" title="${esc(l.label + ", " + e.sec + ", in force " + fmtDay(e.day))}">${esc(s)}</span>`;
+      out += `<span class="w" style="--c:${l.color}" data-tip="${esc(`<b>${esc(l.label)}</b><div class="more">${esc(e.sec)}, in force ${fmtDay(e.day)}</div>`)}">${esc(s)}</span>`;
     }
     return out;
   }
@@ -1157,12 +1202,28 @@ function md(t) { return esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").
   const F = D.findings || [];
   const cards = ["limits", "sources"].map(id => F.find(f => f.id === id)).filter(Boolean);
   if (!cards.length) $("#limits").remove();
-  else $("#limits").replaceChildren(h("div", { class: "eyebrow" }, "Limits and sources"), h("h2", { class: "sec-title" }, "What this does not show, and where the text comes from"),
-    h("div", { class: "cols" }, cards.map(f => h("div", { class: "card" }, h("h3", {}, f.title), f.lede ? h("p", {}, f.lede) : null, asList(f.body).map(p => h("p", {}, p))))));
-  if (D.source) $("#src-link").href = D.source; else $("#src-link").remove();
-  $("#foot").replaceChildren(h("span", {}, "Zakonlean. The Constitution of the Russian Federation as officially published, with every change since 1993, checked in Lean."),
-    h("span", {}, `Data built ${fmtDay(D.built)}`, D.source ? [" · ", h("a", { href: D.source }, "Source")] : null));
+  else $("#limits").replaceChildren(h("h2", { class: "sec-title" }, "Limits and sources"),
+    h("div", { class: "cols" }, cards.map(f => h("div", {}, h("h3", {}, f.title), f.lede ? h("p", {}, f.lede) : null, asList(f.body).map(p => h("p", {}, p))))));
+  $("#foot").replaceChildren(h("span", {}, "Zakonlean. After ", h("a", { href: "https://leanvidhan.kuber.studio" }, "Leanvidhan"), ", which did this for India. Not an official text and not legal advice."),
+    h("span", {}, `Data built ${fmtDay(D.built)}`, D.source ? [" · ", h("a", { href: D.source }, "Source on GitHub")] : null));
 })();
+
+(() => {
+  const m = (D.source || "").match(/github\.com\/([^/]+\/[^/#?]+)/), star = $("#star");
+  if (!m) { star.remove(); return; }
+  star.href = D.source;
+  fetch("https://api.github.com/repos/" + m[1]).then(r => (r.ok ? r.json() : null)).then(j => {
+    if (j && j.stargazers_count != null) { const b = $("#stars"); b.textContent = fmt(j.stargazers_count); b.hidden = false; }
+  }).catch(() => {});
+})();
+$("#theme").addEventListener("click", () => {
+  const t = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+  document.documentElement.dataset.theme = t;
+  try { localStorage.setItem("theme", t); } catch (e) {}
+  PAL = PALV.map(css);
+  hero.redraw();
+});
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => hero.redraw());
 
 hero.layout();
 renderFigs();
