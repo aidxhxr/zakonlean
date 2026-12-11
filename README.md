@@ -33,7 +33,7 @@ The idea comes from [Leanvidhan](https://github.com/Kuberwastaken/leanvidhan), w
 
 ## Contents
 
-- [What the check turned up](#what-the-check-turned-up)
+- [Main Findings](#main-findings)
 - [How it works](#how-it-works)
 - [Write an amendment](#write-an-amendment)
 - [Build](#build)
@@ -41,7 +41,7 @@ The idea comes from [Leanvidhan](https://github.com/Kuberwastaken/leanvidhan), w
 - [Sources, licence and citation](#sources-licence-and-citation)
 - [Limits](#limits)
 
-## What the check turned up
+## Main Findings
 
 ### One law in 2020 added 4,113 words. Everything else since 1993 added 361.
 
