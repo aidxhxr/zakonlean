@@ -1,6 +1,6 @@
 <p align="center"><a href="https://zakon.aidxhxr.com"><img src="site/card.png" alt="Every word of Russia's Constitution drawn as lines of text and coloured by the law that wrote it: off-white for the text of 1993, red for the 2020 amendment, and a few words each in blue, green, gold and violet for the amendments of 2008 and 2014" width="100%"></a></p>
 
-<h1 align="center">Zakonlean <sub>(Законлин)</sub></h1>
+<h1 align="center">Zakonlean</h1>
 
 <p align="center"><b>Russia's Constitution, and every change ever made to it, as code a computer can check.</b><br>
 <i>Zakon</i> is Russian for law. Written in Lean 4, with a language for writing an amendment and seeing what it would change.</p>
