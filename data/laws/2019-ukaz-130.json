@@ -1,0 +1,47 @@
+{
+ "id": "2019-ukaz-130",
+ "kind": "renaming",
+ "title": "Указ Президента Российской Федерации от 27 марта 2019 г. № 130 «О включении нового наименования субъекта Российской Федерации в статью 65 Конституции Российской Федерации»",
+ "number": "130",
+ "signed": 20190327,
+ "published": 20190327,
+ "inforce": 20190404,
+ "notes": "П. 1: «Включить новое наименование субъекта Российской Федерации - Кемеровская область - Кузбасс в часть 1 статьи 65 Конституции Российской Федерации вместо наименования Кемеровская область.» First official publication on pravo.gov.ru on 27 Mar 2019, № 0001201903270019 (the portal is one of the official places of publication under Указ № 763, п. 2 as amended); then Собрание законодательства РФ, 2019, № 13, ст. 1390 (1 Apr 2019). The decree has no clause of its own on entry into force. We treat it as a normative act and apply the general rule for presidential acts, so the new name enters art. 65 on the eighth day after the first official publication (the day after seven full days have passed). If such a decree were treated as non-normative it would take effect on signing; that is the alternative date. Указ № 763 of 23 May 1996, п. 5: «Акты Президента Российской Федерации, имеющие нормативный характер, вступают в силу одновременно на всей территории Российской Федерации по истечении семи дней после дня их первого официального опубликования. Иные акты Президента Российской Федерации, в том числе акты, содержащие сведения, составляющие государственную тайну, или сведения конфиденциального характера, вступают в силу со дня их подписания.» Inforce 4 Apr 2019; alternative 27 Mar 2019. The kremlin.ru text matches OCR of the official scan.",
+ "sources": [
+  {
+   "url": "http://kremlin.ru/acts/bank/44118",
+   "file": "sources/laws/art65-2019-ukaz-130-kremlin.html",
+   "sha256": "57a946a37bb8c35713f29f6d1e028f7f28927feeffb29c10a946f327b00b7b1c",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001201903270019",
+   "file": "sources/laws/art65-2019-ukaz-130-pravo-0001201903270019.pdf",
+   "sha256": "dbc613af6562e280ea766b5c9fda4ebedb8237e460fdbbd1e634aa6861a6b201",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://kremlin.ru/acts/bank/9400",
+   "file": "sources/laws/art65-rule-ukaz-763-1996-kremlin.html",
+   "sha256": "e25fe8de56f5711f0ffef13aaaed04dfac3e9b857fdb7f6a38dd8299ce96f827",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202210060013",
+   "file": "sources/witnesses/official-2022.pdf",
+   "sha256": "f17dcd8054ebedbd4b688e47a3f0e88999d678e9087710f0135c80f55d464510",
+   "retrieved": 20261210
+  }
+ ],
+ "text": "УКАЗ\nПРЕЗИДЕНТА РОССИЙСКОЙ ФЕДЕРАЦИИ\nО включении нового наименования субъекта\nРоссийской Федерации в статью 65 Конституции\nРоссийской Федерации\nВ связи с изменением наименования Кемеровской области на Кемеровскую область - Кузбасс, руководствуясь частью 2 статьи 80 и частью 2 статьи 137 Конституции Российской Федерации, постановляю:\n1. Включить новое наименование субъекта Российской Федерации - Кемеровская область - Кузбасс в часть 1 статьи 65 Конституции Российской Федерации вместо наименования Кемеровская область.\n2. Администрации Президента Российской Федерации при переиздании текста Конституции Российской Федерации учесть новое наименование субъекта Российской Федерации в соответствии с пунктом 1 настоящего Указа.\nПрезидент Российской Федерации В.Путин\nМосква, Кремль\n27 марта 2019 года\n№ 130",
+ "edits": [
+  {
+   "sec": "п. 1",
+   "art": "65",
+   "op": "replace",
+   "part": "1",
+   "old": "Кемеровская область",
+   "new": "Кемеровская область - Кузбасс"
+  }
+ ]
+}

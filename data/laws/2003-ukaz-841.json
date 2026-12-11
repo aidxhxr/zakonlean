@@ -1,0 +1,47 @@
+{
+ "id": "2003-ukaz-841",
+ "kind": "renaming",
+ "title": "Указ Президента Российской Федерации от 25 июля 2003 г. № 841 «О включении нового наименования субъекта Российской Федерации в статью 65 Конституции Российской Федерации»",
+ "number": "841",
+ "signed": 20030725,
+ "published": 20030728,
+ "inforce": 20030805,
+ "notes": "П. 1: «Включить новое наименование субъекта Российской Федерации - Ханты-Мансийский автономный округ - Югра в часть 1 статьи 65 Конституции Российской Федерации вместо наименования Ханты-Мансийский автономный округ.» Published in Собрание законодательства РФ, 2003, № 30, ст. 3051 (issue dated 28 Jul 2003) and in Российская газета of 30 Jul 2003, № 151 (cited on legalacts.ru). The decree has no clause of its own on entry into force. We treat it as a normative act and apply the general rule for presidential acts, so the new name enters art. 65 on the eighth day after the first official publication (the day after seven full days have passed). If such a decree were treated as non-normative it would take effect on signing; that is the alternative date. Указ № 763 of 23 May 1996, п. 5: «Акты Президента Российской Федерации, имеющие нормативный характер, вступают в силу одновременно на всей территории Российской Федерации по истечении семи дней после дня их первого официального опубликования. Иные акты Президента Российской Федерации, в том числе акты, содержащие сведения, составляющие государственную тайну, или сведения конфиденциального характера, вступают в силу со дня их подписания.» Inforce 5 Aug 2003 counting from the Собрание issue date; 7 Aug 2003 if counted from Российская газета; 25 Jul 2003 if from signing. constitution.ru snapshots show the old name on 17 Apr 2003 and the new one on 2 Oct 2003.",
+ "sources": [
+  {
+   "url": "http://kremlin.ru/acts/bank/19766",
+   "file": "sources/laws/art65-2003-ukaz-841-kremlin.html",
+   "sha256": "084b359364e24d2b19d20279aacf8a18ee33842e761655fb71ab13a2fd7fdea8",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://legalacts.ru/doc/ukaz-prezidenta-rf-ot-25072003-n-841/",
+   "file": "sources/laws/art65-2003-ukaz-841-legalacts.html",
+   "sha256": "9846e5027a3d1ac10e87c67a18be88114a54330d22d1780149a7c1f1d95ba209",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://kremlin.ru/acts/bank/9400",
+   "file": "sources/laws/art65-rule-ukaz-763-1996-kremlin.html",
+   "sha256": "e25fe8de56f5711f0ffef13aaaed04dfac3e9b857fdb7f6a38dd8299ce96f827",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://publication.pravo.gov.ru/file/pdf?eoNumber=0001202210060013",
+   "file": "sources/witnesses/official-2022.pdf",
+   "sha256": "f17dcd8054ebedbd4b688e47a3f0e88999d678e9087710f0135c80f55d464510",
+   "retrieved": 20261210
+  }
+ ],
+ "text": "УКАЗ\nПРЕЗИДЕНТА РОССИЙСКОЙ ФЕДЕРАЦИИ\nО включении нового наименования субъекта Российской Федерации в статью 65 Конституции Российской Федерации\nВ связи с изменением наименования Ханты-Мансийского автономного округа на Ханты-Мансийский автономный округ - Югра, руководствуясь частью 2 статьи 80 и частью 2 статьи 137 Конституции Российской Федерации, постановляю:\n1. Включить новое наименование субъекта Российской Федерации - Ханты-Мансийский автономный округ - Югра в часть 1 статьи 65 Конституции Российской Федерации вместо наименования Ханты-Мансийский автономный округ.\n2. Администрации Президента Российской Федерации при переиздании текста Конституции Российской Федерации учесть новое наименование субъекта Российской Федерации в соответствии с пунктом 1 настоящего Указа.\nПрезидент Российской Федерации В.Путин\nМосква, Кремль\n25 июля 2003 года\n№ 841",
+ "edits": [
+  {
+   "sec": "п. 1",
+   "art": "65",
+   "op": "replace",
+   "part": "1",
+   "old": "Ханты-Мансийский автономный округ",
+   "new": "Ханты-Мансийский автономный округ - Югра"
+  }
+ ]
+}
