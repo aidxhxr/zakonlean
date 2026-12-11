@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: "Zakonlean: the Constitution of the Russian Federation and every change to its text, checked in Lean 4"
+type: software
+authors:
+  - name: aidxhxr
+repository-code: https://github.com/aidxhxr/zakonlean
+url: https://zakon.aidxhxr.com
+license: Apache-2.0
+date-released: 2026-12-10
+keywords:
+  - constitution
+  - Russia
+  - Lean 4
+  - formal verification
+  - computational law
