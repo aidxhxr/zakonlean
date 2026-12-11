@@ -24,7 +24,7 @@ MANIFEST = SRC / "manifest.json"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 WB = "http://web.archive.org/web/{}id_/{}"
 WS_API = "https://ru.wikisource.org/w/api.php"
-WS_UA = "leanzakon-collation/0.1 (text collation script; python-urllib)"
+WS_UA = "zakonlean-collation/0.1 (text collation script; python-urllib)"
 WS_TITLE = "Конституция Российской Федерации"
 
 _manifest = None

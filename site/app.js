@@ -1160,7 +1160,7 @@ function md(t) { return esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").
   else $("#limits").replaceChildren(h("div", { class: "eyebrow" }, "Limits and sources"), h("h2", { class: "sec-title" }, "What this does not show, and where the text comes from"),
     h("div", { class: "cols" }, cards.map(f => h("div", { class: "card" }, h("h3", {}, f.title), f.lede ? h("p", {}, f.lede) : null, asList(f.body).map(p => h("p", {}, p))))));
   if (D.source) $("#src-link").href = D.source; else $("#src-link").remove();
-  $("#foot").replaceChildren(h("span", {}, "Leanzakon. The Constitution of the Russian Federation as officially published, with every change since 1993, checked in Lean."),
+  $("#foot").replaceChildren(h("span", {}, "Zakonlean. The Constitution of the Russian Federation as officially published, with every change since 1993, checked in Lean."),
     h("span", {}, `Data built ${fmtDay(D.built)}`, D.source ? [" · ", h("a", { href: D.source }, "Source")] : null));
 })();
 
