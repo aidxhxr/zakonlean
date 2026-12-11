@@ -2,3 +2,4 @@ import Zakon.Kernel.Text
 import Zakon.Kernel.Syntax
 import Zakon.Kernel.History
 import Zakon.Kernel.Cite
+import Zakon.Lang.Bill
