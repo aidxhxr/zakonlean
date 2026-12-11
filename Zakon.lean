@@ -4,3 +4,4 @@ import Zakon.Kernel.History
 import Zakon.Kernel.Cite
 import Zakon.Lang.Bill
 import Zakon.Lang.Test
+import Zakon.Replay
