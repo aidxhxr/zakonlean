@@ -1,0 +1,6 @@
+{
+  "name": "zakonlean",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "site/dist" },
+  "routes": [{ "pattern": "zakon.aidxhxr.com", "custom_domain": true }]
+}
