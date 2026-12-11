@@ -1,0 +1,2594 @@
+{
+ "folding": "substantive = differences in the string of letters and digits after lowercasing, ё→е and mapping Latin look-alike letters inside Cyrillic words; punctuation = everything else (punctuation, spacing, paragraph breaks, letter case, look-alike letters) after normalizing quotes to «», spaced dashes to ' — ' and NBSP to space",
+ "today": {
+  "witnesses": [
+   {
+    "name": "official-2022",
+    "role": "tie-break and confirmation only (OCR)",
+    "edition": "Official publication of the full text, Официальный интернет-портал правовой информации (www.pravo.gov.ru), 6 October 2022, No 0001202210060013 (scanned PDF, read with macOS Vision OCR; also served by kremlin.ru as its 'оптическая копия')",
+    "sha256": "fd4db93ec0c348243fab27c12289e5834f3c2ad5e79dbfa5b94636bbc8703db8",
+    "files": 2
+   },
+   {
+    "name": "kremlin",
+    "role": "votes",
+    "edition": "kremlin.ru/acts/constitution/item (Президент России), as served on 10 December 2026",
+    "sha256": "51c9e9221e94327022b6cf4849f6abd93bf3fe7ec7a2dd8034ad932e843dfefa",
+    "files": 1
+   },
+   {
+    "name": "consultant",
+    "role": "votes",
+    "edition": "КонсультантПлюс, cons_doc_LAW_28399, current edition as served on 10 December 2026",
+    "sha256": "f080a73a52c40c07490446356911005be68e573a742485ff2c366a54c8552356",
+    "files": 154
+   },
+   {
+    "name": "garant",
+    "role": "votes",
+    "edition": "ГАРАНТ, base.garant.ru/10103000, current edition ('актуальная редакция' = pravo.gov.ru publication of 6 October 2022) as served on 10 December 2026",
+    "sha256": "a1432420bddf44dd21c116427f3e0eb7df1bdc1c05748a63b579f0d2ebe6c4a5",
+    "files": 163
+   },
+   {
+    "name": "wikisource-2024",
+    "role": "votes",
+    "edition": "ru.wikisource.org 'Конституция Российской Федерации', revision 5202989 of 25 December 2024 (latest revision on 10 December 2026)",
+    "sha256": "908cd849e823a3958de389677fc97b74916f697d10df1932c3bd5c20a4a29b99",
+    "files": 1
+   }
+  ],
+  "units": 162,
+  "structure": [],
+  "substantive": [],
+  "official_ocr_only": {
+   "count": 104,
+   "list": [
+    {
+     "unit": "preamble",
+     "context": ", исходя из общепризнанных принципов равноправия [...] самоопределения народов, чтя память предков",
+     "official_ocr": "",
+     "others": " и"
+    },
+    {
+     "unit": "chapter 7",
+     "context": " [...] ",
+     "official_ocr": "СУДЕБНАЯ ВЛАСТЬ И ПРОКУРАТУРА3",
+     "others": "Судебная власть и прокуратура"
+    },
+    {
+     "unit": "article 4",
+     "context": "3. Российская Федерация обеспечивает целостность [...] неприкосновенность своей территории.",
+     "official_ocr": "",
+     "others": " и"
+    },
+    {
+     "unit": "article 6",
+     "context": "1. Гражданство Российской Федерации приобретается [...] прекращается в соответствии с федеральным законом",
+     "official_ocr": "",
+     "others": " и"
+    },
+    {
+     "unit": "article 6",
+     "context": "Каждый гражданин Российской Федерации обладает на [...] территории всеми правами и свободами и",
+     "official_ocr": " се",
+     "others": " ее"
+    },
+    {
+     "unit": "article 7",
+     "context": "обеспечивающих достойную жизнь и свободное развитие [...] .\n2. В Российской",
+     "official_ocr": " человска",
+     "others": " человека"
+    },
+    {
+     "unit": "article 11",
+     "context": "2. Государственную власть в [...] Российской Федерации осуществляют образуемые ими органы",
+     "official_ocr": " субьектах",
+     "others": " субъектах"
+    },
+    {
+     "unit": "article 27",
+     "context": "Российской Федерации. Гражданин Российской Федерации [...] право беспрепятственно возвращаться в Российскую Федерацию",
+     "official_ocr": " имест",
+     "others": " имеет"
+    },
+    {
+     "unit": "article 40",
+     "context": "предоставляется бесплатно или за доступную плату [...] государственных, муниципальных и других жилищных",
+     "official_ocr": "",
+     "others": " из"
+    },
+    {
+     "unit": "article 48",
+     "context": "гарантируется право на получение квалифицированной юридической [...] В случаях, предусмотренных законом,",
+     "official_ocr": "",
+     "others": " помощи."
+    },
+    {
+     "unit": "article 48",
+     "context": "задержания, заключения под стражу или [...] обвинения.",
+     "official_ocr": " предьявления",
+     "others": " предъявления"
+    },
+    {
+     "unit": "article 65",
+     "context": "Брянская область, Владимирская область, [...] область, Вологодская область, Воронежская",
+     "official_ocr": " Запорожкая оболас. Вологолкы",
+     "others": " Волгоградская"
+    },
+    {
+     "unit": "article 65",
+     "context": ", Владимирская область, Волгоградская область [...] область, Воронежская область, Запорожская",
+     "official_ocr": ". Воропежекая",
+     "others": ", Вологодская"
+    },
+    {
+     "unit": "article 65",
+     "context": ", Волгоградская область, Вологодская область [...] , Ивановская область, Иркутская область",
+     "official_ocr": ":\n",
+     "others": ", Воронежская область, Запорожская область"
+    },
+    {
+     "unit": "article 65",
+     "context": ", Ивановская область, Иркутская область [...] Калининградская область, Калужская область,",
+     "official_ocr": " 3",
+     "others": ","
+    },
+    {
+     "unit": "article 67",
+     "context": "и нормами международного права. [...] . Российская Федерация обеспечивает защиту своего",
+     "official_ocr": "",
+     "others": "2.1"
+    },
+    {
+     "unit": "article 67",
+     "context": "Российская Федерация обеспечивает защиту своего суверенитета [...] целостности. Действия (за исключением",
+     "official_ocr": "\nтерриториальной",
+     "others": " и территориальной"
+    },
+    {
+     "unit": "article 67.1",
+     "context": "в Бога, а также преемственность [...] развитии Российского государства, признает исторически",
+     "official_ocr": "",
+     "others": " в"
+    },
+    {
+     "unit": "article 71",
+     "context": "основ федеральной политики и федеральные программы [...] области государственного, экономического, экологического",
+     "official_ocr": "",
+     "others": " в"
+    },
+    {
+     "unit": "article 71",
+     "context": "федеральные программы в области государственного, [...] , экологического, научно-технологического",
+     "official_ocr": " эконмического",
+     "others": " экономического"
+    },
+    {
+     "unit": "article 71",
+     "context": ", включая федеральные банки; [...] ) федеральный бюджет; федеральные налоги",
+     "official_ocr": "3",
+     "others": "з"
+    },
+    {
+     "unit": "article 71",
+     "context": "боеприпасов, военной техники и другого [...] имущества; производство ядовитых веществ,",
+     "official_ocr": " воснного",
+     "others": " военного"
+    },
+    {
+     "unit": "article 71",
+     "context": "континентального шельфа Российской Федерации; [...] ) судоустройство; прокуратура; уголовное",
+     "official_ocr": "0",
+     "others": "о"
+    },
+    {
+     "unit": "article 72",
+     "context": "памятников истории и культуры; [...] ) общие вопросы воспитания, образования",
+     "official_ocr": "с",
+     "others": "е"
+    },
+    {
+     "unit": "article 72",
+     "context": "включая социальное обеспечение;\nж [...] ) защита семьи, материнства,",
+     "official_ocr": "'",
+     "others": ".1"
+    },
+    {
+     "unit": "article 72",
+     "context": "обязанности заботиться о родителях; [...] ) осуществление мер по борьбе с",
+     "official_ocr": "3",
+     "others": "з"
+    },
+    {
+     "unit": "article 72",
+     "context": "семейное, жилищное, земельное, [...] , лесное законодательство, законодательство о",
+     "official_ocr": " воднос",
+     "others": " водное"
+    },
+    {
+     "unit": "article 72",
+     "context": "власти и местного самоуправления; [...] ) координация международных и внешнеэкономических связей",
+     "official_ocr": "0",
+     "others": "о"
+    },
+    {
+     "unit": "article 75",
+     "context": "бюджет, и общие принципы налогообложения [...] сборов в Российской Федерации устанавливаются федеральным",
+     "official_ocr": "",
+     "others": " и"
+    },
+    {
+     "unit": "article 76",
+     "context": "субъекта Российской Федерации, изданным в [...] с частью четвертой настоящей статьи,",
+     "official_ocr": " соответствий",
+     "others": " соответствии"
+    },
+    {
+     "unit": "article 81",
+     "context": "Федерации более двух сроков. [...] . Положение части 3 статьи 81",
+     "official_ocr": "",
+     "others": "3.1"
+    },
+    {
+     "unit": "article 81",
+     "context": "3.1. Положение части [...] статьи 81 Конституции Российской Федерации,",
+     "official_ocr": " з",
+     "others": " 3"
+    },
+    {
+     "unit": "article 83",
+     "context": "Правительства Российской Федерации;\nб [...] ) утверждает по предложению Председателя Правительства",
+     "official_ocr": "'",
+     "others": ".1"
+    },
+    {
+     "unit": "article 83",
+     "context": "Российской Федерации не представляет Президенту Российской [...] Федерации предложения о структуре федеральных органов",
+     "official_ocr": "\nпредеравляет",
+     "others": ""
+    },
+    {
+     "unit": "article 83",
+     "context": "Правительства Российской Федерации;\nв [...] ) принимает отставку Председателя Правительства Российской",
+     "official_ocr": "'",
+     "others": ".1"
+    },
+    {
+     "unit": "article 83",
+     "context": "Федерации;\nд) назначает [...] должность заместителей Председателя Правительства Российской Федерации",
+     "official_ocr": "",
+     "others": " на"
+    },
+    {
+     "unit": "article 83",
+     "context": ", указанных в пункте «д [...] » настоящей статьи), и",
+     "official_ocr": "'",
+     "others": ".1"
+    },
+    {
+     "unit": "article 83",
+     "context": "их от должности;\nд [...] ) назначает на должность после консультаций",
+     "official_ocr": "",
+     "others": ".1"
+    },
+    {
+     "unit": "article 83",
+     "context": "судей других федеральных судов; [...] ) назначает на должность после консультаций",
+     "official_ocr": "e'",
+     "others": "е.1"
+    },
+    {
+     "unit": "article 83",
+     "context": "установлен федеральным законом;\nе [...] ) назначает и освобождает представителей Российской",
+     "official_ocr": "",
+     "others": ".2"
+    },
+    {
+     "unit": "article 83",
+     "context": "в Совете Федерации;\nе [...] ) вносит в Совет Федерации представление",
+     "official_ocr": "",
+     "others": ".3"
+    },
+    {
+     "unit": "article 83",
+     "context": "судьей своих полномочий;\nе [...] ) представляет Совету Федерации кандидатуры для",
+     "official_ocr": "",
+     "others": ".4"
+    },
+    {
+     "unit": "article 83",
+     "context": "аудиторов Счетной палаты;\nе [...] ) формирует Государственный Совет Российской Федерации",
+     "official_ocr": "",
+     "others": ".5"
+    },
+    {
+     "unit": "article 83",
+     "context": "суверенитета Российской Федерации, ее независимости [...] государственной целостности, предотвращения внутренних и",
+     "official_ocr": "",
+     "others": " и"
+    },
+    {
+     "unit": "article 83",
+     "context": "и государственной целостности, предотвращения внутренних [...] внешних угроз; возглавляет Совет Безопасности",
+     "official_ocr": "",
+     "others": " и"
+    },
+    {
+     "unit": "article 83",
+     "context": "Федерации определяется федеральным законом; [...] ) утверждает военную доктрину Российской Федерации",
+     "official_ocr": "3",
+     "others": "з"
+    },
+    {
+     "unit": "article 83",
+     "context": "полномочий;\nк) назначает [...] освобождает полномочных представителей Президента Российской Федерации",
+     "official_ocr": "",
+     "others": " и"
+    },
+    {
+     "unit": "article 84",
+     "context": "Федерации и федеральным законом; [...] ) распускает Государственную Думу в случаях",
+     "official_ocr": "6",
+     "others": "б"
+    },
+    {
+     "unit": "article 84",
+     "context": "г) вносит законопроекты в [...] Думу;\nд) подписывает",
+     "official_ocr": " І осударственную",
+     "others": " Государственную"
+    },
+    {
+     "unit": "article 85",
+     "context": "или нарушения прав и свобод человека [...] гражданина до решения этого вопроса соответствующим",
+     "official_ocr": "",
+     "others": " и"
+    },
+    {
+     "unit": "article 86",
+     "context": "ведет переговоры и подписывает международные договоры [...] в) подписывает ратификационные грамоты",
+     "official_ocr": "\nсис переговор",
+     "others": " Российской Федерации;"
+    },
+    {
+     "unit": "article 89",
+     "context": ") решает вопросы гражданства Российской Федерации [...] предоставления политического убежища;\nб",
+     "official_ocr": "",
+     "others": " и"
+    },
+    {
+     "unit": "article 90",
+     "context": "не должны противоречить Конституции Российской Федерации [...] федеральным законам.",
+     "official_ocr": "",
+     "others": " и"
+    },
+    {
+     "unit": "article 92.1",
+     "context": "неспособности по состоянию здоровья осуществлять принадлежащие [...] полномочия, устанавливаются федеральным законом.",
+     "official_ocr": " сму",
+     "others": " ему"
+    },
+    {
+     "unit": "article 101",
+     "context": "Дума образуют Счетную палату, состав [...] порядок деятельности которой определяются федеральным законом",
+     "official_ocr": "",
+     "others": " и"
+    },
+    {
+     "unit": "article 102",
+     "context": "Верховного Суда Российской Федерации; [...] ) проведение консультаций по предложенным Президентом",
+     "official_ocr": "3",
+     "others": "з"
+    },
+    {
+     "unit": "article 102",
+     "context": "специализированных прокуратур, приравненных к прокурорам [...] Российской Федерации;\nи)",
+     "official_ocr": " субьектов",
+     "others": " субъектов"
+    },
+    {
+     "unit": "article 102",
+     "context": "федеральным конституционным законом случаях, свидетельствующих [...] невозможности осуществления судьей своих полномочий;",
+     "official_ocr": "",
+     "others": " о"
+    },
+    {
+     "unit": "article 102",
+     "context": "Федерации о состоянии законности и правопорядка [...] Российской Федерации;\n2.",
+     "official_ocr": "",
+     "others": " в"
+    },
+    {
+     "unit": "article 103",
+     "context": "Председателя Правительства Российской Федерации; [...] ) утверждение по представлению Председателя Правительства",
+     "official_ocr": "a'",
+     "others": "а.1"
+    },
+    {
+     "unit": "article 103",
+     "context": ", указанных в пункте «д [...] » статьи 83 Конституции Российской Федерации",
+     "official_ocr": "'",
+     "others": ".1"
+    },
+    {
+     "unit": "article 103",
+     "context": "банка Российской Федерации;\nг [...] ) заслушивание ежегодных отчетов Центрального банка",
+     "official_ocr": "",
+     "others": ".1"
+    },
+    {
+     "unit": "article 103",
+     "context": "ж) объявление амнистии; [...] ) выдвижение обвинения против Президента Российской",
+     "official_ocr": "3",
+     "others": "з"
+    },
+    {
+     "unit": "article 106",
+     "context": "эмиссии;\nг) ратификации [...] денонсации международных договоров Российской Федерации;",
+     "official_ocr": "",
+     "others": " и"
+    },
+    {
+     "unit": "article 106",
+     "context": "Федерации;\nд) статуса [...] защиты государственной границы Российской Федерации;",
+     "official_ocr": "",
+     "others": " и"
+    },
+    {
+     "unit": "article 107",
+     "context": "числа сенаторов Российской Федерации и депутатов [...] Государственной Думы, он подлежит подписанию",
+     "official_ocr": " м",
+     "others": ""
+    },
+    {
+     "unit": "article 107",
+     "context": "Федерации и депутатов Государственной Думы, [...] он подлежит подписанию Президентом Российской Федерации",
+     "official_ocr": " в",
+     "others": ""
+    },
+    {
+     "unit": "article 108",
+     "context": "Федерации подписывает его в трехдневный срок [...] момента вынесения Конституционным Судом Российской Федерации",
+     "official_ocr": "",
+     "others": " с"
+    },
+    {
+     "unit": "article 112",
+     "context": "назначения представляет Президенту Российской Федерации предложения [...] структуре федеральных органов исполнительной власти,",
+     "official_ocr": "",
+     "others": " о"
+    },
+    {
+     "unit": "article 112",
+     "context": "федеральных министров, указанных в пункте [...] статьи 83 Конституции Российской Федерации)",
+     "official_ocr": " иД",
+     "others": " «д.1»"
+    },
+    {
+     "unit": "article 112",
+     "context": "Федерации. Президент Российской Федерации не [...] отказать в назначении на должность заместителей",
+     "official_ocr": " вправс",
+     "others": " вправе"
+    },
+    {
+     "unit": "article 112",
+     "context": ", федеральных министров Президент Российской Федерации [...] назначить заместителей Председателя Правительства Российской Федерации",
+     "official_ocr": " вправо",
+     "others": " вправе"
+    },
+    {
+     "unit": "article 112",
+     "context": ", указанных в пункте «д [...] » статьи 83 Конституции Российской Федерации",
+     "official_ocr": "'",
+     "others": ".1"
+    },
+    {
+     "unit": "article 112",
+     "context": ", указанных в пункте «д [...] » статьи 83 Конституции Российской Федерации",
+     "official_ocr": "'",
+     "others": ".1"
+    },
+    {
+     "unit": "article 114",
+     "context": "охраны окружающей среды;\nв [...] ) обеспечивает государственную поддержку научно-",
+     "official_ocr": "'",
+     "others": ".1"
+    },
+    {
+     "unit": "article 114",
+     "context": "развитие ее научного потенциала; [...] ) обеспечивает функционирование системы социальной защиты",
+     "official_ocr": "в3",
+     "others": "в.2"
+    },
+    {
+     "unit": "article 114",
+     "context": ", борьбе с преступностью; [...] ) осуществляет меры по поддержке институтов",
+     "official_ocr": "с'",
+     "others": "е.1"
+    },
+    {
+     "unit": "article 114",
+     "context": "проведении государственной политики;\nе [...] ) осуществляет меры по поддержке добровольческой",
+     "official_ocr": "",
+     "others": ".2"
+    },
+    {
+     "unit": "article 114",
+     "context": "волонтерской) деятельности;\nе [...] ) содействует развитию предпринимательства и частной",
+     "official_ocr": "",
+     "others": ".3"
+    },
+    {
+     "unit": "article 114",
+     "context": ".3) содействует развитию предпринимательства [...] частной инициативы;\nе.",
+     "official_ocr": "",
+     "others": " и"
+    },
+    {
+     "unit": "article 114",
+     "context": "предпринимательства и частной инициативы; [...] ) обеспечивает реализацию принципов социального партнерства",
+     "official_ocr": "e",
+     "others": "е.4"
+    },
+    {
+     "unit": "article 114",
+     "context": "с ними отношений;\nе [...] ) осуществляет меры, направленные на",
+     "official_ocr": "",
+     "others": ".5"
+    },
+    {
+     "unit": "article 114",
+     "context": "ответственного отношения к животным; [...] 6) создает условия для развития",
+     "official_ocr": "",
+     "others": "е."
+    },
+    {
+     "unit": "article 114",
+     "context": "е.6) создает условия [...] развития системы экологического образования граждан,",
+     "official_ocr": "",
+     "others": " для"
+    },
+    {
+     "unit": "article 114",
+     "context": ", воспитания экологической культуры; [...] , возложенные на него Конституцией Российской",
+     "official_ocr": "иные полномоЧия",
+     "others": "ж) осуществляет иные полномочия"
+    },
+    {
+     "unit": "article 114",
+     "context": ") осуществляет иные полномочия, возложенные [...] Конституцией Российской Федерации, федеральными законами",
+     "official_ocr": "",
+     "others": " на него"
+    },
+    {
+     "unit": "article 117",
+     "context": "в доверии Правительству Российской Федерации, [...] Федерации в течение семи дней вправе",
+     "official_ocr": " президент Россиискои",
+     "others": " Президент Российской"
+    },
+    {
+     "unit": "article 117",
+     "context": "новых выборов.\n4. [...] Председатель Правительства Российской Федерации, Заместитель",
+     "official_ocr": " .",
+     "others": "1."
+    },
+    {
+     "unit": "article 118",
+     "context": "гражданского, арбитражного, административного и [...] уголовного судопроизводства.\n3.",
+     "official_ocr": " в",
+     "others": ""
+    },
+    {
+     "unit": "article 125",
+     "context": "основ конституционного строя, основных прав [...] свобод человека и гражданина, обеспечения",
+     "official_ocr": "",
+     "others": " и"
+    },
+    {
+     "unit": "article 125",
+     "context": "прямого действия Конституции Российской Федерации на [...] территории Российской Федерации. Конституционный Суд",
+     "official_ocr": " всейр",
+     "others": " всей"
+    },
+    {
+     "unit": "article 125",
+     "context": "внутригосударственные средства судебной защиты; [...] ) по запросам судов — конституционность",
+     "official_ocr": "6",
+     "others": "б"
+    },
+    {
+     "unit": "article 125",
+     "context": "толкование Конституции Российской Федерации. [...] . Конституционный Суд Российской Федерации:",
+     "official_ocr": "",
+     "others": "5.1"
+    },
+    {
+     "unit": "article 125",
+     "context": "проектов законов Российской Федерации о поправке [...] Российской Федерации, проектов федеральных конституционных",
+     "official_ocr": "\nКонституции",
+     "others": " к Конституции"
+    },
+    {
+     "unit": "article 125",
+     "context": ".\n6. Акты или [...] их отдельные положения, признанные неконституционными",
+     "official_ocr": " в",
+     "others": ""
+    },
+    {
+     "unit": "article 128",
+     "context": "3. Полномочия, порядок образования [...] деятельности Конституционного Суда Российской Федерации,",
+     "official_ocr": "",
+     "others": " и"
+    },
+    {
+     "unit": "article 129",
+     "context": "специализированных прокуратур, приравненные к прокурорам [...] Российской Федерации, назначаются на должность",
+     "official_ocr": " субьектов",
+     "others": " субъектов"
+    },
+    {
+     "unit": "article 130",
+     "context": ", выборов, других форм прямого [...] , через выборные и другие органы",
+     "official_ocr": " волеизьявления",
+     "others": " волеизъявления"
+    },
+    {
+     "unit": "article 131",
+     "context": "установленными федеральным законом.\n1 [...] . Органы государственной власти могут участвовать",
+     "official_ocr": "'",
+     "others": ".1"
+    },
+    {
+     "unit": "article 132",
+     "context": "отдельными государственными полномочиями при условии передачи [...] необходимых для осуществления таких полномочий материальных",
+     "official_ocr": " вим",
+     "others": " им"
+    },
+    {
+     "unit": "article 137",
+     "context": "округа новое наименование субъекта Российской Федерации [...] включению в статью 65 Конституции Российской",
+     "official_ocr": "",
+     "others": " подлежит"
+    },
+    {
+     "unit": "section2 1",
+     "context": "вступает в силу со дня официального [...] опубликования по результатам всенародного голосования.",
+     "official_ocr": " eem",
+     "others": " ее"
+    },
+    {
+     "unit": "section2 3",
+     "context": "Российской Федерации — России, со [...] вступления в силу настоящей Конституции осуществляет",
+     "official_ocr": " ДНЯ в",
+     "others": " дня"
+    },
+    {
+     "unit": "section2 5",
+     "context": "Российской Федерации осуществляют правосудие в соответствии [...] , установленными настоящей Конституцией.",
+     "official_ocr": " ПОЛНОМОЧИЯМИ",
+     "others": " с их полномочиями"
+    }
+   ]
+  },
+  "punctuation": {
+   "count": 115,
+   "by_kind": {
+    "case": 10,
+    "punctuation": 2,
+    "spacing": 103
+   },
+   "first50": [
+    {
+     "unit": "preamble",
+     "kind": "spacing",
+     "context": ", многонациональный народ Российской Федерации, [...] общей судьбой на своей земле,",
+     "readings": [
+      {
+       "text": " соединенные",
+       "witnesses": [
+        "kremlin"
+       ]
+      },
+      {
+       "text": "\nсоединенные",
+       "witnesses": [
+        "consultant",
+        "garant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "\nсоединенные",
+     "rule": "majority"
+    },
+    {
+     "unit": "preamble",
+     "kind": "spacing",
+     "context": "общей судьбой на своей земле, [...] права и свободы человека, гражданский",
+     "readings": [
+      {
+       "text": " утверждая",
+       "witnesses": [
+        "kremlin"
+       ]
+      },
+      {
+       "text": "\nутверждая",
+       "witnesses": [
+        "consultant",
+        "garant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "\nутверждая",
+     "rule": "majority"
+    },
+    {
+     "unit": "preamble",
+     "kind": "spacing",
+     "context": ", гражданский мир и согласие, [...] исторически сложившееся государственное единство, исходя",
+     "readings": [
+      {
+       "text": " сохраняя",
+       "witnesses": [
+        "kremlin"
+       ]
+      },
+      {
+       "text": "\nсохраняя",
+       "witnesses": [
+        "consultant",
+        "garant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "\nсохраняя",
+     "rule": "majority"
+    },
+    {
+     "unit": "preamble",
+     "kind": "spacing",
+     "context": "сохраняя исторически сложившееся государственное единство, [...] общепризнанных принципов равноправия и самоопределения народов",
+     "readings": [
+      {
+       "text": " исходя из",
+       "witnesses": [
+        "kremlin"
+       ]
+      },
+      {
+       "text": "\nисходя из",
+       "witnesses": [
+        "consultant",
+        "garant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "\nисходя из",
+     "rule": "majority"
+    },
+    {
+     "unit": "preamble",
+     "kind": "spacing",
+     "context": "принципов равноправия и самоопределения народов, [...] память предков, передавших нам любовь",
+     "readings": [
+      {
+       "text": " чтя",
+       "witnesses": [
+        "kremlin"
+       ]
+      },
+      {
+       "text": "\nчтя",
+       "witnesses": [
+        "consultant",
+        "garant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "\nчтя",
+     "rule": "majority"
+    },
+    {
+     "unit": "preamble",
+     "kind": "spacing",
+     "context": "веру в добро и справедливость, [...] суверенную государственность России и утверждая незыблемость",
+     "readings": [
+      {
+       "text": " возрождая",
+       "witnesses": [
+        "kremlin"
+       ]
+      },
+      {
+       "text": "\nвозрождая",
+       "witnesses": [
+        "consultant",
+        "garant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "\nвозрождая",
+     "rule": "majority"
+    },
+    {
+     "unit": "preamble",
+     "kind": "spacing",
+     "context": "утверждая незыблемость ее демократической основы, [...] обеспечить благополучие и процветание России,",
+     "readings": [
+      {
+       "text": " стремясь",
+       "witnesses": [
+        "kremlin"
+       ]
+      },
+      {
+       "text": "\nстремясь",
+       "witnesses": [
+        "consultant",
+        "garant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "\nстремясь",
+     "rule": "majority"
+    },
+    {
+     "unit": "preamble",
+     "kind": "spacing",
+     "context": "обеспечить благополучие и процветание России, [...] из ответственности за свою Родину перед",
+     "readings": [
+      {
+       "text": " исходя",
+       "witnesses": [
+        "kremlin"
+       ]
+      },
+      {
+       "text": "\nисходя",
+       "witnesses": [
+        "consultant",
+        "garant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "\nисходя",
+     "rule": "majority"
+    },
+    {
+     "unit": "preamble",
+     "kind": "spacing",
+     "context": "перед нынешним и будущими поколениями, [...] себя частью мирового сообщества, принимаем",
+     "readings": [
+      {
+       "text": " сознавая",
+       "witnesses": [
+        "kremlin"
+       ]
+      },
+      {
+       "text": "\nсознавая",
+       "witnesses": [
+        "consultant",
+        "garant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "\nсознавая",
+     "rule": "majority"
+    },
+    {
+     "unit": "preamble",
+     "kind": "spacing",
+     "context": "сознавая себя частью мирового сообщества, [...] КОНСТИТУЦИЮ РОССИЙСКОЙ ФЕДЕРАЦИИ.",
+     "readings": [
+      {
+       "text": " принимаем",
+       "witnesses": [
+        "kremlin"
+       ]
+      },
+      {
+       "text": "\nпринимаем",
+       "witnesses": [
+        "consultant",
+        "garant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "\nпринимаем",
+     "rule": "majority"
+    },
+    {
+     "unit": "chapter 1",
+     "kind": "case",
+     "context": " [...] ",
+     "readings": [
+      {
+       "text": "Основы конституционного строя",
+       "witnesses": [
+        "kremlin",
+        "garant"
+       ]
+      },
+      {
+       "text": "ОСНОВЫ КОНСТИТУЦИОННОГО СТРОЯ",
+       "witnesses": [
+        "consultant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "Основы конституционного строя",
+     "rule": "title: the first mixed-case voting witness is kept, letters agree"
+    },
+    {
+     "unit": "chapter 2",
+     "kind": "case",
+     "context": " [...] ",
+     "readings": [
+      {
+       "text": "Права и свободы человека и гражданина",
+       "witnesses": [
+        "kremlin",
+        "garant"
+       ]
+      },
+      {
+       "text": "ПРАВА И СВОБОДЫ ЧЕЛОВЕКА И ГРАЖДАНИНА",
+       "witnesses": [
+        "consultant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "Права и свободы человека и гражданина",
+     "rule": "title: the first mixed-case voting witness is kept, letters agree"
+    },
+    {
+     "unit": "chapter 3",
+     "kind": "case",
+     "context": " [...] ",
+     "readings": [
+      {
+       "text": "Федеративное устройство",
+       "witnesses": [
+        "kremlin",
+        "garant"
+       ]
+      },
+      {
+       "text": "ФЕДЕРАТИВНОЕ УСТРОЙСТВО",
+       "witnesses": [
+        "consultant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "Федеративное устройство",
+     "rule": "title: the first mixed-case voting witness is kept, letters agree"
+    },
+    {
+     "unit": "chapter 4",
+     "kind": "case",
+     "context": " [...] ",
+     "readings": [
+      {
+       "text": "Президент Российской Федерации",
+       "witnesses": [
+        "kremlin",
+        "garant"
+       ]
+      },
+      {
+       "text": "ПРЕЗИДЕНТ РОССИЙСКОЙ ФЕДЕРАЦИИ",
+       "witnesses": [
+        "consultant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "Президент Российской Федерации",
+     "rule": "title: the first mixed-case voting witness is kept, letters agree"
+    },
+    {
+     "unit": "chapter 5",
+     "kind": "case",
+     "context": " [...] ",
+     "readings": [
+      {
+       "text": "Федеральное Собрание",
+       "witnesses": [
+        "kremlin",
+        "garant"
+       ]
+      },
+      {
+       "text": "ФЕДЕРАЛЬНОЕ СОБРАНИЕ",
+       "witnesses": [
+        "consultant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "Федеральное Собрание",
+     "rule": "title: the first mixed-case voting witness is kept, letters agree"
+    },
+    {
+     "unit": "chapter 6",
+     "kind": "case",
+     "context": " [...] ",
+     "readings": [
+      {
+       "text": "Правительство Российской Федерации",
+       "witnesses": [
+        "kremlin",
+        "garant"
+       ]
+      },
+      {
+       "text": "ПРАВИТЕЛЬСТВО РОССИЙСКОЙ ФЕДЕРАЦИИ",
+       "witnesses": [
+        "consultant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "Правительство Российской Федерации",
+     "rule": "title: the first mixed-case voting witness is kept, letters agree"
+    },
+    {
+     "unit": "chapter 7",
+     "kind": "case",
+     "context": " [...] ",
+     "readings": [
+      {
+       "text": "Судебная власть и прокуратура",
+       "witnesses": [
+        "kremlin",
+        "garant"
+       ]
+      },
+      {
+       "text": "СУДЕБНАЯ ВЛАСТЬ И ПРОКУРАТУРА",
+       "witnesses": [
+        "consultant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "Судебная власть и прокуратура",
+     "rule": "tie, official publication unclear, priority to kremlin"
+    },
+    {
+     "unit": "chapter 8",
+     "kind": "case",
+     "context": " [...] ",
+     "readings": [
+      {
+       "text": "Местное самоуправление",
+       "witnesses": [
+        "kremlin",
+        "garant"
+       ]
+      },
+      {
+       "text": "МЕСТНОЕ САМОУПРАВЛЕНИЕ",
+       "witnesses": [
+        "consultant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "Местное самоуправление",
+     "rule": "title: the first mixed-case voting witness is kept, letters agree"
+    },
+    {
+     "unit": "chapter 9",
+     "kind": "case",
+     "context": " [...] ",
+     "readings": [
+      {
+       "text": "Конституционные поправки и пересмотр Конституции",
+       "witnesses": [
+        "kremlin",
+        "garant"
+       ]
+      },
+      {
+       "text": "КОНСТИТУЦИОННЫЕ ПОПРАВКИ И ПЕРЕСМОТР КОНСТИТУЦИИ",
+       "witnesses": [
+        "consultant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": "Конституционные поправки и пересмотр Конституции",
+     "rule": "title: the first mixed-case voting witness is kept, letters agree"
+    },
+    {
+     "unit": "article 65",
+     "kind": "spacing",
+     "context": ", Республика Северная Осетия — Алания [...] Республика Татарстан (Татарстан),",
+     "readings": [
+      {
+       "text": " ,",
+       "witnesses": [
+        "kremlin"
+       ]
+      },
+      {
+       "text": ",",
+       "witnesses": [
+        "consultant",
+        "garant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": ",",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 65",
+     "kind": "spacing",
+     "context": "округ, Ханты-Мансийский автономный [...] — Югра, Чукотский автономный округ",
+     "readings": [
+      {
+       "text": "\nокруг",
+       "witnesses": [
+        "kremlin"
+       ]
+      },
+      {
+       "text": " округ",
+       "witnesses": [
+        "consultant",
+        "garant",
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": " округ",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 67",
+     "kind": "spacing",
+     "context": "призывы к таким действиям не допускаются [...] 3. Границы между субъектами",
+     "readings": [
+      {
+       "text": ".",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " .",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ".",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 71",
+     "kind": "spacing",
+     "context": "; формирование федеральных органов государственной власти [...] д) федеральная государственная собственность",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 71",
+     "kind": "spacing",
+     "context": ", в том числе непрерывного образования [...] ж) установление правовых основ",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 71",
+     "kind": "spacing",
+     "context": "технологии и связь; космическая деятельность [...] к) внешняя политика и",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 71",
+     "kind": "spacing",
+     "context": "информационных технологий, обороте цифровых данных [...] н) определение статуса и",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 71",
+     "kind": "spacing",
+     "context": "; официальный статистический и бухгалтерский учет [...] с) государственные награды и",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 71",
+     "kind": "spacing",
+     "context": "расположенных за пределами территории Российской Федерации [...] ",
+     "readings": [
+      {
+       "text": ".",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " .",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ".",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 72",
+     "kind": "spacing",
+     "context": "; охрана памятников истории и культуры [...] е) общие вопросы воспитания",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 72",
+     "kind": "spacing",
+     "context": "культуры и спорта, молодежной политики [...] ж) координация вопросов здравоохранения",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 72",
+     "kind": "spacing",
+     "context": "социальная защита, включая социальное обеспечение [...] ж.1) защита",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 72",
+     "kind": "spacing",
+     "context": "совершеннолетними детьми обязанности заботиться о родителях [...] з) осуществление мер по",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 77",
+     "kind": "spacing",
+     "context": "государственной власти субъекта Российской Федерации) [...] ",
+     "readings": [
+      {
+       "text": ".",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " .",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ".",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 78",
+     "kind": "spacing",
+     "context": "расположенных за пределами территории Российской Федерации [...] ",
+     "readings": [
+      {
+       "text": ".",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " .",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ".",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 80",
+     "kind": "spacing",
+     "context": "входящих в единую систему публичной власти [...] 3. Президент Российской Федерации",
+     "readings": [
+      {
+       "text": ".",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " .",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ".",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 82",
+     "kind": "spacing",
+     "context": "и судей Конституционного Суда Российской Федерации [...] ",
+     "readings": [
+      {
+       "text": ".",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " .",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ".",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 83",
+     "kind": "spacing",
+     "context": "Председателя Правительства Российской Федерации от должности [...] б) осуществляет общее руководство",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 83",
+     "kind": "punctuation",
+     "context": "председательствовать на заседаниях Правительства Российской Федерации [...] б.1) утверждает",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      },
+      {
+       "text": "*;",
+       "witnesses": [
+        "wikisource-2024"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 83",
+     "kind": "spacing",
+     "context": "о структуре федеральных органов исполнительной власти [...] в) принимает решение об",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 83",
+     "kind": "spacing",
+     "context": "деятельностью которых осуществляет Президент Российской Федерации [...] г) представляет Государственной Думе",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 83",
+     "kind": "spacing",
+     "context": ", и освобождает их от должности [...] д.1) назначает",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 83",
+     "kind": "spacing",
+     "context": "последствий стихийных бедствий, общественной безопасности [...] е) представляет Совету Федерации",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 83",
+     "kind": "spacing",
+     "context": "председателей и судей других федеральных судов [...] е.1) назначает",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 83",
+     "kind": "spacing",
+     "context": "освобождения от должности установлен федеральным законом [...] е.2) назначает",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 83",
+     "kind": "spacing",
+     "context": "о невозможности осуществления судьей своих полномочий [...] е.4) представляет",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 83",
+     "kind": "spacing",
+     "context": "от общего числа аудиторов Счетной палаты [...] е.5) формирует",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 83",
+     "kind": "spacing",
+     "context": "Совета Российской Федерации определяется федеральным законом [...] ж) формирует Совет Безопасности",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 83",
+     "kind": "spacing",
+     "context": "Безопасности Российской Федерации определяется федеральным законом [...] з) утверждает военную доктрину",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 83",
+     "kind": "spacing",
+     "context": "в целях обеспечения реализации своих полномочий [...] к) назначает и освобождает",
+     "readings": [
+      {
+       "text": ";",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " ;",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ";",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 97",
+     "kind": "spacing",
+     "context": "расположенных за пределами территории Российской Федерации [...] 2. Одно и то",
+     "readings": [
+      {
+       "text": ".",
+       "witnesses": [
+        "kremlin",
+        "garant",
+        "wikisource-2024"
+       ]
+      },
+      {
+       "text": " .",
+       "witnesses": [
+        "consultant"
+       ]
+      }
+     ],
+     "chosen": ".",
+     "rule": "majority"
+    }
+   ]
+  }
+ },
+ "1993": {
+  "witnesses": [
+   {
+    "name": "garant-1993",
+    "role": "votes",
+    "edition": "ГАРАНТ, base.garant.ru/5167880 'Извлечения из Конституции Российской Федерации от 12.12.93': first edition of article 65 only",
+    "sha256": "73c65d0ff5545a02e30b33858f1cdb12e24f71d162f45819a6ecaaa0423cf152",
+    "files": 1
+   },
+   {
+    "name": "constitutionru-2001",
+    "role": "votes",
+    "edition": "constitution.ru (Гарант-Интернет), Wayback Machine snapshots of October to December 2001; article 65 already shows the 1996 and 2001 renamings",
+    "sha256": "cb7dd203693abaadfe1efc68c636ab79b132da4123ce8b0e65060279e475bec8",
+    "files": 11
+   },
+   {
+    "name": "govru-2000",
+    "role": "votes",
+    "edition": "gov.ru/main/konst ('Официальная Россия' server), Wayback Machine snapshots of August 2000 (konst11 of March 2001); article 65 still has the 1993 names",
+    "sha256": "cda93ad1be4116ad1083d2b58592d85ee341ac69017a17ba45aada6e4a632a51",
+    "files": 12
+   },
+   {
+    "name": "wikisource-2004",
+    "role": "votes",
+    "edition": "ru.wikisource.org 'Конституция Российской Федерации', first revision 1474 of 16 March 2004; article 65 shows the 1996 and 2001 renamings",
+    "sha256": "4aa3fc618094028f2c921d3ebb59b2fc50cad91d5995c1e995b4d5b80d8c50ff",
+    "files": 1
+   }
+  ],
+  "units": 157,
+  "structure": [],
+  "substantive": [
+   {
+    "unit": "article 65",
+    "context": "область, Воронежская область, Ивановская [...] , Иркутская область, Калининградская область",
+    "readings": [
+     {
+      "text": "область",
+      "witnesses": [
+       "garant-1993"
+      ]
+     },
+     {
+      "text": "бласть",
+      "witnesses": [
+       "govru-2000"
+      ]
+     }
+    ],
+    "chosen": "область",
+    "rule": "tie, no official witness, priority to garant-1993"
+   },
+   {
+    "unit": "preamble",
+    "context": ", гражданский мир и согласие, [...] исторически сложившееся государственное единство, исходя",
+    "readings": [
+     {
+      "text": "сохраняя",
+      "witnesses": [
+       "constitutionru-2001",
+       "wikisource-2004"
+      ]
+     },
+     {
+      "text": "соединяя",
+      "witnesses": [
+       "govru-2000"
+      ]
+     }
+    ],
+    "chosen": "сохраняя",
+    "rule": "majority"
+   },
+   {
+    "unit": "chapter 3",
+    "context": " [...] устройство",
+    "readings": [
+     {
+      "text": "Федеративное",
+      "witnesses": [
+       "constitutionru-2001",
+       "wikisource-2004"
+      ]
+     },
+     {
+      "text": "Федеральное",
+      "witnesses": [
+       "govru-2000"
+      ]
+     }
+    ],
+    "chosen": "Федеративное",
+    "rule": "majority"
+   },
+   {
+    "unit": "article 3",
+    "context": "многонациональный народ.\n2. [...] осуществляет свою власть непосредственно, а",
+    "readings": [
+     {
+      "text": "Народ",
+      "witnesses": [
+       "constitutionru-2001",
+       "govru-2000"
+      ]
+     },
+     {
+      "text": "арод",
+      "witnesses": [
+       "wikisource-2004"
+      ]
+     }
+    ],
+    "chosen": "Народ",
+    "rule": "majority"
+   },
+   {
+    "unit": "article 3",
+    "context": "Захват власти или присвоение властных полномочий [...] по федеральному закону.",
+    "readings": [
+     {
+      "text": "преследуется",
+      "witnesses": [
+       "constitutionru-2001"
+      ]
+     },
+     {
+      "text": "преследуются",
+      "witnesses": [
+       "govru-2000",
+       "wikisource-2004"
+      ]
+     }
+    ],
+    "chosen": "преследуются",
+    "rule": "majority"
+   },
+   {
+    "unit": "article 61",
+    "context": "1. Гражданин Российской [...] не может быть выслан за пределы",
+    "readings": [
+     {
+      "text": "Федерация",
+      "witnesses": [
+       "constitutionru-2001"
+      ]
+     },
+     {
+      "text": "Федерации",
+      "witnesses": [
+       "govru-2000",
+       "wikisource-2004"
+      ]
+     }
+    ],
+    "chosen": "Федерации",
+    "rule": "majority"
+   },
+   {
+    "unit": "article 80",
+    "context": "целостности, обеспечивает согласованное функционирование и [...] органов государственной власти.\n3",
+    "readings": [
+     {
+      "text": "взаимодействие",
+      "witnesses": [
+       "constitutionru-2001",
+       "wikisource-2004"
+      ]
+     },
+     {
+      "text": "заимодействие",
+      "witnesses": [
+       "govru-2000"
+      ]
+     }
+    ],
+    "chosen": "взаимодействие",
+    "rule": "majority"
+   },
+   {
+    "unit": "article 87",
+    "context": "или непосредственной угрозы агрессии Президент Российской [...] вводит на территории Российской Федерации или",
+    "readings": [
+     {
+      "text": "Федерация",
+      "witnesses": [
+       "constitutionru-2001"
+      ]
+     },
+     {
+      "text": "Федерации",
+      "witnesses": [
+       "govru-2000",
+       "wikisource-2004"
+      ]
+     }
+    ],
+    "chosen": "Федерации",
+    "rule": "majority"
+   },
+   {
+    "unit": "article 96",
+    "context": "и порядок выборов депутатов Государственной Думы [...] федеральными законами.",
+    "readings": [
+     {
+      "text": "устанавливается",
+      "witnesses": [
+       "constitutionru-2001"
+      ]
+     },
+     {
+      "text": "устанавливаются",
+      "witnesses": [
+       "govru-2000",
+       "wikisource-2004"
+      ]
+     }
+    ],
+    "chosen": "устанавливаются",
+    "rule": "majority"
+   },
+   {
+    "unit": "article 102",
+    "context": "половины состава ее аудиторов. [...] . Совет Федерации принимает постановления по",
+    "readings": [
+     {
+      "text": "2",
+      "witnesses": [
+       "constitutionru-2001",
+       "govru-2000"
+      ]
+     },
+     {
+      "text": "1",
+      "witnesses": [
+       "wikisource-2004"
+      ]
+     }
+    ],
+    "chosen": "2",
+    "rule": "majority"
+   },
+   {
+    "unit": "article 102",
+    "context": "ведению Конституцией Российской Федерации. [...] . Постановления Совета Федерации принимаются большинством",
+    "readings": [
+     {
+      "text": "3",
+      "witnesses": [
+       "constitutionru-2001",
+       "govru-2000"
+      ]
+     },
+     {
+      "text": "2",
+      "witnesses": [
+       "wikisource-2004"
+      ]
+     }
+    ],
+    "chosen": "3",
+    "rule": "majority"
+   },
+   {
+    "unit": "article 105",
+    "context": "закона Советом Федерации палаты могут создать [...] комиссию для преодоления возникших разногласий,",
+    "readings": [
+     {
+      "text": "согласительную",
+      "witnesses": [
+       "constitutionru-2001",
+       "wikisource-2004"
+      ]
+     },
+     {
+      "text": "согласительного",
+      "witnesses": [
+       "govru-2000"
+      ]
+     }
+    ],
+    "chosen": "согласительную",
+    "rule": "majority"
+   },
+   {
+    "unit": "article 130",
+    "context": ", выборов, других форм прямого [...] , через выборные и другие органы",
+    "readings": [
+     {
+      "text": "волеизъявления",
+      "witnesses": [
+       "constitutionru-2001",
+       "wikisource-2004"
+      ]
+     },
+     {
+      "text": "волеизявления",
+      "witnesses": [
+       "govru-2000"
+      ]
+     }
+    ],
+    "chosen": "волеизъявления",
+    "rule": "majority"
+   },
+   {
+    "unit": "article 132",
+    "context": "наделяться законом отдельными государственными полномочиями с [...] передачей необходимых для их осуществления материальных",
+    "readings": [
+     {
+      "text": "",
+      "witnesses": [
+       "constitutionru-2001",
+       "wikisource-2004"
+      ]
+     },
+     {
+      "text": "с",
+      "witnesses": [
+       "govru-2000"
+      ]
+     }
+    ],
+    "chosen": "",
+    "rule": "majority"
+   },
+   {
+    "unit": "section2 1",
+    "context": "и органами государственной власти субъектов Российской [...] между органами государственной власти субъектов Российской",
+    "readings": [
+     {
+      "text": "Федерации, договоров",
+      "witnesses": [
+       "constitutionru-2001",
+       "govru-2000"
+      ]
+     },
+     {
+      "text": "Федерациив",
+      "witnesses": [
+       "wikisource-2004"
+      ]
+     }
+    ],
+    "chosen": "Федерации, договоров",
+    "rule": "majority"
+   }
+  ],
+  "punctuation": {
+   "count": 18,
+   "by_kind": {
+    "homoglyph": 4,
+    "punctuation": 5,
+    "spacing": 9
+   },
+   "first50": [
+    {
+     "unit": "article 65",
+     "kind": "spacing",
+     "context": "Федерации находятся субъекты Российской Федерации: [...] Адыгея (Адыгея), Республика",
+     "readings": [
+      {
+       "text": "\nРеспублика",
+       "witnesses": [
+        "garant-1993"
+       ]
+      },
+      {
+       "text": " Республика",
+       "witnesses": [
+        "govru-2000"
+       ]
+      }
+     ],
+     "chosen": "\nРеспублика",
+     "rule": "tie, no official witness, priority to garant-1993"
+    },
+    {
+     "unit": "article 65",
+     "kind": "spacing",
+     "context": "Чувашская Республика — Чаваш республики; [...] край, Краснодарский край, Красноярский",
+     "readings": [
+      {
+       "text": "\nАлтайский",
+       "witnesses": [
+        "garant-1993"
+       ]
+      },
+      {
+       "text": " Алтайский",
+       "witnesses": [
+        "govru-2000"
+       ]
+      }
+     ],
+     "chosen": "\nАлтайский",
+     "rule": "tie, no official witness, priority to garant-1993"
+    },
+    {
+     "unit": "article 65",
+     "kind": "spacing",
+     "context": "Ставропольский край, Хабаровский край; [...] область, Архангельская область, Астраханская",
+     "readings": [
+      {
+       "text": "\nАмурская",
+       "witnesses": [
+        "garant-1993"
+       ]
+      },
+      {
+       "text": " Амурская",
+       "witnesses": [
+        "govru-2000"
+       ]
+      }
+     ],
+     "chosen": "\nАмурская",
+     "rule": "tie, no official witness, priority to garant-1993"
+    },
+    {
+     "unit": "article 65",
+     "kind": "spacing",
+     "context": "Читинская область, Ярославская область; [...] , Санкт-Петербург — города",
+     "readings": [
+      {
+       "text": "\nМосква",
+       "witnesses": [
+        "garant-1993"
+       ]
+      },
+      {
+       "text": " Москва",
+       "witnesses": [
+        "govru-2000"
+       ]
+      }
+     ],
+     "chosen": "\nМосква",
+     "rule": "tie, no official witness, priority to garant-1993"
+    },
+    {
+     "unit": "article 65",
+     "kind": "spacing",
+     "context": "Петербург — города федерального значения; [...] автономная область;\nАгинский Бурятский",
+     "readings": [
+      {
+       "text": "\nЕврейская",
+       "witnesses": [
+        "garant-1993"
+       ]
+      },
+      {
+       "text": " Еврейская",
+       "witnesses": [
+        "govru-2000"
+       ]
+      }
+     ],
+     "chosen": "\nЕврейская",
+     "rule": "tie, no official witness, priority to garant-1993"
+    },
+    {
+     "unit": "article 65",
+     "kind": "spacing",
+     "context": ";\nЕврейская автономная область; [...] Бурятский автономный округ, Коми-",
+     "readings": [
+      {
+       "text": "\nАгинский",
+       "witnesses": [
+        "garant-1993"
+       ]
+      },
+      {
+       "text": " Агинский",
+       "witnesses": [
+        "govru-2000"
+       ]
+      }
+     ],
+     "chosen": "\nАгинский",
+     "rule": "tie, no official witness, priority to garant-1993"
+    },
+    {
+     "unit": "article 65",
+     "kind": "punctuation",
+     "context": ", Ненецкий автономный округ, Таймырский [...] -Ненецкий) автономный округ,",
+     "readings": [
+      {
+       "text": " (Долгано",
+       "witnesses": [
+        "garant-1993"
+       ]
+      },
+      {
+       "text": " Долгано",
+       "witnesses": [
+        "govru-2000"
+       ]
+      }
+     ],
+     "chosen": " (Долгано",
+     "rule": "tie, no official witness, priority to garant-1993"
+    },
+    {
+     "unit": "preamble",
+     "kind": "homoglyph",
+     "context": "в добро и справедливость, возрождая [...] государственность России и утверждая незыблемость ее",
+     "readings": [
+      {
+       "text": " суверенную",
+       "witnesses": [
+        "constitutionru-2001",
+        "govru-2000"
+       ]
+      },
+      {
+       "text": " cуверенную",
+       "witnesses": [
+        "wikisource-2004"
+       ]
+      }
+     ],
+     "chosen": " суверенную",
+     "rule": "majority"
+    },
+    {
+     "unit": "preamble",
+     "kind": "spacing",
+     "context": "сознавая себя частью мирового сообщества, [...] КОНСТИТУЦИЮ РОССИЙСКОЙ ФЕДЕРАЦИИ.",
+     "readings": [
+      {
+       "text": " принимаем",
+       "witnesses": [
+        "constitutionru-2001",
+        "govru-2000"
+       ]
+      },
+      {
+       "text": "\nпринимаем",
+       "witnesses": [
+        "wikisource-2004"
+       ]
+      }
+     ],
+     "chosen": " принимаем",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 31",
+     "kind": "punctuation",
+     "context": "Российской Федерации имеют право собираться мирно [...] без оружия, проводить собрания,",
+     "readings": [
+      {
+       "text": "",
+       "witnesses": [
+        "constitutionru-2001"
+       ]
+      },
+      {
+       "text": ",",
+       "witnesses": [
+        "govru-2000",
+        "wikisource-2004"
+       ]
+      }
+     ],
+     "chosen": ",",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 56",
+     "kind": "punctuation",
+     "context": "(часть 1), 46 [...] Конституции Российской Федерации.",
+     "readings": [
+      {
+       "text": " — 54",
+       "witnesses": [
+        "constitutionru-2001",
+        "wikisource-2004"
+       ]
+      },
+      {
+       "text": "-54",
+       "witnesses": [
+        "govru-2000"
+       ]
+      }
+     ],
+     "chosen": " — 54",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 67",
+     "kind": "homoglyph",
+     "context": "субъектами Российской Федерации могут быть изменены [...] их взаимного согласия.",
+     "readings": [
+      {
+       "text": " с",
+       "witnesses": [
+        "constitutionru-2001",
+        "govru-2000"
+       ]
+      },
+      {
+       "text": " c",
+       "witnesses": [
+        "wikisource-2004"
+       ]
+      }
+     ],
+     "chosen": " с",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 68",
+     "kind": "homoglyph",
+     "context": "государственным языком Российской Федерации. [...] . Российская Федерация гарантирует всем ее",
+     "readings": [
+      {
+       "text": "З",
+       "witnesses": [
+        "constitutionru-2001"
+       ]
+      },
+      {
+       "text": "3",
+       "witnesses": [
+        "govru-2000",
+        "wikisource-2004"
+       ]
+      }
+     ],
+     "chosen": "3",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 82",
+     "kind": "spacing",
+     "context": "Федерации приносит народу следующую присягу: [...] Клянусь при осуществлении полномочий Президента Российской",
+     "readings": [
+      {
+       "text": "\n«",
+       "witnesses": [
+        "constitutionru-2001",
+        "govru-2000"
+       ]
+      },
+      {
+       "text": " «",
+       "witnesses": [
+        "wikisource-2004"
+       ]
+      }
+     ],
+     "chosen": "\n«",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 83",
+     "kind": "spacing",
+     "context": "после консультаций с соответствующими комитетами или [...] Федерального Собрания дипломатических представителей Российской Федерации",
+     "readings": [
+      {
+       "text": " комиссиями палат",
+       "witnesses": [
+        "constitutionru-2001",
+        "wikisource-2004"
+       ]
+      },
+      {
+       "text": " комиссиямипалат",
+       "witnesses": [
+        "govru-2000"
+       ]
+      }
+     ],
+     "chosen": " комиссиями палат",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 104",
+     "kind": "homoglyph",
+     "context": "вносятся в Государственную Думу. [...] . Законопроекты о введении или отмене",
+     "readings": [
+      {
+       "text": "З",
+       "witnesses": [
+        "constitutionru-2001"
+       ]
+      },
+      {
+       "text": "3",
+       "witnesses": [
+        "govru-2000",
+        "wikisource-2004"
+       ]
+      }
+     ],
+     "chosen": "3",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 133",
+     "kind": "punctuation",
+     "context": "защиту, на компенсацию дополнительных расходов [...] возникших в результате решений, принятых",
+     "readings": [
+      {
+       "text": "",
+       "witnesses": [
+        "constitutionru-2001"
+       ]
+      },
+      {
+       "text": ",",
+       "witnesses": [
+        "govru-2000",
+        "wikisource-2004"
+       ]
+      }
+     ],
+     "chosen": ",",
+     "rule": "majority"
+    },
+    {
+     "unit": "article 136",
+     "kind": "punctuation",
+     "context": "Поправки к главам 3 [...] Конституции Российской Федерации принимаются в порядке",
+     "readings": [
+      {
+       "text": " — 8",
+       "witnesses": [
+        "constitutionru-2001"
+       ]
+      },
+      {
+       "text": "-8",
+       "witnesses": [
+        "govru-2000",
+        "wikisource-2004"
+       ]
+      }
+     ],
+     "chosen": "-8",
+     "rule": "majority"
+    }
+   ]
+  },
+  "excluded_from_vote": {
+   "article 65": [
+    "constitutionru-2001",
+    "wikisource-2004"
+   ]
+  }
+ }
+}
