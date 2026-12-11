@@ -156,7 +156,7 @@ def main():
         "findings": findings, "theorems": load("theorems.json"), "tests": load("tests.json"),
         "procedure": procedure(), "collation": collation(), "lean": lean_info(hist, law_list),
         "added": added(hist), "attempts": attempts(), "art65": art65(),
-        "source": os.environ.get("ZAKON_SOURCE", ""),
+        "source": os.environ.get("ZAKON_SOURCE", "https://github.com/aidxhxr/zakonlean"),
     }
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page = (SITE / "index.html").read_text()
