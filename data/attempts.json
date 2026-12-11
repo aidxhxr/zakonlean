@@ -1,0 +1,3138 @@
+{
+ "retrieved": 20261210,
+ "sources": [
+  {
+   "url": "http://web.archive.org/web/20191005101000id_/https://sozd.duma.gov.ru/bill/10004-4",
+   "file": "sources/attempts/sozd/10004-4.txt",
+   "sha256": "551b35d6c37afd60a1f6746600e98a77450c093942139058ebae64c26da792a1",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/10004-4"
+  },
+  {
+   "url": "http://web.archive.org/web/20191005113001id_/https://sozd.duma.gov.ru/bill/116303-3",
+   "file": "sources/attempts/sozd/116303-3.txt",
+   "sha256": "3481101ae0930f0bd3804f2ac72e6330e21689c6007bd362c9323f1799e3a87d",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/116303-3"
+  },
+  {
+   "url": "http://web.archive.org/web/20191007003057id_/https://sozd.duma.gov.ru/bill/124578-5",
+   "file": "sources/attempts/sozd/124578-5.txt",
+   "sha256": "9ea578a446bba09ce8b7939045c0531283087e3ff327579d1253e108e8275965",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/124578-5"
+  },
+  {
+   "url": "http://web.archive.org/web/20191007003010id_/https://sozd.duma.gov.ru/bill/124588-5",
+   "file": "sources/attempts/sozd/124588-5.txt",
+   "sha256": "fa88f63c9539f7044de390a4ae3653320096736758f56e3e028480d3622a3fc2",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/124588-5"
+  },
+  {
+   "url": "http://web.archive.org/web/20191006221552id_/https://sozd.duma.gov.ru/bill/214701-3",
+   "file": "sources/attempts/sozd/214701-3.txt",
+   "sha256": "ad668f11db5b2e111492662a41c0c12f5afdc0541c3646b586dbb8440cde1c8c",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/214701-3"
+  },
+  {
+   "url": "http://web.archive.org/web/20191006221524id_/https://sozd.duma.gov.ru/bill/216904-3",
+   "file": "sources/attempts/sozd/216904-3.txt",
+   "sha256": "e673dd78fab6b0efee9b69fcb223e73b651abb7cf7b71b09bf6a972f3c56a3a0",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/216904-3"
+  },
+  {
+   "url": "http://web.archive.org/web/20191005011121id_/https://sozd.duma.gov.ru/bill/330646-4",
+   "file": "sources/attempts/sozd/330646-4.txt",
+   "sha256": "3deffbb2a45d59c6d2211a5499196f18f3113fa88307559be81bf390f7f47eb7",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/330646-4"
+  },
+  {
+   "url": "http://web.archive.org/web/20220621081058id_/https://sozd.duma.gov.ru/bill/352924-6",
+   "file": "sources/attempts/sozd/352924-6.txt",
+   "sha256": "91c6a9fb649e17aff15aa4528e976da49200a78f7e52c6c93fb3f8e388416a1e",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/352924-6"
+  },
+  {
+   "url": "http://web.archive.org/web/20191005105913id_/https://sozd.duma.gov.ru/bill/373837-3",
+   "file": "sources/attempts/sozd/373837-3.txt",
+   "sha256": "73328a190839dcc601d9d49b665b7dd5d70b3c2608d7e7c84e04632fd818ffd2",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/373837-3"
+  },
+  {
+   "url": "http://web.archive.org/web/20220721134823id_/https://sozd.duma.gov.ru/bill/468171-6",
+   "file": "sources/attempts/sozd/468171-6.txt",
+   "sha256": "0ef742b535e15e5aecb7a775d079594391e5d44cc5f54b2145588028aa06f809",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/468171-6"
+  },
+  {
+   "url": "http://web.archive.org/web/20220209132927id_/https://sozd.duma.gov.ru/bill/469250-7",
+   "file": "sources/attempts/sozd/469250-7.txt",
+   "sha256": "b9cf2d9dc043c99685f458d54e8213ad307647f15f96d8d4e4de4f7c9591bb7e",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/469250-7"
+  },
+  {
+   "url": "http://web.archive.org/web/20210430134313id_/https://sozd.duma.gov.ru/bill/557038-6",
+   "file": "sources/attempts/sozd/557038-6.txt",
+   "sha256": "c762242a048a2da306bae165525e835145dec125c696457e967725567b89c802",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/557038-6"
+  },
+  {
+   "url": "http://web.archive.org/web/20220805180519id_/https://sozd.duma.gov.ru/bill/885214-7",
+   "file": "sources/attempts/sozd/885214-7.txt",
+   "sha256": "f78934c9a59aad60d44cb53710f0b0f98a465e881f53a21a899412eb797446e3",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/885214-7"
+  },
+  {
+   "url": "http://web.archive.org/web/20191006225927id_/https://sozd.duma.gov.ru/bill/90014891-3",
+   "file": "sources/attempts/sozd/90014891-3.txt",
+   "sha256": "192b37bcdf87d2abeb8b91b640025a6992c2dc68b3824b0615037e598479046d",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/90014891-3"
+  },
+  {
+   "url": "http://web.archive.org/web/20191004114724id_/https://sozd.duma.gov.ru/bill/95012825-1",
+   "file": "sources/attempts/sozd/95012825-1.txt",
+   "sha256": "6e99712d106661233bc757d1c88b44450f27a603710762d9d5a73c9fffb1baaf",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/95012825-1"
+  },
+  {
+   "url": "http://web.archive.org/web/20191004115220id_/https://sozd.duma.gov.ru/bill/95063785-1",
+   "file": "sources/attempts/sozd/95063785-1.txt",
+   "sha256": "2ccc79643c4bcde750bfe5e906b3bdc313bcd580b08c76c6997e0c01a8de493e",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/95063785-1"
+  },
+  {
+   "url": "http://web.archive.org/web/20191006164946id_/https://sozd.duma.gov.ru/bill/95068950-1",
+   "file": "sources/attempts/sozd/95068950-1.txt",
+   "sha256": "af6d311d626460b2a37d267d0763d5410711f417d862183a66c4435549dd0938",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/95068950-1"
+  },
+  {
+   "url": "http://web.archive.org/web/20200617145250id_/https://sozd.duma.gov.ru/bill/95700011-1",
+   "file": "sources/attempts/sozd/95700011-1.txt",
+   "sha256": "a242402a20e8a196de0a1ba2bda3c501f7514c85b95d603bbce161c4a2102ab2",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/95700011-1"
+  },
+  {
+   "url": "http://web.archive.org/web/20191004115149id_/https://sozd.duma.gov.ru/bill/95700014-1",
+   "file": "sources/attempts/sozd/95700014-1.txt",
+   "sha256": "f10e6f341a864f4d600cb1090774aff48e186cc7cb3105ddbea9b517a17c4336",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/95700014-1"
+  },
+  {
+   "url": "http://web.archive.org/web/20191004114814id_/https://sozd.duma.gov.ru/bill/95700015-1",
+   "file": "sources/attempts/sozd/95700015-1.txt",
+   "sha256": "2412d1a9411694448fec013781090fb836aa3107526626e5dd2dc71306f4e479",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/95700015-1"
+  },
+  {
+   "url": "http://web.archive.org/web/20191004114708id_/https://sozd.duma.gov.ru/bill/95700313-1",
+   "file": "sources/attempts/sozd/95700313-1.txt",
+   "sha256": "a4c097ad8eca113b887d2e1ec7fcdfa8b7cdf81a6399aac6d795072f8a21581a",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/95700313-1"
+  },
+  {
+   "url": "http://web.archive.org/web/20191006172526id_/https://sozd.duma.gov.ru/bill/96010833-2",
+   "file": "sources/attempts/sozd/96010833-2.txt",
+   "sha256": "6fa62fceca38705e9ec81f69b7c9455ad9cbf636744fa02622b2069cb316442f",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/96010833-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191006173027id_/https://sozd.duma.gov.ru/bill/96029090-2",
+   "file": "sources/attempts/sozd/96029090-2.txt",
+   "sha256": "eeccd306cd542b23396b9569a36a882396389be7f9f792ac1648cb3815bffaee",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/96029090-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191005113025id_/https://sozd.duma.gov.ru/bill/96700174-2",
+   "file": "sources/attempts/sozd/96700174-2.txt",
+   "sha256": "ca8fc2b6bc541b6d8d07e628e3865bb4d953262ccab8b5a7dd15c20f437b12eb",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/96700174-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191006172716id_/https://sozd.duma.gov.ru/bill/96901358-2",
+   "file": "sources/attempts/sozd/96901358-2.txt",
+   "sha256": "3ac7f028fa7ab27b748f54a26ee14049bfe53d9d06a2cc8677a447b799bb9841",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/96901358-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191005081409id_/https://sozd.duma.gov.ru/bill/98043149-2",
+   "file": "sources/attempts/sozd/98043149-2.txt",
+   "sha256": "d7e38f1b97b16f7cd4cb951f963dbb844410ec0408370d4e48f084d9ad96504c",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/98043149-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191005081406id_/https://sozd.duma.gov.ru/bill/98043155-2",
+   "file": "sources/attempts/sozd/98043155-2.txt",
+   "sha256": "be1f38b0a3b3cd5d0610520e4949d1068f1c3b7574182c0dd5ee5e63f036d9e6",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/98043155-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191005081359id_/https://sozd.duma.gov.ru/bill/98055249-2",
+   "file": "sources/attempts/sozd/98055249-2.txt",
+   "sha256": "cc40681a4460b9b1f882b8bb3780b4ade37a1dada3dfae2c936d16a9adebbeba",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/98055249-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191005081412id_/https://sozd.duma.gov.ru/bill/98055255-2",
+   "file": "sources/attempts/sozd/98055255-2.txt",
+   "sha256": "51916b58c98d846e5c28f3f17db13e5a394eb82239135e42f966eccc7340f608",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/98055255-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191007023844id_/https://sozd.duma.gov.ru/bill/98055257-2",
+   "file": "sources/attempts/sozd/98055257-2.txt",
+   "sha256": "40dfdcfe93fffd6b68637f67250cdfe002a36f76e8278293b1182cd83b90ae26",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/98055257-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191005081403id_/https://sozd.duma.gov.ru/bill/98055261-2",
+   "file": "sources/attempts/sozd/98055261-2.txt",
+   "sha256": "6ae1113cbce2b5f2e47f59db2a5411210383411db7cc3199b8892819038ef932",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/98055261-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191007023836id_/https://sozd.duma.gov.ru/bill/98055264-2",
+   "file": "sources/attempts/sozd/98055264-2.txt",
+   "sha256": "84c04d1f1dd512e937cfc4e512f2e63046b6881883acffb77788f3942553fc6d",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/98055264-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191007022118id_/https://sozd.duma.gov.ru/bill/98090457-2",
+   "file": "sources/attempts/sozd/98090457-2.txt",
+   "sha256": "9f844760d1bd117be6dfea1234682bb6668ddafe161ce33cd14c4ff88120a922",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/98090457-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20220401192804id_/https://sozd.duma.gov.ru/bill/98094934-2",
+   "file": "sources/attempts/sozd/98094934-2.txt",
+   "sha256": "9fa297ee8c9fedc0b1137969825bb569765e213ec21269de0f9d0730a38edd06",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/98094934-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191007023110id_/https://sozd.duma.gov.ru/bill/98102750-2",
+   "file": "sources/attempts/sozd/98102750-2.txt",
+   "sha256": "0adf8a205f8bd15879b4113a3db13da4285b538e5237ebf520f832e1530c2ba9",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/98102750-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191007022521id_/https://sozd.duma.gov.ru/bill/98700766-2",
+   "file": "sources/attempts/sozd/98700766-2.txt",
+   "sha256": "a90a27f1e44c1650015ead58c93c3ff5915c75f9ba5f96779212f3d5258c0358",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/98700766-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191006214621id_/https://sozd.duma.gov.ru/bill/99039592-2",
+   "file": "sources/attempts/sozd/99039592-2.txt",
+   "sha256": "00f72191f5f488083743f4b13af8df63079769debb52840acb62c13da2cf1b5e",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/99039592-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191006213153id_/https://sozd.duma.gov.ru/bill/99046639-2",
+   "file": "sources/attempts/sozd/99046639-2.txt",
+   "sha256": "e35d1f26806cc25e96cf99d5dde41a45356e9c81f528b99db0bffc40b6968fb9",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/99046639-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20210602192235id_/https://sozd.duma.gov.ru/bill/99059231-2",
+   "file": "sources/attempts/sozd/99059231-2.txt",
+   "sha256": "d7f8da37495f144bd19df039058b578f1ec693fc84a5224472d68a3031445186",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/99059231-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20210602192201id_/https://sozd.duma.gov.ru/bill/99059283-2",
+   "file": "sources/attempts/sozd/99059283-2.txt",
+   "sha256": "682dd5fb7dd3ae9eb8b3b28d69baa8fc85d817db507c36b5d8e15c9bc5f5f2b9",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/99059283-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191005113011id_/https://sozd.duma.gov.ru/bill/99065866-2",
+   "file": "sources/attempts/sozd/99065866-2.txt",
+   "sha256": "9172613be8568243ee1af85c161f66b4b10d94546b7c6504fa454bf9d3120623",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/99065866-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20210602191926id_/https://sozd.duma.gov.ru/bill/99085645-2",
+   "file": "sources/attempts/sozd/99085645-2.txt",
+   "sha256": "65dea69a19cb8861f821fed6d8d07c67e360179960c9cf8f7aa4632502d3b556",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/99085645-2"
+  },
+  {
+   "url": "http://web.archive.org/web/20191005112946id_/https://sozd.duma.gov.ru/bill/99091057-2",
+   "file": "sources/attempts/sozd/99091057-2.txt",
+   "sha256": "dba7005da6bac933a1901380de824fe8e97b5e04c7c6c8b746a5eaadf7176dad",
+   "retrieved": 20261210,
+   "note": "trimmed text extract (title, passport, events) of the archived SOZD page https://sozd.duma.gov.ru/bill/99091057-2"
+  },
+  {
+   "url": "http://api.duma.gov.ru/api/search.rss?page=1&sort=date",
+   "file": "sources/attempts/api/all_latest_p1.rss",
+   "sha256": "221aa93663841d98f4eba45a4fcdaa1f59836a8fb90c230b4ceb0db7ce287777",
+   "retrieved": 20261210,
+   "note": "newest bills in the public RSS search (shows where the feed ends)"
+  },
+  {
+   "url": "http://api.duma.gov.ru/api/search.rss?law_type=40&page=1&sort=date",
+   "file": "sources/attempts/api/law_type40.rss",
+   "sha256": "24eb1eced87e6622bdd7fa7259489711ec94e4607c0d129ffd46a1b824fb102f",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://api.duma.gov.ru/api/search.rss?law_type=41&page=1&sort=date",
+   "file": "sources/attempts/api/law_type41.rss",
+   "sha256": "72780bd68812688cffab681cd111f2a68a2fce8621bf9e43ae1b386e173dc917",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://api.duma.gov.ru/api/search.rss?name=%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%B8&page=1&sort=date",
+   "file": "sources/attempts/api/name_Konstitucii_p1.rss",
+   "sha256": "74f74370dcbe29830cd26aa7c53c8df66d0cb6e833aaa82bf332d22e2caaf8f1",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://api.duma.gov.ru/api/search.rss?name=%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%B8&page=2&sort=date",
+   "file": "sources/attempts/api/name_Konstitucii_p2.rss",
+   "sha256": "12da5efe052b6561312ae9dd1d05dc710c7343489e20eb6f0942e82f2ca0c8e9",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://api.duma.gov.ru/api/search.rss?name=%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%B8&page=3&sort=date",
+   "file": "sources/attempts/api/name_Konstitucii_p3.rss",
+   "sha256": "c949776d1cf58928511b3e968f46bd0d90d247f90afd6acf950252d0f8a8420b",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://api.duma.gov.ru/api/search.rss?name=%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%B8&page=4&sort=date",
+   "file": "sources/attempts/api/name_Konstitucii_p4.rss",
+   "sha256": "dff151eb23ad9ae023e3f2ccb8f77b5303978454fa956a7896212a979c65bcf7",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://api.duma.gov.ru/api/search.rss?name=%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%B8&page=5&sort=date",
+   "file": "sources/attempts/api/name_Konstitucii_p5.rss",
+   "sha256": "c2da175871df4221a84ac86861c9ef01bfa37f52fd90b0bcd8d99f61f1b30827",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://api.duma.gov.ru/api/search.rss?name=%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%B8&page=6&sort=date",
+   "file": "sources/attempts/api/name_Konstitucii_p6.rss",
+   "sha256": "818ef46c6beee9da0680fa08496fff837807002a6cd09a5f52f2f29d1e6ac0e6",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://api.duma.gov.ru/api/search.rss?name=%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%B8&page=7&sort=date",
+   "file": "sources/attempts/api/name_Konstitucii_p7.rss",
+   "sha256": "913407d8cac0e783eeadea8a2fbf0737d93c8ff0f3bc414c1687fe2fdf4966f2",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://api.duma.gov.ru/api/search.rss?name=%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5&page=1&sort=date",
+   "file": "sources/attempts/api/name_popravke_p1.rss",
+   "sha256": "98fe94cfd2504eb35afc3db5be469a200dab5fbbe745e267c39aa8786b081e4e",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://api.duma.gov.ru/api/search.rss?name=%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5&page=2&sort=date",
+   "file": "sources/attempts/api/name_popravke_p2.rss",
+   "sha256": "28a43271f249b7d06b445ea85d12294c033fe03d045f433aab18b45f7b7b21d9",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://api.duma.gov.ru/api/search.rss?name=%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5&page=3&sort=date",
+   "file": "sources/attempts/api/name_popravke_p3.rss",
+   "sha256": "95a4e434a228c00d06496554dd47126384a7bfb1fa6cddbd85a82987a206c34e",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://api.duma.gov.ru/api/search.rss?name=%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D0%BA&page=1&sort=date",
+   "file": "sources/attempts/api/name_popravok_p1.rss",
+   "sha256": "f4755c2c4a5ec6133241534fbb5d2cfc2fc0e9812bfb9ee1ba24951a21c84275",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/3947738/chapter/1cafb24d049dcd1e7707a22d98e9858f/",
+   "file": "sources/attempts/garant/3947738_1cafb24d049dcd1e7707a22d98e9858f.html",
+   "sha256": "f5de6c1097eeb1c0be10186244cdce4db4a6c9b499dc67ef42d4abad874a52e6",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/3947738/chapter/5ac206a89ea76855804609cd950fcaf7/",
+   "file": "sources/attempts/garant/3947738_5ac206a89ea76855804609cd950fcaf7.html",
+   "sha256": "830d99d131efe0a24e87e494fd5649b6ba9f80d41cad8c26a68c07dac9a96dea",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/3947738/chapter/741609f9002bd54a24e5c49cb5af953b/",
+   "file": "sources/attempts/garant/3947738_741609f9002bd54a24e5c49cb5af953b.html",
+   "sha256": "fab9c17eb30b3890661e5f11bc312d1f5c50b96f3e77fafb5ae34967a247fa96",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/57710380/chapter/1cafb24d049dcd1e7707a22d98e9858f/",
+   "file": "sources/attempts/garant/57710380_1cafb24d049dcd1e7707a22d98e9858f.html",
+   "sha256": "1092ed44812ca241d366c0f333fee35621e200da962ff201ffddaa892f6a5422",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/57710380/chapter/741609f9002bd54a24e5c49cb5af953b/",
+   "file": "sources/attempts/garant/57710380_741609f9002bd54a24e5c49cb5af953b.html",
+   "sha256": "44d5a0965e42e15935ec5a48311f082ed1407207fdc618e67145982386df8299",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/57712625/chapter/1cafb24d049dcd1e7707a22d98e9858f/",
+   "file": "sources/attempts/garant/57712625_1cafb24d049dcd1e7707a22d98e9858f.html",
+   "sha256": "796b978e9461c1de540fe5e21cf04b412408d192d2e7e246b88b5e03d5d56437",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/57712625/chapter/741609f9002bd54a24e5c49cb5af953b/",
+   "file": "sources/attempts/garant/57712625_741609f9002bd54a24e5c49cb5af953b.html",
+   "sha256": "1d8a9bbae1de29bedfeac58dbd74c51a339290296f9e7511ba92f5996d887211",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/3104363/",
+   "file": "sources/attempts/garant/law_3104363.html",
+   "sha256": "6a424b82a87acde4fc16964b04f4c6a5083b9068c3df53105e98f3bbadd642c7",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/3104387/",
+   "file": "sources/attempts/garant/law_3104387.html",
+   "sha256": "126155518fcf03dce4aba4f469359cc907f3f56afeccfd106b91f5e6edb538cc",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/3105146/",
+   "file": "sources/attempts/garant/law_3105146.html",
+   "sha256": "13cdd6029ed3bdac95d89ffe95cfea9f167ab050d325b7b64fda6a15617f4b66",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/3105158/",
+   "file": "sources/attempts/garant/law_3105158.html",
+   "sha256": "69c921c946b8aa65af7fe07965ce00bacdbef768a5924e17cfd563c46decefb0",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/3105162/",
+   "file": "sources/attempts/garant/law_3105162.html",
+   "sha256": "fe3ddf7091771d9180fdba538fc7a2f61c222135d57fa36366750b33b9a34c34",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/3105366/",
+   "file": "sources/attempts/garant/law_3105366.html",
+   "sha256": "c8405d00933781a04ec75bfa02bf5d597a82cdd300d076db39cfcd2fd6a1191e",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/3110046/",
+   "file": "sources/attempts/garant/law_3110046.html",
+   "sha256": "411d1797cf1ef32e8bd20fb61b4076304b6cf23b028523db86e576251d449300",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/3935522/",
+   "file": "sources/attempts/garant/law_3935522.html",
+   "sha256": "85c043fb0d33b566419c1e048a56d7f913d7fe2a25e85ea58973dba44361301f",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/3935622/",
+   "file": "sources/attempts/garant/law_3935622.html",
+   "sha256": "4403ca8ac0f5b1802d193d1a051d1d46228e3464f71fbb95dc6a091d38ddeace",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/3947738/",
+   "file": "sources/attempts/garant/law_3947738.html",
+   "sha256": "270f1ba805ac7b0ac4df3459687c7d5ec3383a135d097f6280de794241553130",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/3947745/",
+   "file": "sources/attempts/garant/law_3947745.html",
+   "sha256": "0508e665768f3905002ff853f53a4be7c356d4bb7100b1cb81fa96c9408fee3b",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/3947749/",
+   "file": "sources/attempts/garant/law_3947749.html",
+   "sha256": "d581886cb6a4d3638b1d086ee427c10df2dce3cd5087f4f5a412eb41cda207b8",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/4089805/",
+   "file": "sources/attempts/garant/law_4089805.html",
+   "sha256": "1de4b52afecca67c2641888e10a25442ed7220a95648e2b90799a2cfc6cec3ee",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/55058483/",
+   "file": "sources/attempts/garant/law_55058483.html",
+   "sha256": "619aa85d004c83235e6b6f7cb170150a8001b091820a1e2002f212e04f61fa2e",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/57710380/",
+   "file": "sources/attempts/garant/law_57710380.html",
+   "sha256": "cfeedd2223cce0eb407aff92009c693203a2142951e91c6d3f183577741d7bd5",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/57712625/",
+   "file": "sources/attempts/garant/law_57712625.html",
+   "sha256": "192aec1934568acfb5fa53d91610ef73c347fd2d9c13a652632c85e65bcc12e3",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/law/",
+   "file": "sources/attempts/garant/law_index.html",
+   "sha256": "81d71c6cf22f5423a26d03980f5af6970956d04caf331c4a48bde5bb7aa8286f",
+   "retrieved": 20261210,
+   "note": "garant list of amendment bills (cp1251)"
+  },
+  {
+   "url": "https://constitution.garant.ru/main/law_const/194633/",
+   "file": "sources/attempts/garant/lc_194633.html",
+   "sha256": "3dfa8649573199cac9b6ab5b2df5bed67f63aee554813b8a41d1f9b40403d6a7",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/main/law_const/194633/chapter/1cafb24d049dcd1e7707a22d98e9858f/",
+   "file": "sources/attempts/garant/lc_194633_1cafb24d049dcd1e7707a22d98e9858f.html",
+   "sha256": "ab295bd3dda341574dd64f8ec118805449594f8042ed80b9a72a915a5d3a5af5",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/main/law_const/194633/chapter/741609f9002bd54a24e5c49cb5af953b/",
+   "file": "sources/attempts/garant/lc_194633_741609f9002bd54a24e5c49cb5af953b.html",
+   "sha256": "b8e5feb4e262c50329f80e0b68466b0631c7b5328f52cb1c82f70b4a9a56cafa",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/main/law_const/194634/",
+   "file": "sources/attempts/garant/lc_194634.html",
+   "sha256": "1ee247a5dcc39cd637313affbcb1ded5a731a3a997be80316fad2c9099b0dcbb",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/main/law_const/194634/chapter/1cafb24d049dcd1e7707a22d98e9858f/",
+   "file": "sources/attempts/garant/lc_194634_1cafb24d049dcd1e7707a22d98e9858f.html",
+   "sha256": "8ada01b3e32ac3e212bcb78de89be2deab088cb2aabafa363c1aa771876d498d",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/main/law_const/194634/chapter/741609f9002bd54a24e5c49cb5af953b/",
+   "file": "sources/attempts/garant/lc_194634_741609f9002bd54a24e5c49cb5af953b.html",
+   "sha256": "327620ddabdea3ca6a68674d1b6a03b606674decd490086f80d28afbf98c8e77",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/main/law_const/70583580/",
+   "file": "sources/attempts/garant/lc_70583580.html",
+   "sha256": "c88b433d71ce19ce46dce19836a2806899734f07efde605813fa4edcc2a5fdbb",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/main/law_const/70583580/chapter/1cafb24d049dcd1e7707a22d98e9858f/",
+   "file": "sources/attempts/garant/lc_70583580_1cafb24d049dcd1e7707a22d98e9858f.html",
+   "sha256": "f0680bcd9befec57e1e15b503d86263071162fccd11079df651719fcec04f8c4",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/main/law_const/70583580/chapter/741609f9002bd54a24e5c49cb5af953b/",
+   "file": "sources/attempts/garant/lc_70583580_741609f9002bd54a24e5c49cb5af953b.html",
+   "sha256": "be514f5fd3b5bcfe8f5a96547e13a4f2f0543bb275fa814f6ddc31c0a0c90980",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/main/law_const/70699880/",
+   "file": "sources/attempts/garant/lc_70699880.html",
+   "sha256": "86d38fbef7b0a2a6f60dfcb815e895b73303f2a247162e509d6e9faad26568b6",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/main/law_const/70699880/chapter/1cafb24d049dcd1e7707a22d98e9858f/",
+   "file": "sources/attempts/garant/lc_70699880_1cafb24d049dcd1e7707a22d98e9858f.html",
+   "sha256": "d35d721fba4b2ea6566a72e55f7c11a20ac7852ad163a117da42af8676ed1a62",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/main/law_const/70699880/chapter/741609f9002bd54a24e5c49cb5af953b/",
+   "file": "sources/attempts/garant/lc_70699880_741609f9002bd54a24e5c49cb5af953b.html",
+   "sha256": "8bb36f211dd5d28e37c7d74ed487bc209ccac24121a7e25b136e8914f169eacb",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/main/law_const/73742836/",
+   "file": "sources/attempts/garant/lc_73742836.html",
+   "sha256": "73243dc570ddf364b7b855aec8baa20c4ade350a18f88976e7afd97eb54ad418",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/main/law_const/73742836/chapter/1cafb24d049dcd1e7707a22d98e9858f/",
+   "file": "sources/attempts/garant/lc_73742836_1cafb24d049dcd1e7707a22d98e9858f.html",
+   "sha256": "c2e611de9adb113a01cbce3456bec6a2f2f93d797f7049f196b8c6106a058a49",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/main/law_const/73742836/chapter/5ac206a89ea76855804609cd950fcaf7/",
+   "file": "sources/attempts/garant/lc_73742836_5ac206a89ea76855804609cd950fcaf7.html",
+   "sha256": "bd19c9c12d643b806450ce8ba997161f7b9b6208be6d559dd6111a8570e4d4ca",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://constitution.garant.ru/main/law_const/73742836/chapter/741609f9002bd54a24e5c49cb5af953b/",
+   "file": "sources/attempts/garant/lc_73742836_741609f9002bd54a24e5c49cb5af953b.html",
+   "sha256": "36124eb211ba9d96b66f6948417af4ce701b6bf29f07ccd55b827fde9bad93b4",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/1063/",
+   "file": "sources/attempts/transcript/chronicle_node1063.html",
+   "sha256": "8c1fe94ead0fcb0dab437c990a164f5d095adc52b573509a5d1939f9d4d97d9a",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/1070/",
+   "file": "sources/attempts/transcript/chronicle_node1070.html",
+   "sha256": "218cd33cdef9cf28cb25bcc7ebffe66a3dc633c2c5f0d74a6ca78c52f993db40",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/1347/",
+   "file": "sources/attempts/transcript/chronicle_node1347.html",
+   "sha256": "1d3780edbe23231974f9ed086bf8cd441554c7dc9d220a8d4b08aadeb483f8cf",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/1364/",
+   "file": "sources/attempts/transcript/chronicle_node1364.html",
+   "sha256": "a48149a48ec34f4f4334ebf6deb02075551aa84fb7b923e2be6f9910de620d9a",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/1478/",
+   "file": "sources/attempts/transcript/chronicle_node1478.html",
+   "sha256": "8b61f8a307c8cf9309d7903fb4035efaf943958f22c348db2582e4ff400a9b4a",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/2272/",
+   "file": "sources/attempts/transcript/chronicle_node2272.html",
+   "sha256": "ce5c6fab6fabd0ba3afd34bd519a743fd1ab2c38ab995ebdaffdae678edf6e25",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/2316/",
+   "file": "sources/attempts/transcript/chronicle_node2316.html",
+   "sha256": "e5efb5d2e0eebdacc4a2c2e1e84746bcc23b1eee3295702adec922c1c6feae71",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/2490/",
+   "file": "sources/attempts/transcript/chronicle_node2490.html",
+   "sha256": "fbf53ee648b578e981a02c23026b12a4ef07d313f3f28b7a1e11a24037e1ca1d",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/3033/",
+   "file": "sources/attempts/transcript/chronicle_node3033.html",
+   "sha256": "effe27c6816d1de5c23d0e9be34415dfefa208f34d874b8f838439e924ced985",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/3043/",
+   "file": "sources/attempts/transcript/chronicle_node3043.html",
+   "sha256": "5ce32f4b712f05f167277a03e40c2d364b093f831b04177a076d863cd9d15bc3",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/3110/",
+   "file": "sources/attempts/transcript/chronicle_node3110.html",
+   "sha256": "4bde2f49e0c26484dcced287b8aaef204bd150ef008b60cc0c235e295b4812b9",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/3387/",
+   "file": "sources/attempts/transcript/chronicle_node3387.html",
+   "sha256": "84b82b59dfe135f1421ab8938d9301941050e1cae61312077fb14a859549d63a",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/3400/",
+   "file": "sources/attempts/transcript/chronicle_node3400.html",
+   "sha256": "6df74cc4c0d90403b3acb362f9e98b61204e0921a7e48d3e217facfce6147f24",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/3952/",
+   "file": "sources/attempts/transcript/chronicle_node3952.html",
+   "sha256": "315b3ad54766bc15da2b0aa0857d0fccff621bb4919229ccf8aebada25d790f6",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/3964/",
+   "file": "sources/attempts/transcript/chronicle_node3964.html",
+   "sha256": "091e7348b402b8dc755ef89dc17b1949a2687215a17099b6c6a049a981801836",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/3968/",
+   "file": "sources/attempts/transcript/chronicle_node3968.html",
+   "sha256": "31bda518f105cf4dd7810046957e47f8293811c95fc7f17912f01a42ffc49978",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/4015/",
+   "file": "sources/attempts/transcript/chronicle_node4015.html",
+   "sha256": "7deafff4203a737f02ef91e0ec85d3999179247ac0ad3df66b542c3b863dff77",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/4079/",
+   "file": "sources/attempts/transcript/chronicle_node4079.html",
+   "sha256": "665739699fab87a5be92a0cd2fe3c72b6016b50b834c850f0affbdb3151769f1",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/4091/",
+   "file": "sources/attempts/transcript/chronicle_node4091.html",
+   "sha256": "905f8f51019a0d28cde6e5dbc55eb310e44c00a5a64c5c1f649c9e3a6ded8b73",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/4094/",
+   "file": "sources/attempts/transcript/chronicle_node4094.html",
+   "sha256": "ead4dbf74c483e3c9d88115281661cd4c4c9bfa5eab3c38bc595da72fa8bbcf4",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/4158/",
+   "file": "sources/attempts/transcript/chronicle_node4158.html",
+   "sha256": "45d3d14d10099ff1459bbef52e72c24dfb304988ceb047303d743e2aa6323849",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/4167/",
+   "file": "sources/attempts/transcript/chronicle_node4167.html",
+   "sha256": "cc087a63f763dd1722bfcd0bf03baf74834a906af6bc916b7b3ab0761063c77d",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/443/",
+   "file": "sources/attempts/transcript/chronicle_node443.html",
+   "sha256": "dd30b9daefb4bcfb903b5d0e45d7cf607a8053df73eeba6c3332a337e0ab0c82",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/446/",
+   "file": "sources/attempts/transcript/chronicle_node446.html",
+   "sha256": "6958e3c0729208f29402fd63b35a7caf93ce66ec1343e6f311eae8ad034aaf24",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/449/",
+   "file": "sources/attempts/transcript/chronicle_node449.html",
+   "sha256": "db0b926e42c786740a82d9a14246298768a93f7e6c1b4ddd81427107d6462474",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/4542/",
+   "file": "sources/attempts/transcript/chronicle_node4542.html",
+   "sha256": "3c706953e0ca4b44873e31100a4b27e4014ad0cec8653fc3dc0c2a2ca0399674",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/5382/",
+   "file": "sources/attempts/transcript/chronicle_node5382.html",
+   "sha256": "553c5e4bec9d0f6ad7bec3bd93779f91b70b484efc2278973b3c708939a8e8ff",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/5422/",
+   "file": "sources/attempts/transcript/chronicle_node5422.html",
+   "sha256": "385d3942d98e1b125af582d5e1b8b49858e9837f9a38cd2ea31f4974b53ede42",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/node/5428/",
+   "file": "sources/attempts/transcript/chronicle_node5428.html",
+   "sha256": "a2d1d0eff515990a309510803f19b1a4f8a4ae9b8578995376c8366293ee0f2e",
+   "retrieved": 20261210
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=0&doctype=2&phrase1=%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5+%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%B8&PAGEN_1=1",
+   "file": "sources/attempts/transcript/search_chronicles_popravke_p1.html",
+   "sha256": "a681ea3d19c0dd249d4ba7b47f4e9e6205f272d19b968c87357d4cc2cc570c73",
+   "retrieved": 20261210,
+   "note": "all-time search of plenary chronicles"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=0&doctype=2&phrase1=%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5+%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%B8&PAGEN_1=2",
+   "file": "sources/attempts/transcript/search_chronicles_popravke_p2.html",
+   "sha256": "8d26cd518078e326798bcd82134d41d33e938f72d5729e341029db3c8f76eed0",
+   "retrieved": 20261210,
+   "note": "all-time search of plenary chronicles"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=0&doctype=2&phrase1=%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5+%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%B8&PAGEN_1=3",
+   "file": "sources/attempts/transcript/search_chronicles_popravke_p3.html",
+   "sha256": "2836da1ed277bfeb93402834c0065234e324b2bd9f32b4f17988a974fe32b2bd",
+   "retrieved": 20261210,
+   "note": "all-time search of plenary chronicles"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=0&doctype=2&phrase1=%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5+%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%86%D0%B8%D0%B8&PAGEN_1=4",
+   "file": "sources/attempts/transcript/search_chronicles_popravke_p4.html",
+   "sha256": "baf451d866ee6b470ad45c7a854a7f0842bd019a3b989a916fe4080853388850",
+   "retrieved": 20261210,
+   "note": "all-time search of plenary chronicles"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=5368&doctype=3&phrase1=%22%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5+%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0+%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9+%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8+%D0%BE+%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5%22",
+   "file": "sources/attempts/transcript/search_stenograms_sess5368.html",
+   "sha256": "808ce1e5afe685a7610d486a5d8ed06924886b250268f54b0e01b940639b76c5",
+   "retrieved": 20261210,
+   "note": "phrase search of plenary stenograms of one session"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=5503&doctype=3&phrase1=%22%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5+%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0+%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9+%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8+%D0%BE+%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5%22",
+   "file": "sources/attempts/transcript/search_stenograms_sess5503.html",
+   "sha256": "01b65bb9c0ca952a61c98f274cbf008bc7950e5ff3a9e6ed70d061fb9df00913",
+   "retrieved": 20261210,
+   "note": "phrase search of plenary stenograms of one session"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=5579&doctype=3&phrase1=%22%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5+%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0+%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9+%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8+%D0%BE+%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5%22",
+   "file": "sources/attempts/transcript/search_stenograms_sess5579.html",
+   "sha256": "9210845d38a686dd76f47c892e87df46696237174d22b28009e9cb81a0f68ff6",
+   "retrieved": 20261210,
+   "note": "phrase search of plenary stenograms of one session"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=5687&doctype=3&phrase1=%22%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5+%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0+%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9+%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8+%D0%BE+%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5%22",
+   "file": "sources/attempts/transcript/search_stenograms_sess5687.html",
+   "sha256": "406dd3e2e8e6224ac88be0221c48fabb689ced37b0e27783125e6a6b149e8a11",
+   "retrieved": 20261210,
+   "note": "phrase search of plenary stenograms of one session"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=5767&doctype=3&phrase1=%22%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5+%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0+%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9+%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8+%D0%BE+%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5%22",
+   "file": "sources/attempts/transcript/search_stenograms_sess5767.html",
+   "sha256": "9b3eebe4a0a0364c7be100bc498ea2dda3eba734c81ce74df36d9553e31132f5",
+   "retrieved": 20261210,
+   "note": "phrase search of plenary stenograms of one session"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=5888&doctype=3&phrase1=%22%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5+%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0+%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9+%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8+%D0%BE+%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5%22",
+   "file": "sources/attempts/transcript/search_stenograms_sess5888.html",
+   "sha256": "a7715d6c21a9dfc636f4197d8db19b4033b9fda58b8c70514ee3d70227147916",
+   "retrieved": 20261210,
+   "note": "phrase search of plenary stenograms of one session"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=5983&doctype=3&phrase1=%22%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5+%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0+%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9+%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8+%D0%BE+%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5%22",
+   "file": "sources/attempts/transcript/search_stenograms_sess5983.html",
+   "sha256": "7a060d65951487038a660342a72f9812087a0569395ed747ceef3a1920ad05c7",
+   "retrieved": 20261210,
+   "note": "phrase search of plenary stenograms of one session"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=6171&doctype=3&phrase1=%22%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5+%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0+%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9+%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8+%D0%BE+%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5%22",
+   "file": "sources/attempts/transcript/search_stenograms_sess6171.html",
+   "sha256": "c44c812016f2a7e9d36fefff42032bebe1e828b77348a3458f42a53a0a3918c0",
+   "retrieved": 20261210,
+   "note": "phrase search of plenary stenograms of one session"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=6285&doctype=3&phrase1=%22%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5+%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0+%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9+%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8+%D0%BE+%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5%22",
+   "file": "sources/attempts/transcript/search_stenograms_sess6285.html",
+   "sha256": "49e8de9ddd31dd0b3d2f52f09e30a856724672d9ed6e8031d466d3803a2993dd",
+   "retrieved": 20261210,
+   "note": "phrase search of plenary stenograms of one session"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=6438&doctype=3&phrase1=%22%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5+%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0+%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9+%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8+%D0%BE+%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5%22",
+   "file": "sources/attempts/transcript/search_stenograms_sess6438.html",
+   "sha256": "9ae4e415299c0bd8cfa9c40c5a7d629c559078f9e2f4a3644d7c839cd614f4e1",
+   "retrieved": 20261210,
+   "note": "phrase search of plenary stenograms of one session"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=6527&doctype=3&phrase1=%22%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5+%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0+%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9+%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8+%D0%BE+%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5%22",
+   "file": "sources/attempts/transcript/search_stenograms_sess6527.html",
+   "sha256": "bd18d15932b905eff2daae535934e94a18fea6adf44db8ff0c717f495852d14a",
+   "retrieved": 20261210,
+   "note": "phrase search of plenary stenograms of one session"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=6669&doctype=3&phrase1=%22%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5+%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0+%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9+%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8+%D0%BE+%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5%22",
+   "file": "sources/attempts/transcript/search_stenograms_sess6669.html",
+   "sha256": "84d54c7a0fa672c011b7bb78d48bd0816bc93058a560d34f5f61b23d9c6d9326",
+   "retrieved": 20261210,
+   "note": "phrase search of plenary stenograms of one session"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=6759&doctype=3&phrase1=%22%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5+%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0+%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9+%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8+%D0%BE+%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5%22",
+   "file": "sources/attempts/transcript/search_stenograms_sess6759.html",
+   "sha256": "9d2208fa4c113b8163309b2d359d01f6bf1b62dfc43fe90a74408ddffbd41a9c",
+   "retrieved": 20261210,
+   "note": "phrase search of plenary stenograms of one session"
+  },
+  {
+   "url": "http://transcript.duma.gov.ru/search/?sessid=6875&doctype=3&phrase1=%22%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5+%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0+%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9+%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8+%D0%BE+%D0%BF%D0%BE%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B5%22",
+   "file": "sources/attempts/transcript/search_stenograms_sess6875.html",
+   "sha256": "de4209ddb7599bd21c5549e6e1f7ebbf23bfd723f5c9ce6c6faab228ea058101",
+   "retrieved": 20261210,
+   "note": "phrase search of plenary stenograms of one session"
+  },
+  {
+   "url": "https://www.nbchr.ru/virt_konst/history009.html",
+   "file": "sources/attempts/misc/nbchr_history009.html",
+   "sha256": "01159e620537f88596811308a7941e58bf7c707cb1d6b8f0252b9660038d57dd",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://rapsinews.ru/legislation_publication/20190207/294696263.html",
+   "file": "sources/attempts/misc/rapsinews_20190207.html",
+   "sha256": "a2b6192a806587d09c5953ff048cd9a0ee85f7a1db9304956ef480d099a7b636",
+   "retrieved": 20261210
+  },
+  {
+   "url": "https://github.com/data-dumaGovRu/vote/tree/b9f6118273703c24a4775523e334b632b81376b3/poll",
+   "file": "sources/attempts/misc/votes_amendment_bills.tsv",
+   "sha256": "17ce9457a134f6f88316fbe82777f289fee63cc41b8d42a413bb17c5d1206dfa",
+   "retrieved": 20261210,
+   "note": "filtered extract of the vote dump (titles with Конституц and поправк), made by this task"
+  }
+ ],
+ "bills": [
+  {
+   "number": "95012825-1",
+   "convocation": 1,
+   "introduced": "1995-02-24",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Московская областная Дума"
+   },
+   "title": "О поправках к статьям 83, 102, 103, 110 Конституции Российской Федерации",
+   "form": "Федеральный конституционный закон",
+   "articles": [
+    "83",
+    "102",
+    "103",
+    "110"
+   ],
+   "fate": "returned",
+   "fate_date": "2003-04-08",
+   "decisive_event": "возвращен инициатору Советом ГД 08.04.2003 (протокол 167, п.94)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/95012825-1",
+    "archived": "http://web.archive.org/web/20191004114724id_/https://sozd.duma.gov.ru/bill/95012825-1",
+    "file": "sources/attempts/sozd/95012825-1.txt",
+    "quote": "08.04.2003 ... 167, п.94 вернуть законопроект субъекту права законодательной инициативы для выполнения требований Конституции Российской Федерации и Регламента Государственной Думы"
+   },
+   "status": "confirmed"
+  },
+  {
+   "number": "95700313-1",
+   "convocation": 1,
+   "introduced": "1995-03-23",
+   "initiator": {
+    "kind": "federation_council",
+    "as_given": "Совет Федерации"
+   },
+   "title": "О внесении поправок к частям 3 и 4 статьи 105 Конституции Российской Федерации",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "105 ч.3",
+    "105 ч.4"
+   ],
+   "fate": "no_decision",
+   "fate_date": "1998-05-20",
+   "decisive_event": "последнее событие в СОЗД: 20.05.1998 профильный комитет решил представить законопроект в Совет ГД; решения палаты в СОЗД нет",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/95700313-1",
+    "archived": "http://web.archive.org/web/20191004114708id_/https://sozd.duma.gov.ru/bill/95700313-1",
+    "file": "sources/attempts/sozd/95700313-1.txt",
+    "quote": "О внесении поправок к частям 3 и 4 статьи 105 Конституции Российской Федерации ... Субъект права законодательной инициативы: Совет Федерации"
+   },
+   "status": "unverified",
+   "other_sources": [
+    {
+     "file": "sources/attempts/garant/law_3935522.html",
+     "quote": "Внести в Государственную Думу Федерального Собрания Российской Федерации проект федерального конституционного закона \"О поправках к частям 3 и 4 статьи 105 Конституции Российской Федерации\" ... 17 декабря 1994 года N 306-I СФ"
+    },
+    {
+     "file": "sources/attempts/api/law_type41.rss"
+    }
+   ],
+   "notes": "Внесен постановлением СФ от 17.12.1994 N 306-I СФ. Та же поправка снова зарегистрирована 20.05.1998 как 98043155-2 и отклонена 14.10.1998; вероятно, этот номер так и остался без решения (unverified)."
+  },
+  {
+   "number": "95700011-1",
+   "convocation": 1,
+   "introduced": "1995-06-07",
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "Депутат Государственной Думы В.Н.Мананников",
+    "disputed": true
+   },
+   "title": "Об исключении пункта \"ж\" из статьи 83 Конституции Российской Федерации",
+   "form": "Федеральный конституционный закон",
+   "articles": [
+    "83 п.\"ж\""
+   ],
+   "fate": "rejected",
+   "fate_date": "2003-04-24",
+   "decisive_event": "отклонен в первом чтении 24.04.2003 (постановление 3938-III ГД)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/95700011-1",
+    "archived": "http://web.archive.org/web/20200617145250id_/https://sozd.duma.gov.ru/bill/95700011-1",
+    "file": "sources/attempts/sozd/95700011-1.txt",
+    "quote": "24.04.2003 ... 3938-III ГД отклонить законопроект"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "2003-04-24",
+     "question": "первое чтение",
+     "for": 0,
+     "against": 5,
+     "abstain": 1,
+     "source": "sources/attempts/transcript/chronicle_node1478.html"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/garant/law_index.html",
+     "quote": "Проект федерального конституционного закона N 95700011-1 \"Об исключении пункта \"ж\" из ст.83 Конституции Российской Федерации\" (внесен депутатом СФ А.П.Мананниковым)"
+    }
+   ],
+   "notes": "Источники расходятся: СОЗД называет инициатора \"Депутат Государственной Думы В.Н.Мананников\", Гарант \"депутат СФ А.П.Мананников\"."
+  },
+  {
+   "number": "95700014-1",
+   "convocation": 1,
+   "introduced": "1995-07-09",
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "Депутаты Государственной Думы",
+    "names": [
+     "Э.А.Пащенко"
+    ]
+   },
+   "title": "О поправке к статье 135 Конституции Российской Федерации",
+   "form": "Федеральный конституционный закон",
+   "articles": [
+    "135"
+   ],
+   "fate": "rejected",
+   "fate_date": "2003-04-24",
+   "decisive_event": "отклонен в первом чтении 24.04.2003 (постановление 3939-III ГД)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/95700014-1",
+    "archived": "http://web.archive.org/web/20191004115149id_/https://sozd.duma.gov.ru/bill/95700014-1",
+    "file": "sources/attempts/sozd/95700014-1.txt",
+    "quote": "24.04.2003 ... 3939-III ГД отклонить законопроект"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "2003-04-24",
+     "question": "первое чтение",
+     "for": 0,
+     "against": 3,
+     "abstain": 0,
+     "source": "sources/attempts/transcript/chronicle_node1478.html"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node1478.html",
+     "quote": "внесен депутатом Государственной Думы первого созыва Э. А. Пащенко"
+    }
+   ]
+  },
+  {
+   "number": "95700015-1",
+   "convocation": 1,
+   "introduced": "1995-07-09",
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "Депутаты Государственной Думы",
+    "names": [
+     "Э.А.Пащенко"
+    ]
+   },
+   "title": "О поправке к статье 96 Конституции Российской Федерации",
+   "form": "Федеральный конституционный закон",
+   "articles": [
+    "96"
+   ],
+   "fate": "rejected",
+   "fate_date": "2003-04-24",
+   "decisive_event": "отклонен в первом чтении 24.04.2003 (постановление 3940-III ГД)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/95700015-1",
+    "archived": "http://web.archive.org/web/20191004114814id_/https://sozd.duma.gov.ru/bill/95700015-1",
+    "file": "sources/attempts/sozd/95700015-1.txt",
+    "quote": "24.04.2003 ... 3940-III ГД отклонить законопроект"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "2003-04-24",
+     "question": "первое чтение",
+     "for": 0,
+     "against": 5,
+     "abstain": 0,
+     "source": "sources/attempts/transcript/chronicle_node1478.html"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node1478.html",
+     "quote": "внесен депутатом Государственной Думы первого созыва Э. А. Пащенко"
+    }
+   ],
+   "notes": "Гарант помечает законопроект как \"снят с рассмотрения\"; СОЗД и хроника показывают отклонение."
+  },
+  {
+   "number": "95063785-1",
+   "convocation": 1,
+   "introduced": "1995-11-08",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Алтайское краевое Законодательное Собрание"
+   },
+   "title": "О внесении поправки в статью 29 Конституции Российской Федерации",
+   "form": "Федеральный закон",
+   "articles": [
+    "29"
+   ],
+   "fate": "withdrawn_from_consideration",
+   "fate_date": "2003-04-08",
+   "decisive_event": "снят с рассмотрения ГД решением Совета ГД 08.04.2003 (протокол 167, п.92)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/95063785-1",
+    "archived": "http://web.archive.org/web/20191004115220id_/https://sozd.duma.gov.ru/bill/95063785-1",
+    "file": "sources/attempts/sozd/95063785-1.txt",
+    "quote": "08.04.2003 ... 167, п.92 снять законопроект с рассмотрения Государственной Думы"
+   },
+   "status": "confirmed",
+   "notes": "Снятие решением Совета ГД, не отзыв инициатором. Статья 29 в главе 2, которую по ст.135 нельзя менять поправкой."
+  },
+  {
+   "number": "95068950-1",
+   "convocation": 1,
+   "introduced": "1995-12-06",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Тюменская областная Дума"
+   },
+   "title": "О внесении дополнения в статью 73 Конституции Российской Федерации",
+   "form": "Федеральный конституционный закон",
+   "articles": [
+    "73"
+   ],
+   "fate": "withdrawn_from_consideration",
+   "fate_date": "2003-04-08",
+   "decisive_event": "снят с рассмотрения ГД решением Совета ГД 08.04.2003 (протокол 167, п.93)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/95068950-1",
+    "archived": "http://web.archive.org/web/20191006164946id_/https://sozd.duma.gov.ru/bill/95068950-1",
+    "file": "sources/attempts/sozd/95068950-1.txt",
+    "quote": "08.04.2003 ... 167, п.93 снять законопроект с рассмотрения Государственной Думы"
+   },
+   "status": "confirmed"
+  },
+  {
+   "number": null,
+   "id": "1995-fkz-83-103",
+   "convocation": 1,
+   "introduced": null,
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "одна пятая от общего числа депутатов ГД (90 человек, по РАПСИ)"
+   },
+   "title": "О поправках к статьям 83 и 103 Конституции Российской Федерации",
+   "form": "Федеральный конституционный закон (проект ФКЗ о поправках; номера в АСОЗД нет)",
+   "articles": [
+    "83",
+    "103"
+   ],
+   "fate": "rejected_by_federation_council",
+   "fate_date": null,
+   "decisive_event": "одобрен ГД 21.06.1995; в июле 1995 г. (около двух недель спустя) не набрал квалифицированного большинства в Совете Федерации; постановлением ГД от 12.07.1995 N 958-I ГД направлен в субъекты РФ для обсуждения; после постановления КС РФ от 31.10.1995 N 12-П форма ФКЗ стала неприменимой",
+   "source": {
+    "url": "https://rapsinews.ru/legislation_publication/20190207/294696263.html",
+    "file": "sources/attempts/misc/rapsinews_20190207.html",
+    "quote": "Итог дискуссии оказался предсказуемым: ни один из трех ФКЗ не набрал квалифицированного большинства голосов. Совет Федерации также отказался от создания согласительной комиссии"
+   },
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node3043.html",
+     "quote": "С докладом о проектах трех федеральных конституционных законов - о поправках к статьям 83 и 103 Конституции Российской Федерации, о поправках к статьям 101, 102 и 103 Конституции Российской Федерации и о поправках к статьям 103 и 117 Конституции Российской Федерации - выступил председатель Комитета Государственной Думы по законодательству и судебно-правовой реформе В.Б.Исаков. Федеральные конституционные законы одобрены."
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node3033.html",
+     "quote": "\"О дальнейшей работе над поправками к Конституции Российской Федерации\" (\"за\" - 226 чел., \"против\" - 0, \"воздержалось\" - 1 чел.)"
+    },
+    {
+     "file": "sources/attempts/misc/votes_amendment_bills.tsv"
+    }
+   ],
+   "votes": [
+    {
+     "date": "1995-06-21",
+     "question": "внести на рассмотрение",
+     "for": 295,
+     "against": 3,
+     "abstain": 0,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "1995-06-21",
+     "question": "принятие",
+     "for": 294,
+     "against": 4,
+     "abstain": 3,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "1995-06-21",
+     "question": "принятие (повторно)",
+     "for": 305,
+     "against": 9,
+     "abstain": 3,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "1995-06-21",
+     "question": "принятие (повторное поименное)",
+     "for": 306,
+     "against": 9,
+     "abstain": 3,
+     "source": "sources/attempts/transcript/chronicle_node3043.html"
+    }
+   ],
+   "status": "confirmed",
+   "notes": "Законопроект не зарегистрирован в АСОЗД (номера нет); дата внесения не найдена, в повестку включен 21.06.1995. Дата заседания СФ не установлена (РАПСИ: \"Спустя две недели\"); unverified. Голоса в хронике и в выгрузке vote.duma.gov.ru расходятся на 1 голос."
+  },
+  {
+   "number": null,
+   "id": "1995-fkz-101-102-103",
+   "convocation": 1,
+   "introduced": null,
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "одна пятая от общего числа депутатов ГД (90 человек, по РАПСИ)"
+   },
+   "title": "О поправках к статьям 101, 102 и 103 Конституции Российской Федерации",
+   "form": "Федеральный конституционный закон (проект ФКЗ о поправках; номера в АСОЗД нет)",
+   "articles": [
+    "101",
+    "102",
+    "103"
+   ],
+   "fate": "rejected_by_federation_council",
+   "fate_date": null,
+   "decisive_event": "одобрен ГД 21.06.1995; в июле 1995 г. (около двух недель спустя) не набрал квалифицированного большинства в Совете Федерации; постановлением ГД от 12.07.1995 N 958-I ГД направлен в субъекты РФ для обсуждения; после постановления КС РФ от 31.10.1995 N 12-П форма ФКЗ стала неприменимой",
+   "source": {
+    "url": "https://rapsinews.ru/legislation_publication/20190207/294696263.html",
+    "file": "sources/attempts/misc/rapsinews_20190207.html",
+    "quote": "Итог дискуссии оказался предсказуемым: ни один из трех ФКЗ не набрал квалифицированного большинства голосов. Совет Федерации также отказался от создания согласительной комиссии"
+   },
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node3043.html",
+     "quote": "С докладом о проектах трех федеральных конституционных законов - о поправках к статьям 83 и 103 Конституции Российской Федерации, о поправках к статьям 101, 102 и 103 Конституции Российской Федерации и о поправках к статьям 103 и 117 Конституции Российской Федерации - выступил председатель Комитета Государственной Думы по законодательству и судебно-правовой реформе В.Б.Исаков. Федеральные конституционные законы одобрены."
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node3033.html",
+     "quote": "\"О дальнейшей работе над поправками к Конституции Российской Федерации\" (\"за\" - 226 чел., \"против\" - 0, \"воздержалось\" - 1 чел.)"
+    },
+    {
+     "file": "sources/attempts/misc/votes_amendment_bills.tsv"
+    }
+   ],
+   "votes": [
+    {
+     "date": "1995-06-21",
+     "question": "внести на рассмотрение",
+     "for": 305,
+     "against": 1,
+     "abstain": 1,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "1995-06-21",
+     "question": "принятие",
+     "for": 320,
+     "against": 3,
+     "abstain": 1,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "1995-06-21",
+     "question": "принятие",
+     "for": 321,
+     "against": 3,
+     "abstain": 1,
+     "source": "sources/attempts/transcript/chronicle_node3043.html"
+    }
+   ],
+   "status": "confirmed",
+   "notes": "Законопроект не зарегистрирован в АСОЗД (номера нет); дата внесения не найдена, в повестку включен 21.06.1995. Дата заседания СФ не установлена (РАПСИ: \"Спустя две недели\"); unverified. Голоса в хронике и в выгрузке vote.duma.gov.ru расходятся на 1 голос."
+  },
+  {
+   "number": null,
+   "id": "1995-fkz-103-117",
+   "convocation": 1,
+   "introduced": null,
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "одна пятая от общего числа депутатов ГД (90 человек, по РАПСИ)"
+   },
+   "title": "О поправках к статьям 103 и 117 Конституции Российской Федерации",
+   "form": "Федеральный конституционный закон (проект ФКЗ о поправках; номера в АСОЗД нет)",
+   "articles": [
+    "103",
+    "117"
+   ],
+   "fate": "rejected_by_federation_council",
+   "fate_date": null,
+   "decisive_event": "одобрен ГД 21.06.1995; в июле 1995 г. (около двух недель спустя) не набрал квалифицированного большинства в Совете Федерации; постановлением ГД от 12.07.1995 N 958-I ГД направлен в субъекты РФ для обсуждения; после постановления КС РФ от 31.10.1995 N 12-П форма ФКЗ стала неприменимой",
+   "source": {
+    "url": "https://rapsinews.ru/legislation_publication/20190207/294696263.html",
+    "file": "sources/attempts/misc/rapsinews_20190207.html",
+    "quote": "Итог дискуссии оказался предсказуемым: ни один из трех ФКЗ не набрал квалифицированного большинства голосов. Совет Федерации также отказался от создания согласительной комиссии"
+   },
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node3043.html",
+     "quote": "С докладом о проектах трех федеральных конституционных законов - о поправках к статьям 83 и 103 Конституции Российской Федерации, о поправках к статьям 101, 102 и 103 Конституции Российской Федерации и о поправках к статьям 103 и 117 Конституции Российской Федерации - выступил председатель Комитета Государственной Думы по законодательству и судебно-правовой реформе В.Б.Исаков. Федеральные конституционные законы одобрены."
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node3033.html",
+     "quote": "\"О дальнейшей работе над поправками к Конституции Российской Федерации\" (\"за\" - 226 чел., \"против\" - 0, \"воздержалось\" - 1 чел.)"
+    },
+    {
+     "file": "sources/attempts/misc/votes_amendment_bills.tsv"
+    }
+   ],
+   "votes": [
+    {
+     "date": "1995-06-21",
+     "question": "принятие",
+     "for": 294,
+     "against": 6,
+     "abstain": 0,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "1995-06-21",
+     "question": "вернуться к голосованию",
+     "for": 285,
+     "against": 7,
+     "abstain": 0,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "1995-06-21",
+     "question": "принятие (повторно)",
+     "for": 292,
+     "against": 3,
+     "abstain": 1,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "1995-06-21",
+     "question": "принятие в редакции В.В.Похмелкина",
+     "for": 314,
+     "against": 4,
+     "abstain": 0,
+     "source": "sources/attempts/transcript/chronicle_node3043.html"
+    }
+   ],
+   "status": "confirmed",
+   "notes": "Законопроект не зарегистрирован в АСОЗД (номера нет); дата внесения не найдена, в повестку включен 21.06.1995. Дата заседания СФ не установлена (РАПСИ: \"Спустя две недели\"); unverified. Голоса в хронике и в выгрузке vote.duma.gov.ru расходятся на 1 голос. Первые два голосования не дали 300 голосов; принят третьим голосованием в редакции В.В.Похмелкина (по хронике)."
+  },
+  {
+   "number": null,
+   "id": "1995-sf-102-1",
+   "convocation": 1,
+   "introduced": "1995-01-20",
+   "initiator": {
+    "kind": "federation_council",
+    "as_given": "Совет Федерации (постановление от 20.01.1995 N 334-I СФ)"
+   },
+   "title": "О поправке к части 1 статьи 102 Конституции Российской Федерации",
+   "form": "Федеральный конституционный закон (по тексту постановления СФ)",
+   "articles": [
+    "102 ч.1 п.\"г\""
+   ],
+   "fate": "unknown",
+   "fate_date": null,
+   "decisive_event": "регистрация в ГД и рассмотрение не найдены; та же поправка снова внесена СФ и зарегистрирована 20.05.1998 как 98700766-2",
+   "source": {
+    "url": "https://constitution.garant.ru/law/3935622/",
+    "file": "sources/attempts/garant/law_3935622.html",
+    "quote": "1. Внести в Государственную Думу Федерального Собрания Российской Федерации проект федерального конституционного закона \"О поправке к части 1 статьи 102 Конституции Российской Федерации\" ( прилагается )."
+   },
+   "status": "unverified",
+   "notes": "Есть только решение СФ о внесении. В АСОЗД первого созыва номера нет; возможно, тот же законопроект, что 98700766-2, а не отдельная попытка."
+  },
+  {
+   "number": "96901358-2",
+   "convocation": 2,
+   "introduced": "1996-03-06",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Законодательное Собрание Нижегородской области"
+   },
+   "title": "О внесении дополнения в Конституцию Российской Федерации",
+   "form": "Федеральный конституционный закон",
+   "articles": [],
+   "fate": "withdrawn",
+   "fate_date": "2001-06-26",
+   "decisive_event": "снят с рассмотрения Советом ГД 26.06.2001 в связи с отзывом инициатором (протокол 80, п.34)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/96901358-2",
+    "archived": "http://web.archive.org/web/20191006172716id_/https://sozd.duma.gov.ru/bill/96901358-2",
+    "file": "sources/attempts/sozd/96901358-2.txt",
+    "quote": "26.06.2001 ... 80, п.34 снять законопроект с рассмотрения Государственной Думы в связи с отзывом субъектом права законодательной инициативы"
+   },
+   "status": "confirmed",
+   "notes": "Текст не найден, какая статья затрагивается, не установлено."
+  },
+  {
+   "number": "96010833-2",
+   "convocation": 2,
+   "introduced": "1996-03-26",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Смоленская областная Дума"
+   },
+   "title": "Об изменении редакции статьи 43 главы 2 Конституции Российской Федерации",
+   "form": "Федеральный конституционный закон",
+   "articles": [
+    "43"
+   ],
+   "fate": "withdrawn_from_consideration",
+   "fate_date": "2003-04-08",
+   "decisive_event": "снят с рассмотрения ГД решением Совета ГД 08.04.2003 (протокол 167, п.95)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/96010833-2",
+    "archived": "http://web.archive.org/web/20191006172526id_/https://sozd.duma.gov.ru/bill/96010833-2",
+    "file": "sources/attempts/sozd/96010833-2.txt",
+    "quote": "08.04.2003 ... 167, п.95 снять законопроект с рассмотрения Государственной Думы"
+   },
+   "status": "confirmed",
+   "notes": "Статья 43 в главе 2."
+  },
+  {
+   "number": "96029090-2",
+   "convocation": 2,
+   "introduced": "1996-06-18",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Тамбовская областная Дума"
+   },
+   "title": "Об изменении редакции статьи 43 Конституции Российской Федерации",
+   "form": "Федеральный конституционный закон",
+   "articles": [
+    "43"
+   ],
+   "fate": "withdrawn_from_consideration",
+   "fate_date": "2003-04-08",
+   "decisive_event": "снят с рассмотрения ГД решением Совета ГД 08.04.2003 (протокол 167, п.91)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/96029090-2",
+    "archived": "http://web.archive.org/web/20191006173027id_/https://sozd.duma.gov.ru/bill/96029090-2",
+    "file": "sources/attempts/sozd/96029090-2.txt",
+    "quote": "08.04.2003 ... 167, п.91 снять законопроект с рассмотрения Государственной Думы"
+   },
+   "status": "confirmed",
+   "notes": "Статья 43 в главе 2."
+  },
+  {
+   "number": "96700174-2",
+   "convocation": 2,
+   "introduced": "1996-12-08",
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "Депутаты Государственной Думы",
+    "as_given_garant": "депутаты ГД - члены Комитета ГД по вопросам геополитики"
+   },
+   "title": "О поправках к Конституции Российской Федерации",
+   "form": "Федеральный конституционный закон",
+   "articles": [
+    "5",
+    "65",
+    "66",
+    "72",
+    "76",
+    "77"
+   ],
+   "fate": "rejected",
+   "fate_date": "2003-04-24",
+   "decisive_event": "отклонен в первом чтении 24.04.2003 (постановление 3941-III ГД)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/96700174-2",
+    "archived": "http://web.archive.org/web/20191005113025id_/https://sozd.duma.gov.ru/bill/96700174-2",
+    "file": "sources/attempts/sozd/96700174-2.txt",
+    "quote": "24.04.2003 ... 3941-III ГД отклонить законопроект"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "2003-04-24",
+     "question": "первое чтение",
+     "for": 16,
+     "against": 2,
+     "abstain": 0,
+     "source": "sources/attempts/transcript/chronicle_node1478.html"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/garant/law_3947738.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node1478.html",
+     "quote": "О проекте федерального конституционного закона \"О поправках к Конституции Российской Федерации\" (пункт 15 повестки дня) доложил депутат Государственной Думы А. В. Митрофанов."
+    }
+   ],
+   "notes": "Список статей взят из текста на Гаранте (федеративное устройство); unverified против текста в СОЗД."
+  },
+  {
+   "number": "98043149-2",
+   "convocation": 2,
+   "introduced": "1998-05-20",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Государственный Совет Республики Татарстан"
+   },
+   "title": "О поправке к части 1 статьи 102 Конституции Российской Федерации",
+   "form": "Федеральный закон",
+   "articles": [
+    "102 ч.1"
+   ],
+   "fate": "rejected",
+   "fate_date": "1998-10-14",
+   "decisive_event": "отклонен в первом чтении 14.10.1998 (постановление 3085-II ГД)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/98043149-2",
+    "archived": "http://web.archive.org/web/20191005081409id_/https://sozd.duma.gov.ru/bill/98043149-2",
+    "file": "sources/attempts/sozd/98043149-2.txt",
+    "quote": "14.10.1998 ... 3085-II ГД отклонить законопроект"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "1998-10-14",
+     "question": "первое чтение",
+     "for": 198,
+     "against": 86,
+     "abstain": 1,
+     "source": "sources/attempts/transcript/chronicle_node2490.html"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node2490.html"
+    },
+    {
+     "file": "sources/attempts/garant/law_3105366.html"
+    }
+   ]
+  },
+  {
+   "number": "98043155-2",
+   "convocation": 2,
+   "introduced": "1998-05-20",
+   "initiator": {
+    "kind": "federation_council",
+    "as_given": "Совет Федерации"
+   },
+   "title": "О поправках к частям 3 и 4 статьи 105 Конституции Российской Федерации",
+   "form": "Федеральный закон",
+   "articles": [
+    "105 ч.3",
+    "105 ч.4"
+   ],
+   "fate": "rejected",
+   "fate_date": "1998-10-14",
+   "decisive_event": "отклонен в первом чтении 14.10.1998 (постановление 3084-II ГД)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/98043155-2",
+    "archived": "http://web.archive.org/web/20191005081406id_/https://sozd.duma.gov.ru/bill/98043155-2",
+    "file": "sources/attempts/sozd/98043155-2.txt",
+    "quote": "14.10.1998 ... 3084-II ГД отклонить законопроект"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "1998-10-14",
+     "question": "первое чтение",
+     "for": 164,
+     "against": 83,
+     "abstain": 4,
+     "source": "sources/attempts/transcript/chronicle_node2490.html"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node2490.html"
+    },
+    {
+     "file": "sources/attempts/garant/law_3104387.html"
+    }
+   ]
+  },
+  {
+   "number": "98700766-2",
+   "convocation": 2,
+   "introduced": "1998-05-20",
+   "initiator": {
+    "kind": "federation_council",
+    "as_given": "Совет Федерации"
+   },
+   "title": "О поправке к части 1 статьи 102 Конституции Российской Федерации",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "102 ч.1 п.\"г\""
+   ],
+   "fate": "no_decision",
+   "fate_date": "1998-05-21",
+   "decisive_event": "последнее событие в СОЗД: 21.05.1998 Совет ГД назначил ответственный комитет (протокол 140, п.28); решения палаты нет",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/98700766-2",
+    "archived": "http://web.archive.org/web/20191007022521id_/https://sozd.duma.gov.ru/bill/98700766-2",
+    "file": "sources/attempts/sozd/98700766-2.txt",
+    "quote": "21.05.98 140,п.28 назначить ответственный комитет"
+   },
+   "status": "unverified",
+   "other_sources": [
+    {
+     "file": "sources/attempts/garant/law_3104363.html"
+    },
+    {
+     "file": "sources/attempts/api/law_type41.rss"
+    }
+   ],
+   "notes": "14.10.1998 ГД голосовала по одноименному законопроекту Госсовета Татарстана (98043149-2); был ли этот номер рассмотрен вместе с ним, не установлено."
+  },
+  {
+   "number": "98055249-2",
+   "convocation": 2,
+   "introduced": "1998-06-29",
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "Депутаты Государственной Думы А.И.Лукьянов, Е.Б.Мизулина, Н.Н.Жукова, О.О.Миронов, Ю.П.Иванов, А.И.Салий, Н.И.Шаклеин",
+    "count_listed": 7
+   },
+   "title": "О поправках к статьям 83, 103, 112 Конституции Российской Федерации",
+   "form": "Федеральный закон",
+   "articles": [
+    "83",
+    "103",
+    "112"
+   ],
+   "fate": "rejected",
+   "fate_date": "1998-10-14",
+   "decisive_event": "отклонен в первом чтении 14.10.1998 (постановление 3082-II ГД)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/98055249-2",
+    "archived": "http://web.archive.org/web/20191005081359id_/https://sozd.duma.gov.ru/bill/98055249-2",
+    "file": "sources/attempts/sozd/98055249-2.txt",
+    "quote": "14.10.1998 ... 3082-II ГД отклонить законопроект"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "1998-10-14",
+     "question": "первое чтение (поименное)",
+     "for": 244,
+     "against": 47,
+     "abstain": 3,
+     "source": "sources/attempts/transcript/chronicle_node2490.html"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node2490.html",
+     "quote": "внесенных одной пятой от общего числа депутатов Государственной Думы"
+    },
+    {
+     "file": "sources/attempts/garant/law_3105158.html"
+    }
+   ],
+   "notes": "В паспорте СОЗД перечислены 7 первых подписантов; по хронике и Гаранту внесен одной пятой депутатов. В выгрузке голосований 244/46/3."
+  },
+  {
+   "number": "98055255-2",
+   "convocation": 2,
+   "introduced": "1998-06-29",
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "Депутаты Государственной Думы А.И.Лукьянов, Е.Б.Мизулина, Н.Н.Жукова, О.О.Миронов, Ю.П.Иванов, А.И.Салий, Н.И.Шаклеин",
+    "count_listed": 7
+   },
+   "title": "О поправках к статьям 101, 102 и 103 Конституции Российской Федерации",
+   "form": "Федеральный закон",
+   "articles": [
+    "101",
+    "102",
+    "103"
+   ],
+   "fate": "rejected",
+   "fate_date": "1998-10-14",
+   "decisive_event": "отклонен в первом чтении 14.10.1998 (постановление 3081-II ГД)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/98055255-2",
+    "archived": "http://web.archive.org/web/20191005081412id_/https://sozd.duma.gov.ru/bill/98055255-2",
+    "file": "sources/attempts/sozd/98055255-2.txt",
+    "quote": "14.10.1998 ... 3081-II ГД отклонить законопроект"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "1998-10-14",
+     "question": "первое чтение",
+     "for": 283,
+     "against": 43,
+     "abstain": 1,
+     "source": "sources/attempts/transcript/chronicle_node2490.html"
+    },
+    {
+     "date": "1998-10-14",
+     "question": "первое чтение (повторно)",
+     "for": 273,
+     "against": 10,
+     "abstain": 1,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node2490.html",
+     "quote": "Необходимых для одобрения в первом чтении двух третей голосов проект закона Российской Федерации \"О поправках к статьям 101, 102 и 103 Конституции Российской Федерации\" не получил."
+    },
+    {
+     "file": "sources/attempts/garant/law_3105162.html"
+    }
+   ],
+   "notes": "В паспорте СОЗД 7 первых подписантов; по хронике внесен одной пятой депутатов."
+  },
+  {
+   "number": "98055257-2",
+   "convocation": 2,
+   "introduced": "1998-06-29",
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "Депутаты Государственной Думы А.В.Апарина, Т.В.Плетнева, С.Н.Решульский, Н.И.Сапожников, Н.М.Харитонов, А.И.Лукьянов, Е.Б.Мизулина, Н.Н.Жукова, О.О.Миронов, Ю.П.Иванов, А.И.Салий, Н.И.Шаклеин",
+    "count_listed": 12
+   },
+   "title": "О поправках к ст.93,103,109,125 Конституции Российской Федерации",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "93",
+    "103",
+    "109",
+    "125"
+   ],
+   "fate": "returned",
+   "fate_date": "2005-03-29",
+   "decisive_event": "после письма об отзыве (28.01.2005) Совет ГД 29.03.2005 решил вернуть законопроект инициатору (протокол 83, п.63)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/98055257-2",
+    "archived": "http://web.archive.org/web/20191007023844id_/https://sozd.duma.gov.ru/bill/98055257-2",
+    "file": "sources/attempts/sozd/98055257-2.txt",
+    "quote": "28.01.2005 отзыв законопроекта ... 29.03.2005 83, п.63 вернуть законопроект субъекту права законодательной инициативы"
+   },
+   "status": "confirmed",
+   "other_sources": [
+    {
+     "file": "sources/attempts/garant/law_index.html",
+     "quote": "(внесен одной пятой от общего числа депутатов ГД) (снят с рассмотрения)"
+    }
+   ],
+   "notes": "Тема: отрешение Президента от должности. В 2004-2005 гг. ряд подписантов снял свои подписи."
+  },
+  {
+   "number": "98055261-2",
+   "convocation": 2,
+   "introduced": "1998-06-29",
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "Депутаты Государственной Думы А.И.Лукьянов, Е.Б.Мизулина, Н.Н.Жукова, О.О.Миронов, Ю.П.Иванов, А.И.Салий, Н.И.Шаклеин",
+    "count_listed": 7
+   },
+   "title": "О поправках к статьям 103 и 117 Конституции Российской Федерации",
+   "form": "Федеральный закон",
+   "articles": [
+    "103",
+    "117"
+   ],
+   "fate": "rejected",
+   "fate_date": "1998-10-14",
+   "decisive_event": "отклонен в первом чтении 14.10.1998 (постановление 3083-II ГД)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/98055261-2",
+    "archived": "http://web.archive.org/web/20191005081403id_/https://sozd.duma.gov.ru/bill/98055261-2",
+    "file": "sources/attempts/sozd/98055261-2.txt",
+    "quote": "14.10.1998 ... 3083-II ГД отклонить законопроект"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "1998-10-14",
+     "question": "первое чтение (поименное)",
+     "for": 226,
+     "against": 65,
+     "abstain": 4,
+     "source": "sources/attempts/transcript/chronicle_node2490.html"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node2490.html"
+    },
+    {
+     "file": "sources/attempts/garant/law_3105146.html"
+    }
+   ],
+   "notes": "В паспорте СОЗД 7 первых подписантов; по хронике внесен одной пятой депутатов."
+  },
+  {
+   "number": "98055264-2",
+   "convocation": 2,
+   "introduced": "1998-06-29",
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "Депутаты Государственной Думы А.В.Апарина, С.Н.Решульский, Н.И.Сапожников, Н.М.Харитонов, А.И.Лукьянов, Е.Б.Мизулина, Н.Н.Жукова, О.О.Миронов, А.И.Салий, Н.И.Шаклеин",
+    "count_listed": 10
+   },
+   "title": "О поправках к ст. 83, 102,103,107, 128,129 Конституции Российской Федерации",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "83",
+    "102",
+    "103",
+    "107",
+    "128",
+    "129"
+   ],
+   "fate": "withdrawn",
+   "fate_date": "2005-03-29",
+   "decisive_event": "после письма об отзыве (28.01.2005) Совет ГД 29.03.2005 снял законопроект с рассмотрения ГД (протокол 83, п.64)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/98055264-2",
+    "archived": "http://web.archive.org/web/20191007023836id_/https://sozd.duma.gov.ru/bill/98055264-2",
+    "file": "sources/attempts/sozd/98055264-2.txt",
+    "quote": "28.01.2005 отзыв законопроекта ... 29.03.2005 83, п.64 снять законопроект с рассмотрения Государственной Думы"
+   },
+   "status": "confirmed",
+   "other_sources": [
+    {
+     "file": "sources/attempts/garant/law_index.html",
+     "quote": "(внесен одной пятой от общего числа депутатов ГД) (снят с рассмотрения)"
+    }
+   ]
+  },
+  {
+   "number": "98090457-2",
+   "convocation": 2,
+   "introduced": "1998-11-06",
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "Депутат Государственной Думы М.З.Юрьев"
+   },
+   "title": "О внесении изменений в статью 91 Конституции Российской Федерации",
+   "form": "Федеральный закон",
+   "articles": [
+    "91"
+   ],
+   "fate": "withdrawn",
+   "fate_date": "1998-12-15",
+   "decisive_event": "снят с рассмотрения Советом ГД 15.12.1998 в связи с отзывом инициатором (протокол 178, п.23)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/98090457-2",
+    "archived": "http://web.archive.org/web/20191007022118id_/https://sozd.duma.gov.ru/bill/98090457-2",
+    "file": "sources/attempts/sozd/98090457-2.txt",
+    "quote": "15.12.1998 ... 178,п.23 снять законопроект с рассмотрения Государственной Думы в связи с отзывом субъектом права законодательной инициативы"
+   },
+   "status": "confirmed"
+  },
+  {
+   "number": "98094934-2",
+   "convocation": 2,
+   "introduced": "1998-11-20",
+   "initiator": {
+    "kind": "federation_council_members",
+    "as_given": "Члены Совета Федерации В.М.Платонов, Д.И.Табаев, В.И.Платов, С.В.Вавилов, Ю.Е.Лодкин, В.В.Леонов, З.А.Нахушев, С.Л.Катанандов, И.П.Скляров, И.З.Зелент, В.Н.Штыгашев, Л.Г.Ефремов, В.Н.Карев, Л.Ю.Рокецкий, Н.И.Кондратенко, В.И.Анисимов, А.А.Бойцев, В.Н.Устюгов, А.А.Козерадский, И.М.Шабанов, Ю.В.Неелов, А.В.Филипенко, Ю.И.Вечкасов, В.А.Кечкин, В.А.Шершунов, К.Н.Илюмжинов, В.В.Елагин, С.А.Дудник, С.С.Собянин, А.В.Назаров, В.Н.Назаренко, В.А.Торлопов; Депутат Государственной Думы Б.Н.Третяк",
+    "count_listed": 33,
+    "explanation": "32 члена Совета Федерации и депутат ГД Б.Н.Третяк; не сама палата СФ"
+   },
+   "title": "О поправках к статьям 104 и 125 Конституции Российской Федерации о наделении Генерального прокурора Российской Федерации правом законодательной инициативы, правом обращения с запросом в Конституционный Суд Российской Федерации и об изменении наименования главы 7 Конституции Российской Федерации",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "104",
+    "125",
+    "наименование главы 7"
+   ],
+   "fate": "rejected",
+   "fate_date": "1999-09-22",
+   "decisive_event": "отклонен в первом чтении 22.09.1999 (постановление 4340-II ГД)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/98094934-2",
+    "archived": "http://web.archive.org/web/20220401192804id_/https://sozd.duma.gov.ru/bill/98094934-2",
+    "file": "sources/attempts/sozd/98094934-2.txt",
+    "quote": "22.09.1999 ... отклонить законопроект 4340-II ГД"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "1999-09-22",
+     "question": "первое чтение",
+     "for": 246,
+     "against": 15,
+     "abstain": 1,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node2316.html"
+    }
+   ]
+  },
+  {
+   "number": "98102750-2",
+   "convocation": 2,
+   "introduced": "1998-12-15",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Сахалинская областная Дума"
+   },
+   "title": "О внесении изменений в статьи 67, 72 и 102 Конституции Российской Федерации",
+   "form": "Федеральный конституционный закон",
+   "articles": [
+    "67",
+    "72",
+    "102"
+   ],
+   "fate": "returned",
+   "fate_date": "1999-06-01",
+   "decisive_event": "возвращен инициатору Советом ГД 01.06.1999 (протокол 210, п.24)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/98102750-2",
+    "archived": "http://web.archive.org/web/20191007023110id_/https://sozd.duma.gov.ru/bill/98102750-2",
+    "file": "sources/attempts/sozd/98102750-2.txt",
+    "quote": "01.06.1999 ... 210,п.24 вернуть законопроект субъекту права законодательной инициативы для выполнения требований Конституции Российской Федерации и Регламента Государственной Думы"
+   },
+   "status": "confirmed"
+  },
+  {
+   "number": "99039592-2",
+   "convocation": 2,
+   "introduced": "1999-04-14",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Сахалинская областная Дума"
+   },
+   "title": "О внесении изменений и дополнений в часть 4 статьи 129 Конституции Российской Федерации",
+   "form": "Федеральный закон",
+   "articles": [
+    "129 ч.4"
+   ],
+   "fate": "returned",
+   "fate_date": "2003-04-08",
+   "decisive_event": "возвращен инициатору Советом ГД 08.04.2003 (протокол 167, п.96)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/99039592-2",
+    "archived": "http://web.archive.org/web/20191006214621id_/https://sozd.duma.gov.ru/bill/99039592-2",
+    "file": "sources/attempts/sozd/99039592-2.txt",
+    "quote": "08.04.2003 ... 167, п.96 вернуть законопроект субъекту права законодательной инициативы для выполнения требований Конституции Российской Федерации и Регламента Государственной Думы"
+   },
+   "status": "confirmed"
+  },
+  {
+   "number": "99046639-2",
+   "convocation": 2,
+   "introduced": "1999-05-05",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Волгоградская областная Дума"
+   },
+   "title": "О внесении изменения в статью 83 Конституции Российской Федерации",
+   "form": "Федеральный закон",
+   "articles": [
+    "83"
+   ],
+   "fate": "returned",
+   "fate_date": "2003-04-08",
+   "decisive_event": "возвращен инициатору Советом ГД 08.04.2003 (протокол 167, п.97)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/99046639-2",
+    "archived": "http://web.archive.org/web/20191006213153id_/https://sozd.duma.gov.ru/bill/99046639-2",
+    "file": "sources/attempts/sozd/99046639-2.txt",
+    "quote": "08.04.2003 ... 167, п.97 вернуть законопроект субъекту права законодательной инициативы для выполнения требований Конституции Российской Федерации и Регламента Государственной Думы"
+   },
+   "status": "confirmed"
+  },
+  {
+   "number": "99059231-2",
+   "convocation": 2,
+   "introduced": "1999-06-09",
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "Депутаты Государственной Думы Е.Б.Мизулина, С.Н.Фалалеев, А.И.Лукьянов, Ю.П.Иванов, Н.И.Шаклеин, В.В.Курочкин, В.Л.Шейнис, В.В.Киселев, В.А.Калягин, Ю.И.Чуньков, С.Н.Решульский, Н.В.Коломейцев, И.М.Братищев, В.М.Ивер, Г.Г.Майтаков, Х.М.Богов, В.И.Горбачев, А.Г.Чершинцев, С.И.Манякин, А.Н.Грешневиков, Г.И.Тихонов, Н.П.Данилова, Н.М.Безбородов, Н.А.Останина, В.И.Сергиенко, Н.И.Рыжков, В.И.Хмыров, И.В.Мещерин, Т.Г.Авалиани, И.С.Аничкин, В.Б.Шуба, Г.Н.Сенин, Г.В.Костин, Н.А.Зацепина, С.А.Глотов, С.П.Будажапов, В.Д.Гришин, С.И.Штогрин, В.И.Зоркальцев, Л.Н.Швец, В.А.Леончев, М.С.Сурков, Н.И.Борисенко, Т.М.Гудима, Л.В.Олейник, В.А.Баюнов, Т.В.Плетнева, В.П.Воротников, А.А.Поморов, В.Х.Темиржанов, С.А.Тотиев, Ю.В.Никифоренко, В.С.Шевелуха, А.Ф.Потапенко, Е.А.Костерин, А.П.Бурулько, В.Д.Славный, В.В.Ромашкин, А.П.Барыкин, Б.Г.Кибирев, Ю.Г.Малышак, Л.А.Иванченко, В.А.Бойко, В.С.Романов, А.М.Макашов, Е.И.Газеев, Д.Н.Абраменков, Н.В.Арефьев, К.Г.Меремянин, В.А.Сафронов, Г.И.Бердов, З.И.Воронцова, Е.В.Максимов, А.Н.Михайлов, П.В.Романов, И.Н.Игошин, А.Л.Кругликов, Н.И.Кульбака, Н.К.Столярова, В.И.Шандыбин, Ю.И.Полдников, В.Р.Пашуто, Л.В.Коротков, А.И.Салий, Н.Н.Корсаков, С.В.Свинин, В.А.Казаковцев, А.С.Соколов, К.С.Савельев, Г.А.Куевда, И.И.Никитчук, А.Д.Куликов, Г.С.Титов, В.П.Громов, А.А.Пономарев, В.В.Гришуков, С.П.Горячева, В.И.Севастьянов, В.Д.Филимонов, Г.Н.Селезнев, В.Ф.Михайлов, В.С.Никитин, О.С.Кулешов, В.И.Сальников, В.Е.Панин, В.И.Тихонов, В.И.Илюхин, А.А.Шабанов, В.К.Соколов, Н.Н.Губенко, С.И.Найчукова, О.В.Савицкий, В.Н.Плотников, А.П.Власова, З.Н.Ойкина, А.А.Турусин, А.Н.Мальцев, А.Г.Пузановский, В.А.Степанов, Б.И.Данченко, А.И.Ярошенко, Н.А.Сухой, П.Т.Бурдуков, В.И.Колесников, Е.В.Бученков, А.А.Рыгалов, В.С.Вернигора",
+    "count_listed": 127
+   },
+   "title": "О поправках к статьям 83, 103 и 117 Конституции Российской Федерации",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "83",
+    "103",
+    "117"
+   ],
+   "fate": "rejected",
+   "fate_date": "1999-09-22",
+   "decisive_event": "отклонен в первом чтении 22.09.1999 (постановление 4339-II ГД)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/99059231-2",
+    "archived": "http://web.archive.org/web/20210602192235id_/https://sozd.duma.gov.ru/bill/99059231-2",
+    "file": "sources/attempts/sozd/99059231-2.txt",
+    "quote": "22.09.1999 ... отклонить законопроект 4339-II ГД"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "1999-09-22",
+     "question": "первое чтение",
+     "for": 247,
+     "against": 23,
+     "abstain": 0,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "1999-09-22",
+     "question": "первое чтение (повторно)",
+     "for": 252,
+     "against": 13,
+     "abstain": 2,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node2316.html",
+     "quote": "Дважды голосовавшийсяпоименно законопроект не был принят (\"за\" - 252 чел. (56,0%), \"против\" 13 чел. (2,9%), \"воздержалось\" - 2 чел. (0,4%)."
+    },
+    {
+     "file": "sources/attempts/garant/law_3110046.html"
+    }
+   ]
+  },
+  {
+   "number": "99059283-2",
+   "convocation": 2,
+   "introduced": "1999-06-09",
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "Депутаты Государственной Думы Е.Б.Мизулина, А.И.Лукьянов, Ю.П.Иванов, Н.И.Шаклеин, В.В.Курочкин, В.Л.Шейнис, В.В.Киселев, В.А.Калягин, Ю.И.Чуньков, С.Н.Решульский, Н.В.Коломейцев, И.М.Братищев, В.М.Ивер, Х.М.Богов, Г.Г.Майтаков, В.И.Горбачев, А.Г.Чершинцев, С.И.Манякин, А.Н.Грешневиков, Г.И.Тихонов, Н.П.Данилова, Н.М.Безбородов, Н.А.Останина, В.И.Сергиенко, Н.И.Рыжков, В.И.Хмыров, И.В.Мещерин, Т.Г.Авалиани, И.С.Аничкин, С.Н.Фалалеев, В.Б.Шуба, Г.Н.Сенин, Г.В.Костин, Н.А.Зацепина, С.А.Глотов, С.П.Будажапов, В.Д.Гришин, С.И.Штогрин, Л.Н.Швец, В.И.Зоркальцев, В.А.Леончев, М.С.Сурков, Н.И.Борисенко, Т.М.Гудима, В.А.Баюнов, Л.В.Олейник, С.М.Сокол, В.П.Воротников, Т.В.Плетнева, В.Х.Темиржанов, С.А.Тотиев, А.А.Поморов, Ю.В.Никифоренко, А.Ф.Потапенко, Е.А.Костерин, В.Д.Славный, В.В.Ромашкин, А.П.Бурулько, Б.Г.Кибирев, А.П.Барыкин, Л.А.Иванченко, В.А.Бойко, В.С.Романов, А.М.Макашов, Ю.Г.Малышак, Е.И.Газеев, Д.Н.Абраменков, Н.В.Арефьев, К.Г.Меремянин, З.И.Воронцова, В.А.Сафронов, Г.И.Бердов, П.В.Романов, Е.В.Максимов, А.Н.Михайлов, С.Г.Нигкоев, Н.К.Столярова, А.Л.Кругликов, Н.И.Кульбака, В.И.Шандыбин, Ю.И.Полдников, В.Р.Пашуто, Н.Н.Корсаков, А.И.Салий, Л.В.Коротков, В.А.Казаковцев, С.В.Свинин, Г.А.Куевда, А.С.Соколов, К.С.Савельев, И.И.Никитчук, А.Д.Куликов, Г.С.Титов, А.А.Пономарев, В.П.Громов, В.В.Гришуков, С.П.Горячева, В.И.Севастьянов, В.Д.Филимонов, Г.Н.Селезнев, В.С.Никитин, В.Ф.Михайлов, О.С.Кулешов, В.И.Сальников, В.Е.Панин, В.И.Тихонов, В.И.Илюхин, А.А.Шабанов, В.К.Соколов, Н.Н.Губенко, С.И.Найчукова, О.В.Савицкий, В.Н.Плотников, А.П.Власова, З.Н.Ойкина, А.А.Турусин, А.Н.Мальцев, А.Г.Пузановский, Б.И.Данченко, В.А.Степанов, А.И.Ярошенко, П.Т.Бурдуков, Н.А.Сухой, В.И.Колесников, Е.В.Бученков, А.А.Рыгалов, В.С.Вернигора",
+    "count_listed": 127
+   },
+   "title": "О поправках к статье 103 Конституции Российской Федерации (о парламентском контроле)",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "103"
+   ],
+   "fate": "rejected",
+   "fate_date": "2016-11-09",
+   "decisive_event": "принят в первом чтении 22.09.1999; второе чтение отложено 01.12.1999; 12.02.2014 предложение отклонить не набрало голосов; отклонен и снят с рассмотрения 09.11.2016 (постановление 187-7 ГД)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/99059283-2",
+    "archived": "http://web.archive.org/web/20210602192201id_/https://sozd.duma.gov.ru/bill/99059283-2",
+    "file": "sources/attempts/sozd/99059283-2.txt",
+    "quote": "09.11.2016 ... отклонить законопроект и снять с дальнейшего рассмотрения 187-7 ГД"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "1999-09-22",
+     "question": "первое чтение",
+     "for": 296,
+     "against": 1,
+     "abstain": 1,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "1999-09-22",
+     "question": "первое чтение (повторно)",
+     "for": 299,
+     "against": 1,
+     "abstain": 2,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "1999-09-22",
+     "question": "первое чтение (поименное)",
+     "for": 300,
+     "against": 1,
+     "abstain": 2,
+     "source": "sources/attempts/transcript/chronicle_node2316.html"
+    },
+    {
+     "date": "2014-02-12",
+     "question": "об отклонении",
+     "for": 291,
+     "against": 140,
+     "abstain": 2,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "2014-02-12",
+     "question": "об отклонении (повторно)",
+     "for": 299,
+     "against": 145,
+     "abstain": 0,
+     "source": "sources/attempts/transcript/chronicle_node4015.html"
+    },
+    {
+     "date": "2016-11-09",
+     "question": "об отклонении",
+     "for": 328,
+     "against": 58,
+     "abstain": 0,
+     "source": "sources/attempts/transcript/chronicle_node4542.html"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node2272.html",
+     "quote": "О проекте закона Российской Федерации \"О поправке к статье 101 Конституции Российской Федерации\" (о парламентском контроле; принят в первом чтении 22 сентября 1999 года с названием \"О поправке к статье 103 Конституции Российской Федерации\")"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node4015.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node4542.html"
+    }
+   ],
+   "notes": "Единственный зарегистрированный в АСОЗД законопроект о поправке, кроме пяти принятых, прошедший первое чтение. После первого чтения в повестке 01.12.1999 назван \"О поправке к статье 101\". Выгрузка голосований дает 299 за при первом чтении, хроника 300; в 2014 г. выгрузка 298/145, хроника 299/145."
+  },
+  {
+   "number": "99065866-2",
+   "convocation": 2,
+   "introduced": "1999-06-28",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Сахалинская областная Дума"
+   },
+   "title": "О поправках к статьям 67, 72 и 102 Конституции Российской Федерации",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "67",
+    "72",
+    "102"
+   ],
+   "fate": "rejected",
+   "fate_date": "2003-04-24",
+   "decisive_event": "отклонен в первом чтении 24.04.2003",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/99065866-2",
+    "archived": "http://web.archive.org/web/20191005113011id_/https://sozd.duma.gov.ru/bill/99065866-2",
+    "file": "sources/attempts/sozd/99065866-2.txt",
+    "quote": "24.04.2003 ... отклонить законопроект"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "2003-04-24",
+     "question": "первое чтение (рейтинговое)",
+     "for": 166,
+     "against": 4,
+     "abstain": 0,
+     "source": "sources/attempts/transcript/chronicle_node1478.html"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node1478.html"
+    }
+   ]
+  },
+  {
+   "number": "99085645-2",
+   "convocation": 2,
+   "introduced": "1999-09-16",
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "Депутаты Государственной Думы С.П.Горячева, А.И.Лукьянов, К.А.Цику, И.М.Братищев, А.А.Зотиков, В.Р.Пашуто, С.Н.Решульский, Н.И.Кульбака, Н.Г.Биндюков, В.С.Шевелуха, В.И.Шандыбин, А.Ф.Потапенко, А.В.Ионов, Е.А.Костерин, Т.А.Астраханкина, В.Н.Волков, Н.Н.Корсаков, С.В.Свинин, Г.А.Куевда, В.А.Степанов, А.Н.Грешневиков, К.С.Савельев, Ж.М.Лозинская, А.Г.Пузановский, А.Н.Мальцев, А.А.Турусин, В.А.Агафонов, Л.Н.Швец, В.А.Калягин, В.И.Горбачев, Р.В.Чистоходова, В.Д.Гришин, Н.М.Харитонов, А.К.Хамаев, Г.И.Чуркин, Р.Г.Гостев, И.И.Никитчук, Н.В.Коломейцев, В.Д.Филимонов, В.С.Никитин, В.Ф.Михайлов, З.Н.Ойкина, М.А.Таранцов, А.Д.Куликов, А.В.Апарина, В.К.Кошева, В.П.Громов, А.М.Пономарев, А.А.Пономарев, В.М.Минаков, В.И.Варенников, Н.Н.Губенко, Т.В.Плетнева, В.П.Воротников, А.А.Поморов, В.Х.Темиржанов, Е.В.Бученков, В.В.Гришуков, П.В.Романов, Ю.И.Полдников, В.С.Романов, А.М.Макашов, П.Г.Свечников, Ю.В.Лыжин, Д.Н.Абраменков, В.И.Хмыров, А.П.Бурулько, В.Д.Славный, Ю.В.Никифоренко, К.Г.Меремянин, Н.И.Борисенко, Б.Г.Кибирев, Н.П.Данилова, З.И.Воронцова, В.А.Сафронов, Г.И.Бердов, В.И.Сальников, Е.В.Максимов, Н.А.Камышинский, Г.М.Бенов, М.Ф.Косых, Т.Г.Авалиани, В.С.Григориади, В.Ф.Григорьев, В.П.Пешков, В.А.Петошин, Ю.Г.Малышак",
+    "count_listed": 87
+   },
+   "title": "О поправках к статьям 83, 103, 112 Конституции Российской Федерации",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "83",
+    "103",
+    "112"
+   ],
+   "fate": "rejected",
+   "fate_date": "1999-09-22",
+   "decisive_event": "отклонен в первом чтении 22.09.1999 (постановление 4337-II ГД)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/99085645-2",
+    "archived": "http://web.archive.org/web/20210602191926id_/https://sozd.duma.gov.ru/bill/99085645-2",
+    "file": "sources/attempts/sozd/99085645-2.txt",
+    "quote": "22.09.1999 ... отклонить законопроект 4337-II ГД"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "1999-09-22",
+     "question": "первое чтение",
+     "for": 221,
+     "against": 65,
+     "abstain": 6,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "1999-09-22",
+     "question": "первое чтение (повторно)",
+     "for": 241,
+     "against": 57,
+     "abstain": 5,
+     "source": "sources/attempts/transcript/chronicle_node2316.html"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node2316.html"
+    }
+   ],
+   "notes": "В выгрузке голосований повторное голосование 240/57/5, в хронике 241/57/5."
+  },
+  {
+   "number": "99091057-2",
+   "convocation": 2,
+   "introduced": "1999-10-05",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Сахалинская областная Дума"
+   },
+   "title": "О поправке к части 4 статьи 129 Конституции Российской Федерации",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "129 ч.4"
+   ],
+   "fate": "withdrawn",
+   "fate_date": "2003-04-24",
+   "decisive_event": "снят с рассмотрения ГД 24.04.2003 в связи с отзывом инициатором",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/99091057-2",
+    "archived": "http://web.archive.org/web/20191005112946id_/https://sozd.duma.gov.ru/bill/99091057-2",
+    "file": "sources/attempts/sozd/99091057-2.txt",
+    "quote": "24.04.2003 ... (снять законопроект с рассмотрения Государственной Думы в связи с отзывом субъектом права законодательной инициативы)"
+   },
+   "status": "confirmed",
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node1478.html"
+    }
+   ]
+  },
+  {
+   "number": "90014891-3",
+   "convocation": 3,
+   "introduced": "2000-03-03",
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "Депутаты Государственной Думы И.В.Лебедев, Е.Ю.Соломатин",
+    "count_listed": 2
+   },
+   "title": "О внесении изменения в пункт 1 статьи 81 Конституции Российской Федерации",
+   "form": "Федеральный закон",
+   "articles": [
+    "81 ч.1"
+   ],
+   "fate": "returned",
+   "fate_date": "2000-03-14",
+   "decisive_event": "возвращен инициатору Советом ГД 14.03.2000 (протокол 12, п.53)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/90014891-3",
+    "archived": "http://web.archive.org/web/20191006225927id_/https://sozd.duma.gov.ru/bill/90014891-3",
+    "file": "sources/attempts/sozd/90014891-3.txt",
+    "quote": "14.03.2000 ... 12, п.53 вернуть законопроект субъекту права законодательной инициативы для выполнения требований Конституции Российской Федерации и Регламента Государственной Думы"
+   },
+   "status": "confirmed",
+   "notes": "Гарант: \"снят с рассмотрения\". Два депутата вместо требуемой одной пятой."
+  },
+  {
+   "number": "116303-3",
+   "convocation": 3,
+   "introduced": "2001-07-18",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Сахалинская областная Дума"
+   },
+   "title": "О внесении дополнений в статью 67 Конституции Российской Федерации",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "67"
+   ],
+   "fate": "rejected",
+   "fate_date": "2003-04-24",
+   "decisive_event": "отклонен в первом чтении 24.04.2003",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/116303-3",
+    "archived": "http://web.archive.org/web/20191005113001id_/https://sozd.duma.gov.ru/bill/116303-3",
+    "file": "sources/attempts/sozd/116303-3.txt",
+    "quote": "24.04.2003 ... отклонить законопроект"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "2003-04-24",
+     "question": "первое чтение (рейтинговое)",
+     "for": 168,
+     "against": 0,
+     "abstain": 1,
+     "source": "sources/attempts/transcript/chronicle_node1478.html"
+    },
+    {
+     "date": "2003-04-24",
+     "question": "первое чтение (окончательное)",
+     "for": 179,
+     "against": 0,
+     "abstain": 0,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/transcript/chronicle_node1478.html"
+    }
+   ],
+   "notes": "Гарант помечает \"снят с рассмотрения\"; СОЗД и хроника: отклонен."
+  },
+  {
+   "number": "214701-3",
+   "convocation": 3,
+   "introduced": "2002-06-13",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Государственная Дума Астраханской области"
+   },
+   "title": "О поправке к Конституции Российской Федерации",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "95 ч.2",
+    "96",
+    "97"
+   ],
+   "fate": "returned",
+   "fate_date": "2003-04-01",
+   "decisive_event": "возвращен инициатору Советом ГД 01.04.2003 (протокол 165, п.58)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/214701-3",
+    "archived": "http://web.archive.org/web/20191006221552id_/https://sozd.duma.gov.ru/bill/214701-3",
+    "file": "sources/attempts/sozd/214701-3.txt",
+    "quote": "01.04.2003 ... 165, п.58 вернуть законопроект субъекту права законодательной инициативы для выполнения требований Конституции Российской Федерации и Регламента Государственной Думы"
+   },
+   "status": "confirmed",
+   "other_sources": [
+    {
+     "file": "sources/attempts/garant/law_3947745.html"
+    }
+   ],
+   "notes": "Статьи по тексту на Гаранте."
+  },
+  {
+   "number": "216904-3",
+   "convocation": 3,
+   "introduced": "2002-06-20",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Законодательное Собрание Ивановской области"
+   },
+   "title": "О поправке к Конституции Российской Федерации по изменению срока полномочий Президента Российской Федерации",
+   "form": "Федеральный закон",
+   "articles": [
+    "81 ч.1"
+   ],
+   "fate": "returned",
+   "fate_date": "2003-04-01",
+   "decisive_event": "возвращен инициатору Советом ГД 01.04.2003 (протокол 165, п.59)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/216904-3",
+    "archived": "http://web.archive.org/web/20191006221524id_/https://sozd.duma.gov.ru/bill/216904-3",
+    "file": "sources/attempts/sozd/216904-3.txt",
+    "quote": "01.04.2003 ... 165, п.59 вернуть законопроект субъекту права законодательной инициативы для выполнения требований Конституции Российской Федерации и Регламента Государственной Думы"
+   },
+   "status": "confirmed",
+   "other_sources": [
+    {
+     "file": "sources/attempts/garant/law_3947749.html",
+     "quote": "изложив пункт 1 статьи 81 Главы 4 Конституции Российской Федерации в новой редакции: \"1. Президент Российской Федерации избирается на семь лет"
+    }
+   ]
+  },
+  {
+   "number": "373837-3",
+   "convocation": 3,
+   "introduced": "2003-10-08",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Законодательное Собрание Ивановской области"
+   },
+   "title": "О поправке к Конституции Российской Федерации по изменению срока полномочий Президента Российской Федерации",
+   "form": "Федеральный конституционный закон",
+   "articles": [
+    "81 ч.1"
+   ],
+   "fate": "rejected",
+   "fate_date": "2004-02-18",
+   "decisive_event": "отклонен в первом чтении 18.02.2004 (постановление 101-IV ГД)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/373837-3",
+    "archived": "http://web.archive.org/web/20191005105913id_/https://sozd.duma.gov.ru/bill/373837-3",
+    "file": "sources/attempts/sozd/373837-3.txt",
+    "quote": "18.02.04 ... 101-IV ГД отклонить законопроект"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "2004-02-18",
+     "question": "первое чтение",
+     "for": 51,
+     "against": 317,
+     "abstain": 2,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/garant/law_4089805.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node1364.html"
+    }
+   ],
+   "notes": "Зарегистрирован в 3-м созыве, решение принято уже 4-м созывом. Гарант помечает \"снят с рассмотрения\"."
+  },
+  {
+   "number": "10004-4",
+   "convocation": 4,
+   "introduced": "2004-01-24",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Сахалинская областная Дума"
+   },
+   "title": "О внесении дополнений в статью 67 Конституции Российской Федерации",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "67"
+   ],
+   "fate": "rejected",
+   "fate_date": "2004-03-31",
+   "decisive_event": "отклонен в первом чтении 31.03.2004 (19.03.2004 не рассматривался)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/10004-4",
+    "archived": "http://web.archive.org/web/20191005101000id_/https://sozd.duma.gov.ru/bill/10004-4",
+    "file": "sources/attempts/sozd/10004-4.txt",
+    "quote": "31.03.2004 ... отклонить законопроект"
+   },
+   "status": "confirmed",
+   "notes": "Гарант помечает \"снят с рассмотрения\". Голоса не найдены."
+  },
+  {
+   "number": "330646-4",
+   "convocation": 4,
+   "introduced": "2006-08-08",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Парламент Чеченской Республики"
+   },
+   "title": "О поправке к статье 81 Конституции Российской Федерации",
+   "form": "Федеральный конституционный закон",
+   "articles": [
+    "81 ч.3"
+   ],
+   "fate": "rejected",
+   "fate_date": "2011-03-22",
+   "decisive_event": "отклонен в первом чтении 22.03.2011 (постановление 4988-5 ГД)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/330646-4",
+    "archived": "http://web.archive.org/web/20191005011121id_/https://sozd.duma.gov.ru/bill/330646-4",
+    "file": "sources/attempts/sozd/330646-4.txt",
+    "quote": "22.03.2011 ... 4988-5 ГД отклонить законопроект"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "2011-03-22",
+     "question": "первое чтение",
+     "for": 2,
+     "against": 94,
+     "abstain": 0,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/garant/law_55058483.html",
+     "quote": "часть 3 статьи 81 Конституции Российской Федерации \"Одно и то же лицо не может занимать должность Президента Российской Федерации более двух сроков подряд\" исключить"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node3400.html"
+    }
+   ],
+   "notes": "Внесен в 4-м созыве, отклонен 5-м."
+  },
+  {
+   "number": "124578-5",
+   "convocation": 5,
+   "introduced": "2008-11-11",
+   "initiator": {
+    "kind": "president",
+    "as_given": "Президент Российской Федерации"
+   },
+   "title": "Закон Российской Федерации о поправке к Конституции Российской Федерации \"Об изменении срока полномочий Президента Российской Федерации и Государственной Думы\"",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "81 ч.1",
+    "96 ч.1"
+   ],
+   "fate": "passed",
+   "fate_date": "2008-12-30",
+   "decisive_event": "подписан 30.12.2008 (N 6-ФКЗ), опубликован 31.12.2008; СФ одобрил 26.11.2008 (413-СФ); результаты рассмотрения субъектами установлены 22.12.2008",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/124578-5",
+    "archived": "http://web.archive.org/web/20191007003057id_/https://sozd.duma.gov.ru/bill/124578-5",
+    "file": "sources/attempts/sozd/124578-5.txt",
+    "quote": "30.12.2008 6-ФКЗ закон подписан"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "2008-11-14",
+     "question": "первое чтение",
+     "for": 388,
+     "against": 58,
+     "abstain": 0,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "2008-11-19",
+     "question": "второе чтение",
+     "for": 351,
+     "against": 57,
+     "abstain": 0,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "2008-11-21",
+     "question": "третье чтение",
+     "for": 392,
+     "against": 57,
+     "abstain": 0,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    }
+   ],
+   "law": "Закон РФ о поправке к Конституции РФ от 30.12.2008 N 6-ФКЗ \"Об изменении срока полномочий Президента Российской Федерации и Государственной Думы\"",
+   "other_sources": [
+    {
+     "file": "sources/attempts/garant/lc_194633.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node449.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node446.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node443.html"
+    }
+   ]
+  },
+  {
+   "number": "124588-5",
+   "convocation": 5,
+   "introduced": "2008-11-11",
+   "initiator": {
+    "kind": "president",
+    "as_given": "Президент Российской Федерации"
+   },
+   "title": "Закон Российской Федерации о поправке к Конституции Российской Федерации \"О контрольных полномочиях Государственной Думы в отношении Правительства Российской Федерации\"",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "103 ч.1 (новый п.\"в\")",
+    "114 ч.1 п.\"а\""
+   ],
+   "fate": "passed",
+   "fate_date": "2008-12-30",
+   "decisive_event": "подписан 30.12.2008 (N 7-ФКЗ), опубликован 31.12.2008; СФ одобрил 26.11.2008 (414-СФ); результаты рассмотрения субъектами установлены 22.12.2008",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/124588-5",
+    "archived": "http://web.archive.org/web/20191007003010id_/https://sozd.duma.gov.ru/bill/124588-5",
+    "file": "sources/attempts/sozd/124588-5.txt",
+    "quote": "30.12.2008 7-ФКЗ закон подписан"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "2008-11-14",
+     "question": "первое чтение",
+     "for": 449,
+     "against": 0,
+     "abstain": 0,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "2008-11-19",
+     "question": "второе чтение",
+     "for": 408,
+     "against": 0,
+     "abstain": 0,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "2008-11-21",
+     "question": "третье чтение",
+     "for": 449,
+     "against": 0,
+     "abstain": 0,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    }
+   ],
+   "law": "Закон РФ о поправке к Конституции РФ от 30.12.2008 N 7-ФКЗ \"О контрольных полномочиях Государственной Думы в отношении Правительства Российской Федерации\"",
+   "other_sources": [
+    {
+     "file": "sources/attempts/garant/lc_194634.html"
+    }
+   ]
+  },
+  {
+   "number": "352924-6",
+   "convocation": 6,
+   "introduced": "2013-10-07",
+   "initiator": {
+    "kind": "president",
+    "as_given": "Президент Российской Федерации"
+   },
+   "title": "Закон Российской Федерации о поправке к Конституции Российской Федерации \"О Верховном Суде Российской Федерации и прокуратуре Российской Федерации\"",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "71 п.\"о\"",
+    "83 п.\"е\", новый п.\"е.1\"",
+    "102 ч.1 п.\"ж\", \"з\"",
+    "104 ч.1",
+    "125",
+    "126",
+    "127",
+    "128",
+    "129"
+   ],
+   "fate": "passed",
+   "fate_date": "2014-02-05",
+   "decisive_event": "подписан 05.02.2014 (N 2-ФКЗ), опубликован 06.02.2014; СФ одобрил 27.11.2013 (442-СФ)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/352924-6",
+    "archived": "http://web.archive.org/web/20220621081058id_/https://sozd.duma.gov.ru/bill/352924-6",
+    "file": "sources/attempts/sozd/352924-6.txt",
+    "quote": "05.02.2014 закон подписан 2-ФКЗ"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "2013-11-12",
+     "question": "первое чтение",
+     "for": 350,
+     "against": 95,
+     "abstain": 0,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "2013-11-20",
+     "question": "второе чтение",
+     "for": 348,
+     "against": 93,
+     "abstain": 1,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "2013-11-22",
+     "question": "третье чтение",
+     "for": 345,
+     "against": 95,
+     "abstain": 0,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    }
+   ],
+   "law": "Закон РФ о поправке к Конституции РФ от 05.02.2014 N 2-ФКЗ \"О Верховном Суде Российской Федерации и прокуратуре Российской Федерации\"",
+   "other_sources": [
+    {
+     "file": "sources/attempts/garant/lc_70583580_1cafb24d049dcd1e7707a22d98e9858f.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node3952.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node3964.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node3968.html"
+    }
+   ],
+   "notes": "Статьи по тексту принятого закона; статья 127 исключена."
+  },
+  {
+   "number": "468171-6",
+   "convocation": 6,
+   "introduced": "2014-03-07",
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "Депутаты Государственной Думы А.А.Ищенко, В.В.Жириновский, С.В.Маринин, И.В.Лебедев, Н.В.Арефьев, С.М.Миронов, Ю.А.Напсо, А.В.Корниенко, А.Н.Диденко, А.В.Терентьев, В.М.Тарасюк, В.В.Журко, А.А.Андреев, С.М.Катасонов, Д.Ю.Носов, В.Н.Тетекин, А.Н.Свинцов, Р.В.Калюжный, М.В.Дегтярев, В.А.Симагин, А.С.Сикорский, Д.А.Свищев, С.В.Калашников, Э.В.Маркин, С.И.Фургал, И.А.Ананских, Л.Э.Слуцкий, А.К.Луговой, Я.В.Зелинский, С.Г.Левченко, С.Г.Каргинов, И.К.Сухарев, О.А.Оганян, А.П.Тарнаев, А.А.Ющенко, С.В.Иванов, И.Ю.Дроздов, А.Б.Курдюмов, О.А.Куликов, Г.С.Носовко, С.А.Жигарев, М.В.Брячак, С.Е.Вайнштейн, А.Д.Тычинин, И.Н.Абрамов, А.А.Смирнов, Д.И.Савельев, В.Е.Деньгин, А.Г.Тарнавский, Е.В.Афанасьева, О.Н.Епифанова, Н.А.Паршин, А.С.Старовойтов, О.В.Пахолков, К.С.Субботин, А.В.Потапов, Я.Е.Нилов, К.И.Черкасов, Т.В.Плетнева, Е.И.Анисимов, В.С.Селезнев, Д.Г.Волчек, В.В.Соболев, В.В.Семенов, О.Л.Михеев, Д.А.Литвинцев, В.П.Таскаев, А.А.Агеев, Ф.С.Тумусов, Ю.В.Афонин, Т.Н.Москалькова, А.А.Балберов, Е.Г.Драпеко, М.А.Шингаркин, С.А.Гаврилов, К.К.Тайсаев, М.В.Емельянов, М.Н.Берулава, П.С.Дорохин, В.С.Золочевский, С.В.Журавлев, В.Н.Лихачев, Д.Е.Горовцов, А.Л.Романович, В.Г.Поздняков, С.Н.Сироткин, Р.И.Худяков, В.В.Парахин, А.С.Кропачев, М.Н.Свергунова, А.Л.Маркин",
+    "count_listed": 91
+   },
+   "title": "Закон Российской Федерации о поправке к Конституции Российской Федерации \"О Совете Федерации Федерального Собрания Российской Федерации\"",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "83 (новый п.\"е.2\")",
+    "95"
+   ],
+   "fate": "passed",
+   "fate_date": "2014-07-21",
+   "decisive_event": "подписан 21.07.2014 (N 11-ФКЗ), опубликован 22.07.2014; СФ одобрил 28.05.2014 (200-СФ)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/468171-6",
+    "archived": "http://web.archive.org/web/20220721134823id_/https://sozd.duma.gov.ru/bill/468171-6",
+    "file": "sources/attempts/sozd/468171-6.txt",
+    "quote": "21.07.2014 закон подписан 11-ФКЗ"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "2014-05-13",
+     "question": "первое чтение",
+     "for": 348,
+     "against": 21,
+     "abstain": 8,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "2014-05-21",
+     "question": "второе чтение",
+     "for": 359,
+     "against": 9,
+     "abstain": 3,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "2014-05-23",
+     "question": "третье чтение",
+     "for": 344,
+     "against": 25,
+     "abstain": 3,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    }
+   ],
+   "law": "Закон РФ о поправке к Конституции РФ от 21.07.2014 N 11-ФКЗ \"О Совете Федерации Федерального Собрания Российской Федерации\"",
+   "other_sources": [
+    {
+     "file": "sources/attempts/garant/law_57710380.html"
+    },
+    {
+     "file": "sources/attempts/garant/lc_70699880.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node4079.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node4091.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node4094.html"
+    }
+   ],
+   "notes": "Единственная принятая поправка, внесенная не Президентом: 91 депутат ГД (в паспорте СОЗД первыми идут А.А.Ищенко, В.В.Жириновский; Гарант перечисляет начиная с Жириновского)."
+  },
+  {
+   "number": "557038-6",
+   "convocation": 6,
+   "introduced": "2014-06-30",
+   "initiator": {
+    "kind": "deputies",
+    "as_given": "Депутаты Государственной Думы В.В.Черкесов, Б.С.Кашин, Г.А.Зюганов, Н.В.Арефьев, В.С.Романов, С.В.Муравленко, С.Н.Решульский, А.В.Корниенко, И.И.Мельников, В.Н.Федоткин, В.И.Бессонов, В.Н.Паутов, Е.В.Доровин, В.Ф.Рашкин, Ж.И.Алферов, В.А.Коломейцев, П.В.Романов, С.П.Мамаев, А.Ж.Бифов, А.А.Андреев, А.Ю.Русских, В.М.Мархаев, В.Н.Тетекин, Ю.В.Афонин, Н.В.Коломейцев, В.А.Ганзя, В.П.Комоедов, Н.И.Сапожников, О.А.Лебедев, В.И.Гончаров, Н.Н.Езерский, В.А.Симагин, О.Н.Алимова, М.Н.Берулава, Н.А.Кузьмин, С.П.Обухов, В.В.Бортко, О.И.Денисенко, В.В.Кумин, В.Р.Родин, Ю.П.Синельщиков, О.А.Куликов, В.Н.Иконников, С.И.Васильцов, С.Г.Левченко, А.П.Тарнаев, П.С.Дорохин, Д.Х.Кононенко, А.А.Ющенко, А.Д.Куликов, С.Е.Савицкая, А.А.Пономарев, Н.М.Харитонов, Д.Г.Новиков, В.В.Чикин, В.С.Шурчанов, А.Д.Тычинин, Р.Г.Гостев, С.М.Сокол, Н.Ф.Рябов, Н.А.Паршин, И.И.Никитчук, В.Г.Соловьев, Н.И.Васильев, К.К.Тайсаев, С.В.Собко, В.Г.Поздняков, А.В.Потапов, Л.И.Калашников, М.Ю.Авдеев, А.А.Кравец, С.А.Гаврилов, Т.В.Плетнева, Р.И.Кочиев, Д.Н.Вороненков, В.П.Пешков, Н.Н.Иванов, О.Н.Смолин, Е.А.Рульков, А.Н.Абалаков, Б.В.Иванюженков, В.И.Кашин, В.С.Никитин, С.И.Юрченко, А.Н.Некрасов, К.А.Лазарев, В.Н.Лихачев, Н.В.Разворотнев, М.М.Заполев, Б.О.Комоцкий",
+    "count_listed": 90
+   },
+   "title": "Закон Российской Федерации о поправке к Конституции Российской Федерации \"Об Администрации Президента Российской Федерации\"",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "93.1 (новая статья)"
+   ],
+   "fate": "rejected",
+   "fate_date": "2014-11-11",
+   "decisive_event": "отклонен в первом чтении 11.11.2014 (постановление 5322-6 ГД); 21.10.2014 рассмотрение было перенесено",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/557038-6",
+    "archived": "http://web.archive.org/web/20210430134313id_/https://sozd.duma.gov.ru/bill/557038-6",
+    "file": "sources/attempts/sozd/557038-6.txt",
+    "quote": "11.11.2014 ... отклонить законопроект 5322-6 ГД"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "2014-11-11",
+     "question": "первое чтение",
+     "for": 92,
+     "against": 4,
+     "abstain": 0,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    }
+   ],
+   "other_sources": [
+    {
+     "file": "sources/attempts/garant/law_57712625.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node4158.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node4167.html"
+    }
+   ],
+   "notes": "Депутаты фракции КПРФ."
+  },
+  {
+   "number": "469250-7",
+   "convocation": 7,
+   "introduced": "2018-05-18",
+   "initiator": {
+    "kind": "regional_legislature",
+    "as_given": "Парламент Чеченской Республики"
+   },
+   "title": "Закон Российской Федерации о поправке к Конституции Российской Федерации \"О сроках замещения должности Президента Российской Федерации\"",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "81 (предположительно ч.3)"
+   ],
+   "fate": "returned",
+   "fate_date": "2021-02-08",
+   "decisive_event": "возвращен инициатору Советом ГД 08.02.2021 (протокол 302, п.118) как предусматривающий изменение утратившего силу текста",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/469250-7",
+    "archived": "http://web.archive.org/web/20220209132927id_/https://sozd.duma.gov.ru/bill/469250-7",
+    "file": "sources/attempts/sozd/469250-7.txt",
+    "quote": "08.02.2021 вернуть инициатору законопроект, предусматривающий внесение изменений в закон, утративший силу 302, п.118"
+   },
+   "status": "confirmed",
+   "other_sources": [
+    {
+     "file": "sources/attempts/api/law_type40.rss"
+    }
+   ],
+   "notes": "Текст не просмотрен; статья выведена из названия \"О сроках замещения должности Президента Российской Федерации\" (unverified). Возвращен после поправок 2020 г."
+  },
+  {
+   "number": "885214-7",
+   "convocation": 7,
+   "introduced": "2020-01-20",
+   "initiator": {
+    "kind": "president",
+    "as_given": "Президент Российской Федерации"
+   },
+   "title": "О совершенствовании регулирования отдельных вопросов организации и функционирования публичной власти",
+   "form": "Закон Российской Федерации о поправке к Конституции Российской Федерации",
+   "articles": [
+    "67",
+    "67.1",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "75",
+    "75.1",
+    "77",
+    "78",
+    "79",
+    "79.1",
+    "80",
+    "81",
+    "82",
+    "83",
+    "92.1",
+    "93",
+    "95",
+    "97",
+    "98",
+    "100",
+    "102",
+    "103",
+    "103.1",
+    "104",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "117",
+    "118",
+    "119",
+    "125",
+    "126",
+    "128",
+    "129",
+    "131",
+    "132",
+    "133"
+   ],
+   "fate": "passed",
+   "fate_date": "2020-03-14",
+   "decisive_event": "подписан 14.03.2020 (N 1-ФКЗ), опубликован 14.03.2020; СФ одобрил 11.03.2020 (75-СФ); результаты рассмотрения субъектами установлены 13.03.2020 (98-СФ)",
+   "source": {
+    "url": "https://sozd.duma.gov.ru/bill/885214-7",
+    "archived": "http://web.archive.org/web/20220805180519id_/https://sozd.duma.gov.ru/bill/885214-7",
+    "file": "sources/attempts/sozd/885214-7.txt",
+    "quote": "14.03.2020 закон подписан 1-ФКЗ"
+   },
+   "status": "confirmed",
+   "votes": [
+    {
+     "date": "2020-01-23",
+     "question": "первое чтение",
+     "for": 432,
+     "against": 0,
+     "abstain": 0,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "2020-03-10",
+     "question": "второе чтение",
+     "for": 382,
+     "against": 0,
+     "abstain": 44,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    },
+    {
+     "date": "2020-03-11",
+     "question": "третье чтение",
+     "for": 383,
+     "against": 0,
+     "abstain": 43,
+     "source": "sources/attempts/misc/votes_amendment_bills.tsv"
+    }
+   ],
+   "law": "Закон РФ о поправке к Конституции РФ от 14.03.2020 N 1-ФКЗ \"О совершенствовании регулирования отдельных вопросов организации и функционирования публичной власти\"",
+   "other_sources": [
+    {
+     "file": "sources/attempts/garant/lc_73742836_1cafb24d049dcd1e7707a22d98e9858f.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node5382.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node5422.html"
+    },
+    {
+     "file": "sources/attempts/transcript/chronicle_node5428.html"
+    }
+   ],
+   "notes": "При внесении назывался \"О совершенствовании регулирования отдельных вопросов организации публичной власти\"; новое название утверждено ко второму чтению. Статьи по тексту принятого закона (46 статей). Закон вступал в силу после общероссийского голосования (01.07.2020); эта дата в собранных файлах не проверялась."
+  }
+ ],
+ "summary": {
+  "total": 47,
+  "total_numbered": 43,
+  "total_unnumbered": 4,
+  "total_confirmed": 44,
+  "per_convocation": {
+   "1": {
+    "total": 11,
+    "numbered": 7,
+    "unnumbered": 4,
+    "unverified": 2,
+    "years": "1994-1995"
+   },
+   "2": {
+    "total": 22,
+    "numbered": 22,
+    "unnumbered": 0,
+    "unverified": 1,
+    "years": "1996-1999"
+   },
+   "3": {
+    "total": 5,
+    "numbered": 5,
+    "unnumbered": 0,
+    "unverified": 0,
+    "years": "2000-2003"
+   },
+   "4": {
+    "total": 2,
+    "numbered": 2,
+    "unnumbered": 0,
+    "unverified": 0,
+    "years": "2003-2007"
+   },
+   "5": {
+    "total": 2,
+    "numbered": 2,
+    "unnumbered": 0,
+    "unverified": 0,
+    "years": "2007-2011"
+   },
+   "6": {
+    "total": 3,
+    "numbered": 3,
+    "unnumbered": 0,
+    "unverified": 0,
+    "years": "2011-2016"
+   },
+   "7": {
+    "total": 2,
+    "numbered": 2,
+    "unnumbered": 0,
+    "unverified": 0,
+    "years": "2016-2021"
+   },
+   "8": {
+    "total": 0,
+    "numbered": 0,
+    "unnumbered": 0,
+    "unverified": 0,
+    "years": "2021-2026"
+   },
+   "9": {
+    "total": 0,
+    "numbered": 0,
+    "unnumbered": 0,
+    "unverified": 0,
+    "years": "2026-"
+   }
+  },
+  "by_fate": {
+   "returned": 9,
+   "no_decision": 2,
+   "rejected": 19,
+   "withdrawn_from_consideration": 4,
+   "rejected_by_federation_council": 3,
+   "unknown": 1,
+   "withdrawn": 4,
+   "passed": 5
+  },
+  "fate_values": {
+   "passed": "стал законом о поправке",
+   "rejected": "отклонен ГД (постановление палаты)",
+   "returned": "возвращен инициатору решением Совета ГД (до рассмотрения палатой)",
+   "withdrawn": "снят с рассмотрения в связи с отзывом инициатором",
+   "withdrawn_from_consideration": "снят с рассмотрения решением Совета ГД без отзыва инициатором",
+   "rejected_by_federation_council": "одобрен ГД, не одобрен СФ (1995)",
+   "no_decision": "в СОЗД нет итогового решения",
+   "unknown": "судьба не найдена"
+  },
+  "by_initiator_kind": {
+   "regional_legislature": 19,
+   "federation_council": 4,
+   "deputies": 19,
+   "federation_council_members": 1,
+   "president": 4
+  },
+  "passed": 5,
+  "passed_bills": [
+   {
+    "number": "124578-5",
+    "initiator": "president",
+    "law": "Закон РФ о поправке к Конституции РФ от 30.12.2008 N 6-ФКЗ \"Об изменении срока полномочий Президента Российской Федерации и Государственной Думы\""
+   },
+   {
+    "number": "124588-5",
+    "initiator": "president",
+    "law": "Закон РФ о поправке к Конституции РФ от 30.12.2008 N 7-ФКЗ \"О контрольных полномочиях Государственной Думы в отношении Правительства Российской Федерации\""
+   },
+   {
+    "number": "352924-6",
+    "initiator": "president",
+    "law": "Закон РФ о поправке к Конституции РФ от 05.02.2014 N 2-ФКЗ \"О Верховном Суде Российской Федерации и прокуратуре Российской Федерации\""
+   },
+   {
+    "number": "468171-6",
+    "initiator": "deputies",
+    "law": "Закон РФ о поправке к Конституции РФ от 21.07.2014 N 11-ФКЗ \"О Совете Федерации Федерального Собрания Российской Федерации\""
+   },
+   {
+    "number": "885214-7",
+    "initiator": "president",
+    "law": "Закон РФ о поправке к Конституции РФ от 14.03.2020 N 1-ФКЗ \"О совершенствовании регулирования отдельных вопросов организации и функционирования публичной власти\""
+   }
+  ],
+  "passed_by_initiator": {
+   "president": 4,
+   "deputies": 1
+  },
+  "counting_rules": "Считается каждый внесенный в ГД законопроект, который меняет текст глав 3-8 Конституции или прямо назван поправкой к ней, в любой форме (до 1998 г. часто ФКЗ или ФЗ). Повторное внесение того же текста под новым номером считается отдельно. Созыв определен по дате регистрации. Не считаются: законы о порядке принятия поправок, законопроекты о Конституционном Собрании, проекты постановлений ГД о внесении поправок от имени ГД (2005).",
+  "coverage": [
+   "Основной список: публичная RSS-лента поиска api.duma.gov.ru (без токена), поиск по виду документа 40 и 41 и по словам Конституции/поправке/поправок; каждая карточка сверена с архивной страницей СОЗД (Wayback Machine), сам sozd.duma.gov.ru недоступен из этой сети.",
+   "Данные RSS-ленты обрываются на законопроектах, внесенных 14.02.2025. Для 15.02.2025-10.12.2026 проверены только стенограммы пленарных заседаний (поиск фразы \"проекте закона Российской Федерации о поправке\" по сессиям весна 2020 - осень 2026, ни одного совпадения после марта 2020 г.), хроники заседаний и новостной поиск. Законопроект, внесенный после 14.02.2025 и не дошедший до пленарного заседания (например, возвращенный Советом ГД), мог быть пропущен.",
+   "8-й созыв (2021-2026) и начало 9-го (с осени 2026): ни одного законопроекта о поправке не найдено.",
+   "1-й созыв: АСОЗД неполна. Три законопроекта ФКЗ 1995 г. о поправках (83/103, 101-103, 103/117) не имеют номера, найдены по хронике 21.06.1995, выгрузке голосований и статье РАПСИ. Законопроект СФ о ч.1 ст.102 (постановление СФ от 20.01.1995 N 334-I СФ) известен только по решению СФ; регистрация в ГД не подтверждена. Могли быть и другие незарегистрированные в АСОЗД внесения 1994-1995 гг.",
+   "Решение по 95700313-1 и 98700766-2 (оба от СФ) в СОЗД отсутствует.",
+   "Статьи взяты из названий и, где был доступен, из текста (Гарант, принятые законы). Для 96901358-2 и 469250-7 текст не найден.",
+   "Голоса: выгрузка vote.duma.gov.ru (репозиторий data-dumaGovRu/vote, до 13.03.2024) и хроники; в нескольких случаях они расходятся на 1 голос, приведены оба.",
+   "Не включены, но близки по смыслу: проекты постановлений ГД 2005 г. о внесении Думой предложения о поправках (08.06.2005 и 10.06.2005, не приняты); предложение депутата Михайлова 18.01.1995 \"о поправках к Конституции\" (процедурное голосование); постановление ГД 25.12.1996 о создании комиссии по поправкам; законопроекты о Конституционном Собрании (4800-3, 90056938-3 и проект КПРФ 2024 г.); законы о порядке принятия поправок (96000921-1, 98019722-2 и др.)."
+  ]
+ }
+}
