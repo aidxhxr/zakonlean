@@ -13,3 +13,4 @@ import Zakon.Charter
 import Zakon.Lang.Lint
 import Zakon.Tests.Mutation
 import Zakon.Model.Subjects
+import Zakon.Model.Votes
